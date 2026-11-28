@@ -559,8 +559,8 @@ std::vector<pair<T,T>> circular_compose_v2(AllTables<T> &alltables, string& rna_
     outputfile << c_structure_solution << std::endl;
 
     // 計算 MFE 與 CAI
-    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN);
-    double cai_value = GetUnweghtedCAIScore(c_rna_solution);
+    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN, ires_len);
+    double cai_value = GetUnweghtedCAIScore(c_rna_solution, ires_len);
     cai_value = exp(cai_value / double(ami_seq.size()));
 
     double mfe_value;
@@ -582,10 +582,10 @@ std::vector<pair<T,T>> circular_compose_v2(AllTables<T> &alltables, string& rna_
             }
         }
         if (show_score) {
-            std::cerr << "--- Score Breakdown ---" << std::endl;
-            std::cerr << "Total Score: " << c_final_score << std::endl;
-            std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-            std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+            std::cout << "--- Score Breakdown ---" << std::endl;
+            std::cout << "Total Score: " << c_final_score << std::endl;
+            std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+            std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
 
             outputfile << "--- Score Breakdown ---" << std::endl;
             outputfile << "Total Score: " << c_final_score << std::endl;
@@ -610,11 +610,11 @@ std::vector<pair<T,T>> circular_compose_v2(AllTables<T> &alltables, string& rna_
         }
 
         if (show_score) {
-            std::cerr << "--- Score Breakdown ---" << std::endl;
-            std::cerr << "Total Score: " << c_final_score << std::endl;
-            std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-            std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
-            std::cerr << "  - Crosspair Penalty Score: -" << cross_penalty_score 
+            std::cout << "--- Score Breakdown ---" << std::endl;
+            std::cout << "Total Score: " << c_final_score << std::endl;
+            std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+            std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+            std::cout << "  - Crosspair Penalty Score: -" << cross_penalty_score 
                       << " (count: " << cross_pair_count << ", penalty: " << crosspair_penalty << ")" << std::endl;
 
             outputfile << "--- Score Breakdown ---" << std::endl;
@@ -794,30 +794,30 @@ std::vector<pair<T,T>> circular_compose_m1(AllTables<T> &alltables,string& rna_s
     outputfile << c_structure_solution << std::endl;
 
     // 4. 計算 MFE 與 CAI
-    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN);
-    double cai_value = GetUnweghtedCAIScore(c_rna_solution);
+    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN, 0);
+    double cai_value = GetUnweghtedCAIScore(c_rna_solution, 0);
     cai_value = exp(cai_value / double(ami_seq.size() / 2)); // 此處 ami_seq 原為 2 倍長度，故除以原始長度
 
     double mfe_value;
     double mfe_score_component;
     if (is_DN) {
-        mfe_score_component = double(best_score) - double(weighted_cai_score));
-        mfe_value = -mfe_value / (100.0 * lambda);
+        mfe_score_component = double(best_score) - double(weighted_cai_score);
+        mfe_value = - double(mfe_score_component) / (100.0 * lambda);
     } else {
         if (lambda) {
-            mfe_score_component = double((best_score) - double(weighted_cai_score);
-            mfe_value = -mfe_value / 100.0;
+            mfe_score_component = double(best_score) - double(weighted_cai_score);
+            mfe_value = -double(mfe_score_component) / 100.0;
         } else {
             mfe_score_component = best_score;
-            mfe_value = -mfe_value / 100.0;
+            mfe_value = -double(mfe_score_component) / 100.0;
         }
     }
 
     if (show_score) {
-        std::cerr << "--- Score Breakdown ---" << std::endl;
-        std::cerr << "Total Score: " << best_score << std::endl;
-        std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-        std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+        std::cout << "--- Score Breakdown ---" << std::endl;
+        std::cout << "Total Score: " << best_score << std::endl;
+        std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+        std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
 
         outputfile << "--- Score Breakdown ---" << std::endl;
         outputfile << "Total Score: " << best_score << std::endl;
@@ -1139,9 +1139,9 @@ std::vector<pair<T,T>> circular_compose_v2_sparse(AllTables<T> &alltables, strin
 
     // 計算 CDS 的 CAI（截取 pos >= ires_len 的序列）
     std::string cds_rna = (ires_len > 0 && seq_length >= ires_len) ? c_rna_solution.substr(ires_len) : c_rna_solution;
-    T weighted_cai_score = GetCAIScore<T>(cds_rna, is_DN);
-    double cai_value = GetUnweghtedCAIScore(cds_rna);
-    cai_value = exp(cai_value / double(ami_seq.size()));
+    T weighted_cai_score = GetCAIScore<T>(cds_rna, is_DN, ires_len);
+    double cai_value = GetUnweghtedCAIScore(cds_rna, ires_len);
+    cai_value = exp(cai_value / double(ami_seq.size() - (ires_len / 3)));
 
     double mfe_value;
     int cross_pair_count = 0;
@@ -1176,11 +1176,11 @@ std::vector<pair<T,T>> circular_compose_v2_sparse(AllTables<T> &alltables, strin
         }
 
         if (show_score) {
-            std::cerr << "--- Score Breakdown ---" << std::endl;
-            std::cerr << "Total Score: " << c_final_score << std::endl;
-            std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-            std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
-            std::cerr << "  - Crosspair Penalty Score: -" << cross_penalty_score 
+            std::cout << "--- Score Breakdown ---" << std::endl;
+            std::cout << "Total Score: " << c_final_score << std::endl;
+            std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+            std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+            std::cout << "  - Crosspair Penalty Score: -" << cross_penalty_score 
                       << " (count: " << cross_pair_count << ", penalty: " << crosspair_penalty << ")" << std::endl;
 
             outputfile << "--- Score Breakdown ---" << std::endl;
@@ -1372,30 +1372,30 @@ std::vector<pair<T,T>> circular_compose_m1_sparse(AllTables<T> &alltables, strin
     outputfile << c_structure_solution << std::endl;
 
     // 4. 計算 MFE 與 CAI
-    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN);
-    double cai_value = GetUnweghtedCAIScore(c_rna_solution);
-    cai_value = exp(cai_value / double(ami_seq.size() / 2));
+    T weighted_cai_score = GetCAIScore<T>(c_rna_solution, is_DN, 0);
+    double cai_value = GetUnweghtedCAIScore(c_rna_solution, 0);
+    cai_value = exp(cai_value / double((ami_seq.size() / 2) - (ires_seq.size() / 3)));
 
     double mfe_value;
     double mfe_score_component;
     if (is_DN) {
-        mfe_score_component = double(best_score) - double(weighted_cai_score));
-        mfe_value = -mfe_value / (100.0 * lambda);
+        mfe_score_component = double(best_score) - double(weighted_cai_score);
+        mfe_value = -double(mfe_value) / (100.0 * lambda);
     } else {
         if (lambda) {
-            mfe_score_component = double((best_score) - double(weighted_cai_score);
-            mfe_value = -mfe_value / 100.0;
+            mfe_score_component = double(best_score) - double(weighted_cai_score);
+            mfe_value = -double(mfe_score_component) / 100.0;
         } else {
             mfe_score_component = best_score;
-            mfe_value = -mfe_value / 100.0;
+            mfe_value = -double(mfe_score_component) / 100.0;
         }
     }
 
     if (show_score) {
-        std::cerr << "--- Score Breakdown ---" << std::endl;
-        std::cerr << "Total Score: " << best_score << std::endl;
-        std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-        std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+        std::cout << "--- Score Breakdown ---" << std::endl;
+        std::cout << "Total Score: " << best_score << std::endl;
+        std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+        std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
 
         outputfile << "--- Score Breakdown ---" << std::endl;
         outputfile << "Total Score: " << best_score << std::endl;

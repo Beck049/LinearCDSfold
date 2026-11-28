@@ -133,7 +133,7 @@ void init_and_N_state(std::vector<std::unordered_map<int, State<T>>>& bestN,
         index = GetIndex(j, nucj, nucj);
         newscore = 0;
 
-        if (isLastNuc(j) && param)
+        if (isLastNuc(j, ires_len) && param)
             newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
 
         update(bestS_j[1], index, newscore, -1, MANNER_NONEtoS, 0); // initialize bestS[j]
@@ -149,7 +149,7 @@ void init_and_N_state(std::vector<std::unordered_map<int, State<T>>>& bestN,
                 // because N -> N means Non-pairing to Non-pairing, only need to consider CAI(at position j)
                 newscore = stateN_j_1.score;
 
-                if (isLastNuc(j) && param)
+                if (isLastNuc(j, ires_len) && param)
                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
                 // N -> N
                 index = GetIndex(i, nuci, nucj);
@@ -167,9 +167,9 @@ void init_and_N_state(std::vector<std::unordered_map<int, State<T>>>& bestN,
                                 } else {
                                     newscore = -v_score_hairpin(i_1, j, EnrBASE(nuci_1), EnrBASE(nuci), EnrBASE(nucj_1), EnrBASE(nucj)) + stateN_j_1.score;
                                 }
-                                if (isLastNuc(j) && param)
+                                if (isLastNuc(j, ires_len) && param)
                                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                                if (isLastNuc(i_1) && param)
+                                if (isLastNuc(i_1, ires_len) && param)
                                     newscore += getCAI(ami_seq[i_1 / 3], nuci_1, is_DN);
 
                                 int cross_delta = isCrossTalk(i_1, j, ires_len);
@@ -199,6 +199,7 @@ void S_to_S_state(std::vector<std::vector<std::unordered_map<int, State<T>>>>& b
                   string& ami_seq,
                   const vector<int>& nucj_list,
                   int j,
+                  int ires_len,
                   bool is_DN,
                   double param) {
     int index;
@@ -216,7 +217,7 @@ void S_to_S_state(std::vector<std::vector<std::unordered_map<int, State<T>>>>& b
                 if (IsLegal(con_seq, nucj_1, nucj, j_1) && (j - i) < SINGLE_MAX_LEN) {
                     // S means single length extend
                     newscore = stateS_j_1.score;
-                    if (isLastNuc(j) && param)
+                    if (isLastNuc(j, ires_len) && param)
                         newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
                     // S -> S
                     index = GetIndex(i, nuci, nucj);
@@ -242,6 +243,7 @@ void C_and_F_state(std::vector<std::unordered_map<int, State<T>>>& bestF,
                    const vector<int>& nucj_list,
                    int j,
                    int seq_length,
+                   int ires_len,
                    bool is_DN,
                    double param) {
     int index;
@@ -257,7 +259,7 @@ void C_and_F_state(std::vector<std::unordered_map<int, State<T>>>& bestF,
             std::tie(i, nuci, nucj_1) = GetIndexTuple(index_j_1);
             if (IsLegal(con_seq, nucj_1, nucj, j_1)) {
                 newscore = stateF_j_1.score;
-                if (isLastNuc(j) && param)
+                if (isLastNuc(j, ires_len) && param)
                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
                 // F->F
                 index = GetIndex(i, nuci, nucj);
@@ -395,9 +397,9 @@ void CS_to_C_state(std::unordered_map<int, State<T>>& bestCS_j_1,
                             EnrBASE(nuci), EnrBASE(nuci1), EnrBASE(nucs_1), EnrBASE(nucs)) + stateCS_j_1.score;
                     }
 
-                    if (isLastNuc(j) && param)
+                    if (isLastNuc(j, ires_len) && param)
                         newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                    if (isLastNuc(i) && param)
+                    if (isLastNuc(i, ires_len) && param)
                         newscore += getCAI(ami_seq[i / 3], nuci, is_DN);
 
                     int cross_delta = isCrossTalk(i, j, ires_len);
@@ -438,9 +440,9 @@ void CS_to_C_state(std::unordered_map<int, State<T>>& bestCS_j_1,
                                         EnrBASE(nuci), EnrBASE(nuci1), EnrBASE(nucs_1), EnrBASE(nucs)) + stateCS_j_1.score + stateS_i.score;
                                 }
 
-                                if (isLastNuc(j) && param)
+                                if (isLastNuc(j, ires_len) && param)
                                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                                if (isLastNuc(k) && param)
+                                if (isLastNuc(k, ires_len) && param)
                                     newscore += getCAI(ami_seq[k / 3], nuck, is_DN);
 
                                 int cross_delta = isCrossTalk(k, j, ires_len);
@@ -515,9 +517,9 @@ void S_C_S_state(std::vector<std::unordered_map<int, State<T>>>& bestC,
                                             + stateS_j_1.score + stateC_q.score;
                                     }
 
-                                    if (isLastNuc(j) && param)
+                                    if (isLastNuc(j, ires_len) && param)
                                         newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                                    if (isLastNuc(i) && param)
+                                    if (isLastNuc(i, ires_len) && param)
                                         newscore += getCAI(ami_seq[i / 3], nuci, is_DN);
 
                                     int cross_delta = isCrossTalk(i, j, ires_len);
@@ -554,9 +556,9 @@ void S_C_S_state(std::vector<std::unordered_map<int, State<T>>>& bestC,
                                                         + stateS_j_1.score + stateC_q.score + stateS_p_1.score;
                                                 }
 
-                                                if (isLastNuc(j) && param)
+                                                if (isLastNuc(j, ires_len) && param)
                                                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                                                if (isLastNuc(i) && param)
+                                                if (isLastNuc(i, ires_len) && param)
                                                     newscore += getCAI(ami_seq[i / 3], nuci, is_DN);
 
                                                 int cross_delta = isCrossTalk(i, j, ires_len);
@@ -620,9 +622,9 @@ void C_state(std::vector<std::unordered_map<int, State<T>>>& bestC,
                                 EnrBASE(nuci), EnrBASE(nuci1), EnrBASE(nucj_1), EnrBASE(nucj)) + stateC_j_1.score;
                         }
 
-                        if (isLastNuc(j) && param)
+                        if (isLastNuc(j, ires_len) && param)
                             newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                        if (isLastNuc(i) && param)
+                        if (isLastNuc(i, ires_len) && param)
                             newscore += getCAI(ami_seq[i / 3], nuci, is_DN);
 
                         int cross_delta = isCrossTalk(i, j, ires_len);
@@ -657,9 +659,9 @@ void C_state(std::vector<std::unordered_map<int, State<T>>>& bestC,
                                                 EnrBASE(nuci), EnrBASE(nuci1), EnrBASE(nucj_1), EnrBASE(nucj)) + stateC_j_1.score + stateS_i.score;
                                         }
 
-                                        if (isLastNuc(j) && param)
+                                        if (isLastNuc(j, ires_len) && param)
                                             newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                                        if (isLastNuc(k) && param)
+                                        if (isLastNuc(k, ires_len) && param)
                                             newscore += getCAI(ami_seq[k / 3], nuck, is_DN);
 
                                         int cross_delta = isCrossTalk(k, j, ires_len);
@@ -713,7 +715,7 @@ void Multi_state(std::vector<std::unordered_map<int, State<T>>>& bestMulti,
                 if (j - last_pair_pos_Multi <= SINGLE_MAX_LEN) {
                     newscore = stateMulti_j_1.score;
 
-                    if (isLastNuc(j) && param)
+                    if (isLastNuc(j, ires_len) && param)
                         newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
 
                     // Multi->Multi
@@ -732,9 +734,9 @@ void Multi_state(std::vector<std::unordered_map<int, State<T>>>& bestMulti,
                                 newscore = -v_score_multi(EnrBASE(nuci_1), EnrBASE(nucj)) + stateMulti_j_1.score;
                             }
 
-                            if (isLastNuc(j) && param)
+                            if (isLastNuc(j, ires_len) && param)
                                 newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
-                            if (isLastNuc(i_1) && param)
+                            if (isLastNuc(i_1, ires_len) && param)
                                 newscore += getCAI(ami_seq[i_1 / 3], nuci_1, is_DN);
 
                             int cross_delta = isCrossTalk(i_1, j, ires_len);
@@ -818,6 +820,7 @@ void M1_to_M1_state(std::vector<std::unordered_map<int, State<T>>>& bestM1,
                     string& ami_seq,
                     const vector<int>& nucj_list,
                     int j,
+                    int ires_len,
                     bool is_DN,
                     double param) {
     int index;
@@ -837,7 +840,7 @@ void M1_to_M1_state(std::vector<std::unordered_map<int, State<T>>>& bestM1,
             if (j - last_pair_pos_M1 <= SINGLE_MAX_LEN && IsLegal(con_seq, nucj_1, nucj, j_1)) {
                 newscore = stateM1_j_1.score;
 
-                if (isLastNuc(j) && param)
+                if (isLastNuc(j, ires_len) && param)
                     newscore += getCAI(ami_seq[j / 3], nucj, is_DN);
 
                 // M1->M1
@@ -951,7 +954,7 @@ void LCDSfoldCAI_beam(AllTables<T>& alltables, string& rna_seq, vector<int>& con
         BeamPrune(con_seq, rna_seq, bestN_j, bestF, !param);
         
         // S -> S state
-        S_to_S_state<T>(bestS, bestS_j, con_seq, ami_seq, nucj_list, j, is_DN, param);
+        S_to_S_state<T>(bestS, bestS_j, con_seq, ami_seq, nucj_list, j, ires_len, is_DN, param);
 
         if(is_beam_speedup){
             for (auto &nucj : nucj_list){
@@ -990,7 +993,7 @@ void LCDSfoldCAI_beam(AllTables<T>& alltables, string& rna_seq, vector<int>& con
         BeamPrune(con_seq, rna_seq, bestM2_j, bestF, false);
 
         // M1 -> M1 state
-        M1_to_M1_state<T>(bestM1, bestM1_j, con_seq, ami_seq, nucj_list, j, is_DN, param);
+        M1_to_M1_state<T>(bestM1, bestM1_j, con_seq, ami_seq, nucj_list, j, ires_len, is_DN, param);
 
         // M2 -> M1 state
         // M2 -> Multi state
@@ -1004,7 +1007,7 @@ void LCDSfoldCAI_beam(AllTables<T>& alltables, string& rna_seq, vector<int>& con
         //  F  -> F State
         //  C  -> F State
         // F+C -> F State
-        C_and_F_state<T>(bestF, bestF_j, bestC_j, con_seq, ami_seq, nucj_list, j, seq_length, is_DN, param);
+        C_and_F_state<T>(bestF, bestF_j, bestC_j, con_seq, ami_seq, nucj_list, j, seq_length, ires_len, is_DN, param);
 
     } //j end
 }
@@ -1054,7 +1057,7 @@ void LCDSfoldCAI_exact(AllTables<T>& alltables, string& rna_seq, vector<int>& co
         init_and_N_state<T>(bestN, bestS_j, bestC_j, rna_seq, con_seq, ami_seq, nucj_list, j, ires_len, is_DN, param);
 
         // S -> S state
-        S_to_S_state<T>(bestS, bestS_j, con_seq, ami_seq, nucj_list, j, is_DN, param);
+        S_to_S_state<T>(bestS, bestS_j, con_seq, ami_seq, nucj_list, j, ires_len, is_DN, param);
 
         //  C+S  -> C state
         // S+C+S -> C state
@@ -1073,7 +1076,7 @@ void LCDSfoldCAI_exact(AllTables<T>& alltables, string& rna_seq, vector<int>& co
         M1_C_to_M2_state<T>(bestM1, bestM1_j, bestM2_j, bestC_j, con_seq, j, is_DN);
         
         // M1 -> M1 state
-        M1_to_M1_state<T>(bestM1, bestM1_j, con_seq, ami_seq, nucj_list, j, is_DN, param);
+        M1_to_M1_state<T>(bestM1, bestM1_j, con_seq, ami_seq, nucj_list, j, ires_len, is_DN, param);
 
         // M2 -> M1 state
         // M2 -> Multi state
@@ -1084,7 +1087,7 @@ void LCDSfoldCAI_exact(AllTables<T>& alltables, string& rna_seq, vector<int>& co
         //  F  -> F State
         //  C  -> F State
         // F+C -> F State
-        C_and_F_state<T>(bestF, bestF_j, bestC_j, con_seq, ami_seq, nucj_list, j, seq_length, is_DN, param);
+        C_and_F_state<T>(bestF, bestF_j, bestC_j, con_seq, ami_seq, nucj_list, j, seq_length, ires_len, is_DN, param);
 
     } //j end
 }

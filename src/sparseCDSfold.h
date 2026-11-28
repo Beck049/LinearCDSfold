@@ -848,6 +848,7 @@ inline void compute_F_speedup(
     const vector<int> &nucj_list,
     vector<int> &con_seq,
     const string &ami_seq,
+    int ires_len,
     bool is_DN,
     const std::vector<std::unordered_map<int, State<T>>> &bestF,
     std::unordered_map<int, State<T>> &bestF_j,
@@ -863,7 +864,7 @@ inline void compute_F_speedup(
 
         // F(0, j) = F(0, j-1) + F(j, j)
         for (auto &nucj : nucj_list) {
-            double nucj_score = isLastNuc(j) ? getCAI(ami_seq[j / 3], nucj, is_DN) : 0.0;
+            double nucj_score = isLastNuc(j, ires_len) ? getCAI(ami_seq[j / 3], nucj, is_DN) : 0.0;
 
             for (auto &itemF_j_1 : bestF_j_1) {
                 const State<T> &stateF = itemF_j_1.second;
@@ -989,8 +990,8 @@ void SparseCDSfoldCAI(AllTables<T> &alltables, string &rna_seq, vector<int> &con
                     is_F_STEP = true;
                     is_M1_STEP = true;
 
-                    nuci_score = isLastNuc(i) ? getCAI(ami_seq[i / 3], nuci, is_DN) : 0.0;
-                    nucj_score = isLastNuc(j) ? getCAI(ami_seq[j / 3], nucj, is_DN) : 0.0;
+                    nuci_score = isLastNuc(i, ires_len) ? getCAI(ami_seq[i / 3], nuci, is_DN) : 0.0;
+                    nucj_score = isLastNuc(j, ires_len) ? getCAI(ami_seq[j / 3], nucj, is_DN) : 0.0;
 
                     // 1. calculate the N, which is unpair
                     compute_N(i, j, nuci, nucj, index, nuci_score, nucj_score, nucj_1_list, con_seq, bestN_j, bestN);
@@ -1037,7 +1038,7 @@ void SparseCDSfoldCAI(AllTables<T> &alltables, string &rna_seq, vector<int> &con
             } // nucj end
 
             if (i == 0 && F_speedup) {
-                compute_F_speedup(i, j, nucj_list, con_seq, ami_seq, is_DN, bestF, bestF_j, bestSC_j);
+                compute_F_speedup(i, j, nucj_list, con_seq, ami_seq, ires_len, is_DN, bestF, bestF_j, bestSC_j);
             }
 
         } // i end

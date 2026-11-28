@@ -18,15 +18,19 @@ Total Score: 9693.294
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -111.900 kcal/mol
 CAI: 0.901
-Total runtime: 19.735 s
+Total runtime: 15.601 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGGCAGUCCAAGAGCAAGGAGGAGAAGGGCAUCAGCGGGACUAGCAGGGCAGAGAUCCUCCCAGAUACCACGUAUCUGGGACCUCUGAACUGCAAGUCCUGCUGGCAGAAGUUCGACUCCUUCUCUAAGUGCCACGAUCACUACUUGUGCAGGCACUGCCUGAAUCUGCUGCUGACAAGCAGCGACAGGUGCCCCCUGUGCAAGUACCCCCUG
 ((.(((((.(...((((.((((((..(((.....(((((((((((.((((..(((((....((((((((.(...).)))))))).)))))..)))).)))))))))))......)))..)))))))))).).)))).).))((.((((((((((((....(((((..((.((((((....)))))))))))))....)))))))))))).....))
+--- Score Breakdown ---
+Total Score: 9445.87
+  - MFE Score: 10830
+  - CAI Score (weighted): -1384.13
 Folding free energy: -108.3 kcal/mol
 CAI: 0.908
-Total runtime: 0.571 s
+Total runtime: 0.19 s
 ===================================================================================================================
 Protein ID: P08105
 Protein length: 79
@@ -43,15 +47,19 @@ Total Score: 10635.162
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -123.600 kcal/mol
 CAI: 0.897
-Total runtime: 31.531 s
+Total runtime: 25.299 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAGCAGCAGCCUGGAGAUCACCAGCUUCUACAGCUUCAUCUGGACGCCUCACAUCGGUCCCCUGCUGUUCGGGAUCGGGCUGUGGUUCAGCAUGUUCAAGGAGCCCAGCCACUUCUGCCCGUGCCAGCACCCGCACUUCGUGGAGGUGGUGAUUCCUUGCGACAGCCUGAGCCGCAGCCUGAGGCUCCGGGUGAUCGUGCUGUUCCUGGCGAUCUUCUUCCCGCUGCUCAACAUC
 .((((((.(.....(((((((.((((.....(((((.(((((((((.((((((...(((((((.........)))))))(((((((((((((..(((((((((((....(((((((((((..((((........))))...)))))))))))..))))))).))))..))))))))))))))))))))))))))))....)))))..)))).))))))).....).)))))).....
+--- Score Breakdown ---
+Total Score: 10009
+  - MFE Score: 11860
+  - CAI Score (weighted): -1851
 Folding free energy: -118.6 kcal/mol
 CAI: 0.889
-Total runtime: 0.856 s
+Total runtime: 0.257 s
 ===================================================================================================================
 Protein ID: Q6IUF9
 Protein length: 94
@@ -68,15 +76,19 @@ Total Score: 12840.917
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -151.800 kcal/mol
 CAI: 0.883
-Total runtime: 26.372 s
+Total runtime: 21.921 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCAACUGUAAUAAGCCCCCCAAGAGGCCCCCCAACACCCAGACUAGCGCAGCCCAGCCGUCCGCCGAGUUUCGGCGGACGGCGCUGCCUAGUCUGUACGGCCGCUAUAACUGCAAGUGUUGCUGGUUCGCAGACACAAAUCUGAUCACCUGCAAUGAUCACUAUUUGUGUCUGCGGUGCCACCAGACAAUGCUGCGGAAUAGCGAGCUGUGCCACAUCUGUUGGAAGCCUCUGCCCACCAGUAUUACAGUGCCCGUGGAGCCGAGCGCCCCUCCGCCC
 (((((((.((((((((.........((((((...((((((...(((((((.(((((...((((((((((.(...).))))))))))))))))))))))(((((((((((((..(((((.(((((((((((((((((((((((((.((((((.......))))))..))))))))))))))....))))).))))))))))).)))))).)))))))......))))))..)))))).........)))))))))))))))((.((.(((.....))).))))
+--- Score Breakdown ---
+Total Score: 12414.9
+  - MFE Score: 15100
+  - CAI Score (weighted): -2685.1
 Folding free energy: -151 kcal/mol
 CAI: 0.867
-Total runtime: 1.388 s
+Total runtime: 0.364 s
 ===================================================================================================================
 Protein ID: B2MW50
 Protein length: 95
@@ -93,15 +105,19 @@ Total Score: 14205.047
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -165.900 kcal/mol
 CAI: 0.882
-Total runtime: 25.467 s
+Total runtime: 21.727 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGACUGCGUUAUAGUAAGGCAGUGAAGGACAAGUACGGUGAUCGGGAGAUUGAGGGUCGUGCCACCAUGACCCUCAAUCUCCCCCAGGGCCUGUACGGCAGGUUCAACUGCAAGCGGUGCUGGUUCGCCACCAAGGGCCUCAUCGCUUGCAGUGAUCACUACUUGUGCCUGAACUGCCUUACUAUAAUGCUGUCCGAUGGCAACUUUUGUGAGGUGUGCGGAAAGACUCUCCCGAAGAAGAUCGUCUUCGAGGAGAGUCCUUCCGCACCACCUUACGAUGGC
 ((.((((.((((((((((((((((((..(((((((.(..(((((((((((((((((((((((((....))))))))))))))))))...((((((((...)))))))).(((((((((((((..(((((........))))).))))))))))))))))))))).)))).)))..)))))))))))))))))).)))).))(.((....(((((((((((((((((.((((((((((((((......)))))).)))))))).)))))))).))))))))))).)
+--- Score Breakdown ---
+Total Score: 14355.2
+  - MFE Score: 18030
+  - CAI Score (weighted): -3674.75
 Folding free energy: -180.3 kcal/mol
 CAI: 0.824
-Total runtime: 1.548 s
+Total runtime: 0.449 s
 ===================================================================================================================
 Protein ID: Q6RSS3
 Protein length: 95
@@ -118,15 +134,19 @@ Total Score: 16118.824
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -175.700 kcal/mol
 CAI: 0.926
-Total runtime: 36.571 s
+Total runtime: 31.199 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGGCUCCGGUACAGUAAGGAGGUGCGGGAGCGGCACGGCGAUAAGGAUCUGGAGGGCAGGGUGCCCAUGACCCUGAACCUGCCUCAGGGUCUGUAUGGGCGCUUCAACUGCAAGUCCUGCUGGUUCGCCAACCGCGGCCUGAUCGCAUGUUCAGACCACUACCUGUGUCUGAACUGCCUGACCAGGCUGCGGUCCCAGAGCCAGUUCUGCGGGAUUUGCGGGAAGCCCCUGCCCACCAAGAUCCGGUUCGAGGAGAGCCCUUCCGCACCUCCUUACGAGCCC
 ...((((((.......(((((((((((((((((.(((.(..(((...((((((((.((((((((.(((.((((((((((.......))))))))...)).)))(((((..(((((((((((((((((((....(((((((((((.(((((.((((((((.((.....)))))))))))))..)).)))))))))))....)))))).....)))))))))))))))))))))))))).))).)))))...)))..)...))))))))))))))))))))))))))
+--- Score Breakdown ---
+Total Score: 15578.8
+  - MFE Score: 17030
+  - CAI Score (weighted): -1451.18
 Folding free energy: -170.3 kcal/mol
 CAI: 0.926
-Total runtime: 2.471 s
+Total runtime: 0.595 s
 ===================================================================================================================
 Protein ID: Q88470
 Protein length: 95
@@ -143,15 +163,19 @@ Total Score: 14133.896
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -165.500 kcal/mol
 CAI: 0.881
-Total runtime: 32.004 s
+Total runtime: 27.317 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGGAACUGCAAUAGGACUCAGAAGCCUAGCAGUUCCUCCAACAAUCUGGAGAAGCCUCCACAGGCAGCCGAGUUCCGGAGGACGGCAGAGCCUUCCCUGUACGGCAGAUACAAUUGCAAGUGCUGCUGGUUCGCAGACAAGAAUCUGAUCACAUGCUCAGACCACUACCUGUGUCUGAGAUGUCAUCAGAUUAUGCUGCGGAACAGCGAGCUUUGCAAUAUCUGCUGGAAGCCUCUGCCGACCUCCAUUCGGGUGCCUCUGGAGGCUUCUGCCCCAGAUCUG
 ..((((((((((..((((.((....)))))))))))))).))..(((((((((((((((((((.(((((.((((((...(((((.((((((((.(((((......((((((((...(((((((.(((((((.(((((((.((..((((((((.((((.((((((.(((.....))))))))))))).)))))))).))))))))).)))).))))))))))))))))))))))).)))))))).))))))))))).))))).)))))))))))...)))))).))
+--- Score Breakdown ---
+Total Score: 14030.5
+  - MFE Score: 16370
+  - CAI Score (weighted): -2339.51
 Folding free energy: -163.7 kcal/mol
 CAI: 0.884
-Total runtime: 1.836 s
+Total runtime: 0.478 s
 ===================================================================================================================
 Protein ID: A9JR22
 Protein length: 95
@@ -168,15 +192,19 @@ Total Score: 14411.105
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -165.100 kcal/mol
 CAI: 0.895
-Total runtime: 25.570 s
+Total runtime: 22.002 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCCUGCGGUACAGCAAGGAGGUGAGGGAUCGUCAUGGGGAUAAGGAUCCUGAGGGCAGGAUCCCUAUCACCCAGACGAUGCCUCAGACACUGUACGGCAGAUAUAAUUGUAAGAGCUGUUGGUUCGCCAACAAGGGGCUGAUCAAGUGCUCUAACCAUUAUAUCUGCCUGCGGUGUCUGACCUCCAUGCUGAACCGCACGGACUAUUGCGAGAUCUGUGGGGAGGUGCUGCCCAAGCGGCUCACCUUUGAGACCACUCCCACAGCACCUCCCUACACUCCA
 ((((.((((((((.(((((.((((((((((.((((((.((((((((.(((((((......))))))).)))).)))))))))).))))((((((((((.((((((((((((.((.(((((..((((((.(((.......))).))))))..))))).)).)))))))))))))))))))))).)))))).))))).)))))).)).))))((.(((...(((((((((((((((....((.((((((....)))).)).))....))))))))))))))))))))
+--- Score Breakdown ---
+Total Score: 14466.6
+  - MFE Score: 16740
+  - CAI Score (weighted): -2273.36
 Folding free energy: -167.4 kcal/mol
 CAI: 0.887
-Total runtime: 1.481 s
+Total runtime: 0.412 s
 ===================================================================================================================
 Protein ID: Q27YE6
 Protein length: 99
@@ -193,15 +221,19 @@ Total Score: 12404.266
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -164.500 kcal/mol
 CAI: 0.815
-Total runtime: 33.970 s
+Total runtime: 28.864 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGGCAGAAGCCUUCGAAGCCGAAGGCUCCCCCCACCACUUAUGAGUCCCCCCGCUCGAGCCUGACACCGGACGCUACAGGAUUCGGCCCCGAGUUCUGUAAGUCCUGUUGGUUCGAGCGGAAGGGACUCAUCAAGUGCCAGAACCACUACUUGUGCAUGACCUGUUUGACACUGCUGCUGACAGUGUCAAACAGGUGCCCCGUGUGCAAGUACCCUCUGCCCACCAAGCUGAGGCUGGAGAAGUCGCCCACGGCCCCCCCGCCGGAGGCGACUAACCCUCCACCCUACAGCCCC
 ...((((((((((((.((....)).)))))........((((((((((((((.(((((((((((.((((..((((..(((((((((((....))))))))))).)))))))))))))))))))..))))))))).)))))..........((((((((((((((((((((((((((((....).)))))))))))))))....))))))))))))...))))))).....(((((((.(((((.(((((((..((((......))))..)))))))....))))).))).))))...
+--- Score Breakdown ---
+Total Score: 12104.5
+  - MFE Score: 16100
+  - CAI Score (weighted): -3995.47
 Folding free energy: -161 kcal/mol
 CAI: 0.817
-Total runtime: 2.202 s
+Total runtime: 0.516 s
 ===================================================================================================================
 Protein ID: B0BLK7
 Protein length: 99
@@ -218,15 +250,19 @@ Total Score: 15334.722
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -177.700 kcal/mol
 CAI: 0.884
-Total runtime: 39.483 s
+Total runtime: 33.734 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCUCCAAGAGCUCAAAGAGCUCCGGGUUCGAGAAUGUGCCUUCCCUGGGCCUGAGCCACACGAAUCAGCCUCGGGUGAGCCUGAUUCGUGAGGCCAGGCCCAGCCUGUACGGAAGGUACAACUGCAAGUGCUGCUGGUUUCAGAACAAGAACCUGGUCGAGUGCUCCGACCACUAUCUGUGUCUGAAGUGCAUCAGCAGCAUGCUGCGGCGGGGGCAGAACUGCGAGAUCUGUGGGAAGCCCAUUCCCACACACAUCGCAGUGACCACUGCCCCCACCGCACCCCCGGAGCCU
 .(((((((...))))))).((.((((((((........(((((((((((((((((((.(((.((((((((((.(((....))).)))))))))).)))))))))))).......))))))))))...(((..((((((((((((((((...(((...((((((.......))))))...)))...))))))....)))))))))))))(((((.((((((((.((((((.....((((((((.....)))))))).....)))))).....)))))))).)))))..))))))))))
+--- Score Breakdown ---
+Total Score: 14676.7
+  - MFE Score: 16680
+  - CAI Score (weighted): -2003.27
 Folding free energy: -166.8 kcal/mol
 CAI: 0.904
-Total runtime: 2.433 s
+Total runtime: 0.636 s
 ===================================================================================================================
 Protein ID: Q6UY62
 Protein length: 100
@@ -243,15 +279,19 @@ Total Score: 14123.823
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -168.600 kcal/mol
 CAI: 0.872
-Total runtime: 27.043 s
+Total runtime: 22.992 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCAACAGCAAGAGUAAGAGUAAGCUGUCUGCUAAUCAGUACGAGCAGCAGACAGUGAACUCUACUAAGCAGGUUGCCAUCCUCAAGCGGCAGGCGGAGCCUAGCCUCUAUGGGCGCCACAACUGCAGGUGCUGUUGGUUCGCCAACACCAACCUGAUCAAGUGUUCAGACCACUACAUCUGCCUGAAGUGUCUGAACAUUAUGCUGGGGAAGAGCUCCUUCUGCGACAUUUGCGGCGAGGAGCUCCCCACCAGCAUUGUGGUGCCCAUAGAGCCUAGCGCUCCGCCUCCUGAGGAU
 ...((((((.((...((((.((((..((((((((((..(.......)..))))))))))..))))))))..))..))))))(((((((...((.(((((((((((((.((((((((((((((((....((((((.((((((....)))))).)).))))....(((((((((((.(((.((......)).))))))))))))))(((((((((..(((((((((((((((...)))))).))))))))).)).))))))))))))))))))))))).)))).))))))))))))))))))
+--- Score Breakdown ---
+Total Score: 13803.8
+  - MFE Score: 16540
+  - CAI Score (weighted): -2736.18
 Folding free energy: -165.4 kcal/mol
 CAI: 0.872
-Total runtime: 1.729 s
+Total runtime: 0.444 s
 ===================================================================================================================
 Protein ID: Q27YE2
 Protein length: 101
@@ -268,15 +308,19 @@ Total Score: 14451.955
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -175.400 kcal/mol
 CAI: 0.858
-Total runtime: 39.712 s
+Total runtime: 33.969 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCCAGAACCAGAGUAGGGACAAGCAGAAGGCGAUCCAGAACCAGCCCAAGGACACCGGGAACCGGGCCGACAUCAUCCCCGACGCCACGGGGAUGGGGCCCGAGUUCUGCAAGUCCUGCUGGUUCGAGCGGCGGAGUCUGGUGGCAUGCAACAACCACUACCUGUGCAUGAACUGCCUGACUCUGCUGCUCAGCGUGAGCGAGCGCUGCCCUAUUUGUAAGCUUCCGCUUCCCCAGAAGCUGAAGCUUACAAGUAGCCCCAGCGCUCCUCCAUCGCCUUCUCCUCCUCCCUACUCCCCC
 .((.........))(((((((((..((.((((((((((...((((((((...(((((....(((((((((((....(((((((((......))))))))))))))).)))))....)))))))))))))(((((((((((((.((((((((((.(((.........))))))))..))))).))))))))))))).....(((.((((((((..(((((((((((((((.(((((....))))).)))))))))))))))...))))))))))).)))))))))).))..)))))))))....
+--- Score Breakdown ---
+Total Score: 13733.5
+  - MFE Score: 16760
+  - CAI Score (weighted): -3026.55
 Folding free energy: -167.6 kcal/mol
 CAI: 0.861
-Total runtime: 2.469 s
+Total runtime: 0.641 s
 ===================================================================================================================
 Protein ID: P9WN84
 Protein length: 130
@@ -293,15 +337,19 @@ Total Score: 23928.555
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -271.800 kcal/mol
 CAI: 0.882
-Total runtime: 82.468 s
+Total runtime: 69.671 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAGCGCUGCGGGCGUCCGGAGUACCCGGCAGCGUGCUGCCAUCAGCACGCUGCUGGAGACUCUGGACGACUUCCGCAGCGCUCAGGAGCUGCAUGAUGAGCUGCGGAGGCGCGGCGAGAACAUCGGACUCACCACCGUGUAUCGGACCCUGCAGAGUAUGGCCAGCUCCGGGCUGGUCGAUACUCUGCACACCGAUACAGGUGAGUCCGUGUAUCGCCGCUGCUCCGAGCAUCAUCACCACCACCUGGUGUGCAGGUCCUGUGGAUCUACGAUCGAGGUGGGAGACCACGAGGUCGAGGCUUGGGCCGCCGAGGUGGCCACCAAGCACGGCUUCAGUGACGUCUCCCACACGAUCGAGAUCUUCGGGACCUGCAGCGACUGCAGGUCC
 .(((((((((.(((((((((((((..((((((((((((((....))))))))))))))..))))))))))...))).)))))))))(((.((((((((((((((.(((((..(((((((..(((.((((((((((....((((((((....((((((((((((((((((...)))))))).))))))))))..))))))))))))))))))))).)))))))..)))))))).)))))).((((....))))(((((((((((.((((((.((((((..(((((((((((((((((((..(((((((((((....))))))..))))).))))))).)))..))))))))).)))))))))))).))))))))))).....))))).)))
+--- Score Breakdown ---
+Total Score: 23332.3
+  - MFE Score: 27160
+  - CAI Score (weighted): -3827.69
 Folding free energy: -271.6 kcal/mol
 CAI: 0.863
-Total runtime: 8.915 s
+Total runtime: 3.609 s
 ===================================================================================================================
 Protein ID: P9WN85
 Protein length: 130
@@ -318,15 +366,19 @@ Total Score: 23928.555
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -271.800 kcal/mol
 CAI: 0.882
-Total runtime: 82.707 s
+Total runtime: 69.756 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAGCGCUGCGGGCGUCCGGAGUACCCGGCAGCGUGCUGCCAUCAGCACGCUGCUGGAGACUCUGGACGACUUCCGCAGCGCUCAGGAGCUGCAUGAUGAGCUGCGGAGGCGCGGCGAGAACAUCGGACUCACCACCGUGUAUCGGACCCUGCAGAGUAUGGCCAGCUCCGGGCUGGUCGAUACUCUGCACACCGAUACAGGUGAGUCCGUGUAUCGCCGCUGCUCCGAGCAUCAUCACCACCACCUGGUGUGCAGGUCCUGUGGAUCUACGAUCGAGGUGGGAGACCACGAGGUCGAGGCUUGGGCCGCCGAGGUGGCCACCAAGCACGGCUUCAGUGACGUCUCCCACACGAUCGAGAUCUUCGGGACCUGCAGCGACUGCAGGUCC
 .(((((((((.(((((((((((((..((((((((((((((....))))))))))))))..))))))))))...))).)))))))))(((.((((((((((((((.(((((..(((((((..(((.((((((((((....((((((((....((((((((((((((((((...)))))))).))))))))))..))))))))))))))))))))).)))))))..)))))))).)))))).((((....))))(((((((((((.((((((.((((((..(((((((((((((((((((..(((((((((((....))))))..))))).))))))).)))..))))))))).)))))))))))).))))))))))).....))))).)))
+--- Score Breakdown ---
+Total Score: 23332.3
+  - MFE Score: 27160
+  - CAI Score (weighted): -3827.69
 Folding free energy: -271.6 kcal/mol
 CAI: 0.863
-Total runtime: 9.029 s
+Total runtime: 3.657 s
 ===================================================================================================================
 Protein ID: P0AC51
 Protein length: 171
@@ -343,15 +395,19 @@ Total Score: 28589.221
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -323.400 kcal/mol
 CAI: 0.896
-Total runtime: 104.178 s
+Total runtime: 87.377 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGAGAAGACAACAACCCAGGAGCUCCUGGCCCAGGCUGAGAAGAUCUGCGCACAGCGGAAUGUGCGCCUGACUCCUCAGCGGCUGGAGGUCCUGCGGUUGAUGUCUCUCCAGGACGGGGCCAUCAGCGCCUAUGAUCUGCUGGAUCUGCUCAGGGAGGCCGAGCCCCAGGCCAAGCCACCUACCGUGUACAGAGCCCUGGACUUCCUGCUGGAGCAGGGCUUUGUGCACAAGGUGGAGUCCACCAACUCCUACGUCCUCUGCCACCUCUUUGACCAGCCCACGCACACGAGCGCAAUGUUCAUUUGCGAUCGGUGCGGGGCUGUCAAGGAGGAGUGCGCAGAGGGCGUGGAGGACAUCAUGCACACACUGGCCGCCAAGAUGGGCUUCGCUCUGCGGCACAACGUGAUCGAGGCCCACGGCCUGUGUGCUGCAUGUGUGGAGGUGGAGGCCUGUCGGCACCCUGAGCAGUGCCAGCACGAUCAUAGCGUGCAGGUGAAGAAGAAGCCCCGG
 .((((((.((((.((((((((((.((((.((((...((((((.((.((.(((((((......)))))))..)))).)))))))))))))).))))).))))).))))))))))...((((((((((.((((((((((((((((((..((((((((((..(((((....((((((...((((((.(((((((((((((((((...(((......))))))))))))))))))..(((((...)))))..((((.((((((((((((((((((((((.((((((.(((((.(((.(((((.......))))).)))))))))))))))))))))))..)).))))))))))))))).(((.(((((((((((.(((((......(((((((((.((.(((......))))).)))))))))))))).))))).))))))))))))))))).))))))))))).))))))))))..)))))).)))))))).)))).))))........)))))).
+--- Score Breakdown ---
+Total Score: 28539.2
+  - MFE Score: 32290
+  - CAI Score (weighted): -3750.78
 Folding free energy: -322.9 kcal/mol
 CAI: 0.896
-Total runtime: 16.684 s
+Total runtime: 8.892 s
 ===================================================================================================================
 Protein ID: Q9SLV1
 Protein length: 225
@@ -368,15 +424,19 @@ Total Score: 38392.776
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -423.900 kcal/mol
 CAI: 0.915
-Total runtime: 255.187 s
+Total runtime: 213.188 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGCCAAUCACCUCCAGCUCUGAGACCUUCGCCAGCUUCUUCAACGACUGGCUGUGCCGGCACAGGCAGUUCGUGCAGCAGCUGGCCCACCUUGCCGACGAGACCACCAUCGUGACUCCUAUCGAGGAGGAGUCGCUGGUCAGCAAUUUUCUGAGCCAUUAUCUCCAGUACUACGAGGAGAAGUCCGUGGCCAUGAGCGUGGCCGGGGACGACAUCUACGACUUCUUCAGCCCUCCAUGGCUGUCCUCCUACGAGAAGCUGAUCCUGUGGAUCGGCGGGUUCAAGCCCGGCAUGGUCUUCAAGCUGAUCACUACCAGCGUGAACGAUCUGACCAGCCAUCAGAUCGAUCAGCUGGAGUCGAUCAGGUUGGAGACCAAGCGGCGGGAGCGGGACCUGAUGCGGAGGUUCGCCCUGCUCCAGCAGAGCGUGGGCGAUCCUCUGCUCAUGGUCCCCUUCCGCCGCAUCGGGGUGCUCCGCCUGGGCGAGGGGGAGCAGCCCGAGAUGGAGGACGCCAUGGAGGUGCUGAAGGUGGAGAUGAUCAAGGCUAUGAAGAAUGCUGACCAGCUGCGGUGCGUGACCGUCGGCAAGGUGGUGGAGGUGCUGAACCCCCGGCAGUCCAUCAAGCUGCUGAGGGCUGCCGGGGAGUUCUACCUCCGGCUCAGAGACCUGGGGGUG
 ((....))((((((((((((((((.((...(((((((.((...(((((((.(((((....))))).)))).)))..)).)))))))((((((((((((((.(..((((((((((((((((.......)))))))(((((((((((.(((((..((((((((((((((......(((((.(..((((.(((((((....))))))).))))..).))).))...((((((((((((((((((.(((((((........((((((((...))))))))((((....))))....(((((((((..(((((((((.(((((.(((.((((((((.......)))))))).))))))))))).))))))..))))))))).((((((((((.(((((((((.(((((((.(((((((((((.....))))).)))))).)))))))))).)))))))))))))))).(((((.((((((.(((.....))).)))))).)))))...))))))))))))))))).))))))))))))))))))...))))..))))).))))))))))).)))))).))).))))))))))))))).(((((((..((((((((((((((((.(((......))))))))))))))).))))))))))))))))))))..)))))))))
+--- Score Breakdown ---
+Total Score: 38292.6
+  - MFE Score: 42330
+  - CAI Score (weighted): -4037.36
 Folding free energy: -423.3 kcal/mol
 CAI: 0.914
-Total runtime: 50.877 s
+Total runtime: 35.225 s
 ===================================================================================================================
 Protein ID: Q9CQU5
 Protein length: 252
@@ -393,15 +453,19 @@ Total Score: 38694.054
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -443.700 kcal/mol
 CAI: 0.893
-Total runtime: 229.380 s
+Total runtime: 190.233 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCCGAUGCCGAGAAGAACGCCGUGGCGGAGAAGAACAACGCCGUGGCCACCAAGGAGGUGCUGGCGGAGGCUGCCGCCAUCCUGGAGCCAGUGGGUCUGCAGGAGGAGGCCGAGCUGCCAGCUAAGAUUAUGGAGGAGUUUAUGCGGAACUCCCGCAAGAAGGAUAAGCUCCUCUGUAGUCAGCUGCAGGUGGUCAACUUCCUGCAGACCUUCCUGGCCCAGGAGGACACCGAGCAGUCUCCCGACGCCCUCGCCUCCGAGGAUGCUUCUCGGCAGAAGGCCACGGAGACUAAGGAGCAGUGGAAGGACAUGAAGGCCACUUACAUGGAUCACGUGGACGUGAUCAAGUGCGCCCUGUCAGAGGCCCUGCCCCAGGUCAAGGAGGCCCAUCGGAAGUACACCGAGCUGCAGAAGGCAUUCGAGCAGCUGGAGGCUAAGAAGAGGGUGCUGGAGGAGAAGCUGCAGCUGGCCCAGAAGCAGUGGGUCCUGCAGCAGAAGCGUCUCCAGAACCUGACCAAGAUCUCCGCCGAGGUGAAGCGGCGGAGAAAGAGAGCCCUCGAGAAGCUCGACGGCUCUCAUCAGGAGCUGGAGACGCUGAAGCAGCAGGCCGGCCAGGAGCAGGAGAAGCUCCAGCGCAAUCAGUCUUACCUCCAGCUGCUCUGCUCUCUGCAGAACAAGCUGGUGAUUUCCGAGGGCAAGGCCGAGGACAAGGACGUGAAGGGCAGGGCCCUGACAGCCAAGUCCAAGUCUCCG
 .(((((..((((((((((...(((((((((...........)))))))))((((..(((((((..((((((((((((((((.((((((.(((((.((((((((((((((.((((.(.((((.((((..((((((((((((((((((((((.....))))).......))))))))))))))))))))))))).)))))..))))))))))))))..)))))))))))))....)).)))))))))....)))..)))))))..)).))))))))))))...)))))((((((((..(((....(((...........(((((.((.....(((((((....))))))))).)).)))(((((((.((((((((((((.(((..((..((((.((((((((.((((.(((((((((.((((...(((((((((((((.(((((.((..(((((((((......((((..((((((...........((.(((((.((...(((((((((((..(((((......(((((((((........)))))))))..(((((((.(((((...))))).))))))).)))))..)))))))))))...)).)))))))))))))..))))......)))))))))..))..)))))))))))))))))))))).))))))......)))))))))))))))))))....)).........))).))..))))))))))))))))))))..))).))))))))
+--- Score Breakdown ---
+Total Score: 38466.7
+  - MFE Score: 43630
+  - CAI Score (weighted): -5163.29
 Folding free energy: -436.3 kcal/mol
 CAI: 0.903
-Total runtime: 55.61 s
+Total runtime: 38.982 s
 ===================================================================================================================
 Protein ID: Q8VIL3
 Protein length: 266
@@ -418,15 +482,19 @@ Total Score: 40133.360
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -452.200 kcal/mol
 CAI: 0.909
-Total runtime: 248.318 s
+Total runtime: 352.531 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCCGACGCGGAGAAGAAUGCCGUGGCCGAGAAGAACGCGGUGGCAGAGGAGAAUGCCGUGGCGGAGGAGAACGCCGUGGCAGACAAGAAUGCCACCAAGGAGGUCUUGGCCGAGGCAGCCUCCGUGUUGGAGCCCGUGGGGCUCCCCGAGGAGGCAGAGCUGCCCGCUAAGAUCAUGGAGGAGUUCAUGCGGAACUCCCGCAAGAAGGACAAGCUUCUGUGUAGCCAGCUCCAGGUGGUGAACUUCCUGCAGACCUUCCUGGCUCAGGAGGACAAUACCGACCAGAAUCCAGACGCCCUCGCCUCCGAGGACACAUCUCGGCAGAAGGCCACCGAGACCAAGGAGCAGUGGAAGGAGCUCAAGGCCACUUACAUGGAUCACGUGGACGUGAUCAAGUGCGCCUUGAGCGAGGCCCUGCCCCAGGUCAAGGAGGCCCAUCGGAAGUACACCGAGCUUCAGAAGGCCUUCGAGCAGCUGGAGGCCAAGAAGCGGGUUCUGGAGGAGAAGCUGCAGCUGGCCCAGAAGCAGUGGGUGCUGCAGCAGAAGCGCCUCCAGAACCUGACCAAGAUUUCUGCCGAGGUGAAGCGUCGGAGGAAGAGGGCUCUGGAGAAGCUGGACGGUAGCCACCAGGAGCUGGAGACACUGAAGCAGCAGGCUGGGCAGGAGCAGGAGAAGCUCCAGAGAAAUCAGAGCUAUCUCCAGCUCCUGUGCAGCCUGCAGAACAAGCUUGUCAUCAGCGAGAGCAAGGCUGAUGACAAGGAUGUGAAGGGGCCAGCUCUGCCUCCUAAGAGCCCC
 (((((((((((((((.....((((.(((((((((....(..(((((((........((((((((((........))))))))))........)))))))..)....))))))))).))))..)))))))))))...))))(((((((....(((((((((((((((((.((....((.((..(((((((.....)))))))..)).)).......(((((.((((..((((((((.((((((...(((((((.((.((.....)))))))))))....(((((.((((..((((((.((((((.(((((((.(...(((((((((((((((((.((..((((..((.((((.((.....(((((((((((.((.....(((((((....))))))))).)).)))))))))....))))))))..))))..)).))))..((((.......))))(((((....((((((((......))))))))..)))))((((((((((((.(..((((((((..(((((.......))))))))))))).....).)))))))))))).........)))))))))))))...).)))))))..))))))))))))....)))).))))))))))).))))))))..)))).))))).((((((((.((((((((.((((((((((..((....)).))))).))))).)))))))).))))))))...(((..((((((((((((.........))))))))))))..)))..))))).))))))))))))))..)))))))
+--- Score Breakdown ---
+Total Score: 40015.8
+  - MFE Score: 46480
+  - CAI Score (weighted): -6464.25
 Folding free energy: -464.8 kcal/mol
 CAI: 0.886
-Total runtime: 64.844 s
+Total runtime: 44.08 s
 ===================================================================================================================
 Protein ID: Q76N59
 Protein length: 268
@@ -443,15 +511,19 @@ Total Score: 38852.649
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -474.000 kcal/mol
 CAI: 0.853
-Total runtime: 309.822 s
+Total runtime: 252.269 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGAGAUCGACAGCAAGAUCACCAACUUCGAGGACGCUGGAACUAUCAAUCUGAACCUCCACAACUUUGUUAGCGAGAAGUUCGCUAACAAGCCCAAGGUGCUCAAUGUCGCCAGCCUCGCCAGCAACAGCGUGGACGAGGCUGGCGACAGUGAGCAGAAGGUGUCCUUCCGGAUCAACCAGACCGGAAACAUCUUCUACAGCACAACAACACCGGAGCUGACGUUGGAGAGCAAGAAGCUCUUCAACUCAGUGACGGUGUUGUUUGCUGCCAUGACCAAGGCUCUGGGUGAGAAGGGCCUGAACUUGUUCAACUACGAGGCCGUGGCCUCUCUCAUCCAGAAGUCUGGUUAUUUUGUGGAGGUUCAGAAGUUCCAGAAGAACCUGUCCAUCAAGUCGGGAUCUCUGUCGAUCGACACGCAGAUAAUCCAGCAGCUGAUCCCCGGGCUGACGUCUGGAGCUUCUCUGGACAUCGCGAAGGGUGUGCUGGGGGCACUGAACGGGGAGUUCAGUGCUAGCUCUUCUGAUGAGAAGGUCAAGAUCGCUCACCUGCUGUUCAUCUGCGAGGAGCUGUUCGGUGCCCCCAGCGUCACUGUGCGUCUCUUUUACGCCACAAAGGAGACGCACAAGACGCUGACCAGCAGCCCUUGCCACAAGAGCAGCAGCGUGAGCUUUGAGCUGAAUCAGGAGGCUAGCACCUUCCUGUUCGUGUCCCCAGACACCAUCGCGGAGUUCAGCCAGAAGUUCGAGACUCAGCCCGAGGAGUACAAGAACCUGAUCGAGAAGCUGAAGGGUUAUCUGCCC
 .((..(((((((((..(((((.((.((((.(((((((((((((((.....(((((((((((((((..((((((((((.....))))))))))(((...)))(((((.((((((((((((((((((......).))).)))))))))))))).)))))(((((((((..((((((.((.....))))))))))))))))).(((((.((((((((((..(((((.((((((((((.....)))))))))))))))..)))))))))))))))..(((((((.((((((((((((((.(((((((..(((((......)))))..)).))))).))))))))))).)))))))))).))))))))))))))))))))))).......))))).)))))).))))))))))))))))..)).(((((((((((..(((((((((((((((((((.((((.((((((((((((((.((((((..(((((.((((((((((.((((((((((....((((((((.((((((((....((.(((((...(((((((((((((((....((((((.((((((.(((.....(((((((..((((((((((((((.......)))))))))))))).)))))))))))))))))))))).....))))))))).))))))))))).))..))))))))))))))))))))))))))))))))))))))))).)))))).))))))..)))))))).)))))))))))).)).............))))....)))))..)))))))))))..
+--- Score Breakdown ---
+Total Score: 38324.2
+  - MFE Score: 47450
+  - CAI Score (weighted): -9125.77
 Folding free energy: -474.5 kcal/mol
 CAI: 0.843
-Total runtime: 77.25 s
+Total runtime: 53.822 s
 ===================================================================================================================
 Protein ID: O95229
 Protein length: 277
@@ -468,15 +540,19 @@ Total Score: 47056.049
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -519.100 kcal/mol
 CAI: 0.916
-Total runtime: 272.679 s
+Total runtime: 223.178 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGAGGCCGCCGAGACUGAGGCGGAGGCCGCGGCCCUGGAGGUGCUGGCUGAGGUGGCUGGCAUCCUGGAGCCCGUGGGGCUCCAGGAGGAGGCUGAGCUGCCCGCCAAGAUCCUCGUCGAGUUCGUGGUGGAUAGCCAGAAGAAGGACAAGCUCCUCUGCUCCCAGCUGCAGGUGGCCGACUUCCUGCAGAAUAUCCUCGCCCAGGAGGACACAGCCAAGGGGCUGGAUCCCCUGGCCAGCGAGGAUACCAGCAGGCAGAAGGCCAUCGCAGCUAAGGAGCAGUGGAAGGAGCUGAAGGCUACCUACCGCGAGCACGUCGAGGCCAUCAAGAUCGGGCUGACCAAGGCCCUGACCCAGAUGGAGGAGGCCCAGCGCAAGCGGACCCAGCUGCGCGAGGCCUUCGAGCAGCUCCAGGCCAAGAAGCAGAUGGCCAUGGAGAAGCGGCGGGCAGUUCAGAAUCAGUGGCAGCUGCAGCAGGAGAAGCACCUCCAGCACCUGGCCGAGGUCUCCGCCGAGGUUCGCGAGCGGAAGACCGGGACCCAGCAGGAGCUGGACCGGGUCUUCCAGAAGCUCGGGAACCUCAAGCAGCAGGCCGAGCAGGAGCGGGACAAGCUGCAGAGGUACCAGACCUUCCUGCAGCUCCUGUACACCCUGCAGGGCAAGCUGCUGUUUCCUGAGGCCGAGGCUGAGGCUGAGAAUCUGCCUGAUGACAAGCCUCAGCAGCCCACUCGGCCUCAGGAGCAGUCUACCGGCGACACCAUGGGCAGGGACCCCGGCGUGAGCUUCAAGGCCGUGGGCCUGCAGCCCGCCGGGGACGUGAACCUGCCC
 ((((..(.(((((((((((.((((((((((.((((((((((((((((..(((..(((((((.(((((((((((((...))))))))))).((..((((((((((((((.....(((((.((.(((((((((((.(((((............((((((((((((((.((((((.(((((((..((.(((((....((((((((((((((.(((..(((((....)))))..))))))))...)))))))))...))))).))..)))))))))))))..)))))))....)))))))...))))).))))))))))).)).)))))(((((..(.(((((((......))))).)).)..))))).(((((((..((((.(((.......)))))))..)))))))..((..((((((((((.........))))).)))))..))))))))))))))))..))..)).)))))))..)))....))))))))))).....))))).))))))))))(((((((.(((((((((((((.((..((((......)))).)).))))))))....))))).))))))).((((((..(((..(((((.((((((...(((((((((((.....))))..)))))))))))))....)))))..)))..))))))..(((((((((((((((((((((((....(((.....)))....)))))))))......))))))))))))))))))))..))))).).))))(((((((..((((((((.(.(((...(((((...)))))..)))))))))))).......)))))))
+--- Score Breakdown ---
+Total Score: 46982.7
+  - MFE Score: 51860
+  - CAI Score (weighted): -4877.28
 Folding free energy: -518.6 kcal/mol
 CAI: 0.916
-Total runtime: 76.126 s
+Total runtime: 52.843 s
 ===================================================================================================================
 Protein ID: Q2TBH8
 Protein length: 286
@@ -493,15 +569,19 @@ Total Score: 46286.886
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -515.300 kcal/mol
 CAI: 0.912
-Total runtime: 267.772 s
+Total runtime: 219.733 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGCGCUGCAGAGUCCGAGGUGGAGACCGCCGCCAGGGAGGUGCUGGCAAAGGUGGCCGACAUCCUGGAGCCCGUGGGGUUCCAGGAGGAGGCCGAGCUGCCAGCACAGAUCCUGGCCGAGUUCGUGAUGGACUCCAGGAAGAAGGACAAGCUCCUGUGUAGCCAGCUCCAGGUGGUGGACUUCCUGCAGAACUUCCUGGUGCAGGAGGGCACCGCCCAGGACCAGAAUCCUCUGGCCUCCGAGGACACUUCUAGGCAGAAGGCCUUGGAGGCCAAGGAGCAGUGGAAGGAGCUGAAGGCUACAUACCAGGAGCACGUGGAGGUCAUCACGAACUCCUUGACUGAGGCUCUUCCAAAGGUGGAGGAGGCUCAGAUCAAGCAGGCCCAGCUGCAGGAGGCCCUGAAGCAGCUGCAGGCCAAGAAGCAGAUGGCCAUGGAGAAGCUGCGCAUUGCUCAGAAGCAGUGGCAGCUGGAGCAGGAGAAGCAUCUGCAGAACCUGGCCGAGGCCUCUUCAGAGGUGCGCGAGCGCCAGACAGGCGCUCAGCAGGAGCUGCAGCGCCUGUACCAGGAGCUCGGCACCCUGAAGCAGCAGGCCGGCCAGGAGAAGGACAAGCUGCAGCGCCACCAGACCUUCCUGCAGCUGCUGUACACCCUGCAGGGCAAGCAGCUGUUCAACGAGGCUGAGGCUGAGAUCCCUCAGGAGCUUGACCUGCCCAAGGACAAGCUCCAGCAGGUGACUCAGCCUCAGGAGCAGAAUACCCAGGACACCAUGGGUAGGGAGGCCGACAACCCCCAGCCCGUGGGGGAUGCCGGCCUCCCCUGGUUGCCCGGCAGGCAGCAGCACAAGGAGGAGUCU
 ...((((((((((.((((..(((((...)))))(((((((..(((((((((....(((((..(.((((((((((.....)))))))))))..)))))...)))))))))...))))))).((((((((((((..(((((.(...........((((((((((((((((((((.(((((((..(((((((((...........))))))))).))))))).....(((...((((.((((((((((((.(.(((((....))))))))))))))))))))))....)))..))))))...)))))))...))))))).).)))))..))))))))))))((((((((((.((((((((....)))))))).))))).)))))..((((((((((((((....)))...)))))))..)))).....(((((((.((.((....((((((.(((((((....)))))))))))))....)))).....)))))))....(((((((..(((((((((((.(((((.(((((.((..(((((((((((((....)))).)))))))))....)).))))))))))))))))....))))))))))))....))))...))))))))))...((((((((((...(((((((.....(((((.((((((.(((((((((.......(((((((((((.((((((.((((((((.(((.....))).)))))))).).))).)))))))))))))))))))..((((((((...)).))))))(((((((((.((.((((((.....)))))).)).)))))))))))).)))))).))))))))))))...)))))).))))
+--- Score Breakdown ---
+Total Score: 46059.9
+  - MFE Score: 50850
+  - CAI Score (weighted): -4790.05
 Folding free energy: -508.5 kcal/mol
 CAI: 0.92
-Total runtime: 77.213 s
+Total runtime: 54.872 s
 ===================================================================================================================
 Protein ID: Q9FX68
 Protein length: 302
@@ -518,15 +598,19 @@ Total Score: 48206.686
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -543.700 kcal/mol
 CAI: 0.903
-Total runtime: 330.885 s
+Total runtime: 270.758 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUACAACAACAACCAGUACAGCUUCUCAGGGGAUGAGGACUCCGUGGUGCUGAGCCUGGGCCCCCCUGGUCAGCAGUACCCCAGCCACAACAAGCCGACCAGCACCAAGCCCAGCUCAGACCACGAGUUCAAUCAUCCCCUGACCAAUCCUAAUGGGGUGACGGUGGCCCUGCACAUUGGGCCACCGUCAUCCGAUAAGGAGACCCUGUCUGGCGGCAACAAUCAGGAGGGCCUGACCGCCAGACAGGGUCAGUACUGGAUCCCUUCCCUCUCACAGAUCCUCGUGGGCCCCACCCAGUUCUCCUGCUCCGUCUGCAAUAAGACCUUCAAUAGGUUUAAUAACAUGCAGAUGCACAUGUGGGGACACGGGUCCCAGUACCGGAAGGGACCCGAGUCCCUGCGUGGCACGAAGUCCUCCUCCUCCAUCCUCCGCCUCCCCUGUUAUUGUUGCGCCGAGGGGUGCAAGAAUAACAUCGAUCAUCCUCGCAGCAAGCCCCUGAAGGACUUCCGCACUCUUCAGACCCACUACAAGCGGAAGCACGGCGCCAAGCCCUUCCGCUGUAGGAAGAAGUGCGAGAAGACCUUCGCUGUGCGGGGAGACUGGCGCACACACGAGAAGAACUGCGGGAAGCUGUGGUUCUGCGUGUGUGGGUCAGACUUCAAGCACAAGCGGUCCCUGAAGGACCACGUGAGGGCCUUCGGGGACGGCCAUGCCGCCCACACGGUGAGCGACCGUGUGGUCGGCAUCGGGGAUGCUGACGAGGAUGACGAGGAGGAGGAGGAGGAGGAGGAGGACGACGUGGAGGAGGAGGACGCCCACGAGGAGAAUGUGAGAGGGGAGAAGAACUACGGGAUCCGGUACGAUCACUUUCGGAGAUACGGCCAGAUCUCCGAUGAUAACUAC
 .(((((...........))))).....((((((((((((((((.((((((.(((((.((((((....((((((.((...................)).))))))......))))))))))))))))))))))..)))))))))))....((((.((.(((((((((((((((........))))))))))))))).)).))))(((((((((((((((......(((((....)))))))))))))))))))).((((((((((((((((((((((((..(((((((((((........((((((((.(((((((((((((.((((((.....)))))).))....)))))))((.(((((((((((.((((((((..........)))))))).)))))))))))))(((..(((((((((((((.((((((.(((((..(((((((.(((((((....))))))).)))))))(((.((((((((((((((..((((((((((.((((((((((((((.......((((.((((((((...(((.....)))))))))))))))))))).))))).)))).)))))).(((((..((((.(((((.((((((((...(((((((((......))))))))).)))))))).))))).))))..))))).((.(((((((((((.((.(....)))))))))))))).)).((((((.(((((((((.....))))))))).)))))).)))).))))).))))))))))))))))).)))))))))))))))))))..))))))).)))))))))))))))))))...))))))))))))..........)))))))))))).((((...((((((((.(.....)))))))))))))......
+--- Score Breakdown ---
+Total Score: 47694.2
+  - MFE Score: 53920
+  - CAI Score (weighted): -6225.85
 Folding free energy: -539.2 kcal/mol
 CAI: 0.902
-Total runtime: 92.614 s
+Total runtime: 66.852 s
 ===================================================================================================================
 Protein ID: Q9SGD1
 Protein length: 337
@@ -543,15 +627,19 @@ Total Score: 50687.110
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -576.900 kcal/mol
 CAI: 0.901
-Total runtime: 430.852 s
+Total runtime: 352.709 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAACUCCUAUGAGACUAAGGGGCUCUCUUUUGAGAGCCCCAGUUUCAUCGAGUGGCUGAAGCCACAGAGCUCCACUACCAGCAGUAAGUCUGUGCUCUACCGGGGGAAGACCCGGGAUGCCAUUUCCCGGUCUAACCACCACCAGAGCCAGAUGAACAUGCUGGAGCGGAGCCUGUUCCUGUAUCAGCCACAGGAGCCUCUGAACACCAGCAUUCAGUGUCUUCCUCUCCUGAACAAGCUGAUGGAGAACAACAGCCAGGCCUCCGACAUCAAGGAGGAGAACAAGGAUGAUGUCGUGACCCUCCAGAUCGGGUUCCCCAAGUACCACCGGGGGAGCUCCGAGGACGGGUCCGACAUCACCUUUGAUCACCAGAAGAAGCCCAUCAAGCGGGAGAUUAUCGAGGAUGGGGUGGUGAUGAUGAAGAAGCGGAGGAAGAUGAAGUUCGACGAGGAGAUCAUCGACUCCGACGUGGAGGUGUGCGGGAAGAGGUUCUGGAUCCCCUCUCCCGCACAGAUCCACGUCGGACCCAUGCAGUUCGCAUGUAGCAUCUGCAGCAAGACCUUCAAUAGGUACAACAACAUGCAGAUGCACAUGUGGGGGCAUGGGUCCGAGUUCAGGAAGGGCGCAGAUUCGCUGAAGGGCACCAUCCAGCCCGCAGCGAUUCUGCGCCUGCCCUGCUACUGCUGCGCCGAGGGGUGCAAGAACAACAUCAACCACCCCCGGAGCAAGCCCUUGAAGGACUUCCGCACGCUGCAGACCCACUACAAGCGGAAGCAUGGGUCCAAGCCAUUCUCCUGCGGCAAGUGCGGCAAGGCACUUGCCGUGAAGGGAGAUUGGCGGACCCAUGAGAAGAACUGCGGGAAGCUGUGGUACUGCACGUGCGGAAGUGACUUCAAGCACAAGCGGAGCCUGAAGGACCACAUCCGGUCCUUCGGCUCCGGUCACUCACCCCAUCCUAGUCUCCUGUUUGAUGGGUUUGAGGAGGACACUGAGUGCGUGACCACAGAG
 .....(((((((((((((..(((((((((....)))))))))))))))))...((((((((.((.((((.(((((.((.((((((((..(((((.(((((...((((..(((.((((((.......)))))))))..)).))...))))))))))..)).)))))))).)))))))))....)).))))))))))))).(((((..(((..((((((((((((((((((.((((.....((((.((.....)).))))))))(((((........))))).((.(((((.((((((((.((((((((...(((((((((((..((...))..))))))).))))))).))))))))))))).))))).))........(((((((((((((((((((((....((((((((((((((((..........(((((...(((((..(((.....)))..)))))..)))))(((((((..(((((((((.((((..........)))))))))))))..)))))))(((((((((((..(((((((.(.(((((((((.....((((.....)))).........)))))))))).))))))).)))))))))))(((.((((..(((((((((.((((((..((((........)))).)))))).)))))))))..))))..)))(((((.(((.((((((...((......))...))))))))).))).)).(((((((.(((((((((((.((((((((((((.(..((((...(((((((((..((((.(((((((((((((((((......)))))))))))...)))))).))))))))))))).......))))..).)).)).))).))))))))))))))))..)))))))......(((((((.((((((((......)))))))))))))))))))).)))))))))))))))))))))))))))))))))))))))))))))))))))))....)))))
+--- Score Breakdown ---
+Total Score: 50247.1
+  - MFE Score: 57250
+  - CAI Score (weighted): -7002.89
 Folding free energy: -572.5 kcal/mol
 CAI: 0.901
-Total runtime: 142.082 s
+Total runtime: 99.101 s
 ===================================================================================================================
 Protein ID: Q8W031
 Protein length: 337
@@ -568,15 +656,19 @@ Total Score: 50268.843
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -577.300 kcal/mol
 CAI: 0.895
-Total runtime: 410.977 s
+Total runtime: 334.614 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAGCAACCCCGCCUGCUCCAAUCUGUUCAAUAACGGAUGCGAUCAUAAUAGCUUCAACUACUCCACCUCCCUGUCGUACAUCUACAACUCUCACGGGUCGUAUUACUACAGUAAUACGACCAACCCCAACUACAUCAACCACACCCACACCACUAGUACCAGCCCCAACUCGCCUCCCCUGCGGGAGGCCCUGCCGCUCCUGAGCCUGAGCCCCAUCAGGCAUCAGGAGCAGCAGGACCAGCACUACUUCAUGGACACUCACCAGAUCUCAUCCAGCAACUUCCUGGAUGACCCUCUGGUGACCGUGGACCUGCACCUGGGGCUGCCCAACUAUGGUGUGGGUGAGAGCAUCAGGAGCAACAUUGCUCCUGAUGCUACCACCGAUGAGCAGGACCAGGAUCACGACAGGGGGGUGGAGGUCACCGUGGAGAGUCAUCUCGACGACGACGAUGACCACCACGGUGACCUGCACAGGGGGCACCACUACUGGAUCCCCACGCCCAGUCAGAUCCUGAUUGGGCCCACCCAGUUCACGUGCCCCCUGUGCUUCAAGACCUUCAACAGAUACAACAACAUGCAGAUGCACAUGUGGGGGCAUGGGUCCCAGUACCGCAAGGGACCCGAGUCCCUGCGGGGGACCCAGCCCACCGGCAUGCUGCGUCUGCCAUGUUUCUGUUGCGCCCCCGGAUGCAAGAACAAUAUCGAUCACCCCAGGGCCAAGCCCCUGAAGGACUUCCGGACCCUUCAGACUCACUACAAGCGGAAGCACGGGAGCAAGCCAUUCGCUUGCCGCAUGUGUGGGAAGGCCUUCGCCGUGAAGGGCGACUGGCGGACCCACGAGAAGAAUUGCGGCAAGCUGUGGUAUUGCUCCUGUGGUUCCGACUUCAAGCACAAGAGGAGUCUGAAGGAUCACGUGAAGGCCUUCGGCAACGGGCAUGUGCCCUGCGGGAUCGAUAGCUUCGGGGGCGACCAUGAGGACUAUUAUGAUGCCGCAUCCGAUAUUGAGCAG
 (((((((........)))))..))((((((((((.(((((((((((((((((((((((.....((((((((((((((((..((((....(((((((((((((((((((....)))))))))))....................(((((((((((.((((..((((((((....(((((((....)))))))(((((.((((((((((((((......)))))).)))))))).)))))....(((....(((((((....((((((((..((((((((.......))))))))...)))))))))))))))..)))...))))))))....)))))))))))))))..(((((((((((((....))))))))))))).....)).)))).)).....)))).))))))))))))))))(((((((((((.(.(((((((((....))).))))))).))))))))))).(((((((((((((....(((((........((((((((((...))))))))))....)))))....)))))))))))))...........(((((((......(((((((((((((((((((((((((.((((((((....(((((.(((((....)))))))))))))))))))))).))).)))).))))))))).))))))))))))((((((((((.((........((((((((.((.((((((((.(((((((((((.((((((((.(((((((((((.((..((((((.(.((((((((((((((((..((((((((((..((((((...(((.(((((......)))))..)))...))))))........)))))))))).))))).))))))))))).).))).)))..........))))))))))))).)).)).)))).)))))))....)))).)).)))))).))))))))))))))))))))))....))))).))))))))))..)))))))).))))))))))
+--- Score Breakdown ---
+Total Score: 50173.4
+  - MFE Score: 57590
+  - CAI Score (weighted): -7416.63
 Folding free energy: -575.9 kcal/mol
 CAI: 0.896
-Total runtime: 132.68 s
+Total runtime: 96.536 s
 ===================================================================================================================
 Protein ID: Q8GSP8
 Protein length: 371
@@ -593,15 +685,19 @@ Total Score: 73154.057
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -851.200 kcal/mol
 CAI: 0.851
-Total runtime: 870.354 s
+Total runtime: 688.046 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGCUGAGGUCAGCGGGGCGGGUGGCUGCCGUCGCUCUCCUGGCCCUGUUCGCCCUGGGCUGCGUGAGCGCCGCCGCCAAGCCUAGCACCGACCGCCUGGUGGCCGCCAUCAAGAGCAAGAAUCUGAGUGCUGUGGUGGACGCGUUGAGCGUGAAGGGGCUCGACGUGAACACCCCCGACAGCACUCGGAGGCUGCCCUUGGUGGAGGCCGCCAGGAGUCGGGAUGCUAGGCUGGUGGGGGCGCUCCUGGACCAGGGCGCACUGGCCAGGGUGAGCGACGGCACCACCACCCCGCUGCACCUCAGCAUGCAGGGCGGCAGCGCUGCCAUCGUCAAGCUGCUCCUGGCGCAUGGCGCCGAUCCUAACGCCAAGGAUAAGACCGGCGCCAGCGCCAGGAGCACGGCGGCUGCCGUCAAGGAGCUGGCCGAUCUCCUGAAGCAGUGGGAUGCAAGGGGCGCCAUGGCCUUCGAGGACGAGCCUGGCGCCUGGAUUCGCGAGGAGCGGGACGGCCAGUCCUACUACUGGAAGCCAGCCAACGGCGAGUCUCGGUGGGCAGUUCCGCCGAGCUGUGCGUGGCAGCGGGUGACCGUGCAGGGACACCCAAUUAAGUACAUCAACAGCCUGACAGGGCAGGAGACCACCCGCGUGCCGCCCGCCCUGGCCUGGGCCAGGGUGACGGCCGCGGAUGGCUCCGCCCUGUGGCUGAAUUGGGCGUCCCGCGUGGCAUCCGCUGCCGCCACAGCUCCGGCGGAGCUGCCCGCCGAGCUCGCCGCUGAGCUGGCCAUGCACCCUAACCGGCGGUGGUACAACACCGCCACUAGGGAGUAUGUGUACACCGAUCCCGCUUACGCGACUCCAUGGCGCGAGCUCGUCGACGAGGCCAGUGGCGCCCCUUUCUUCUUCAAUGUGGAGACCGGGGACACCACCUGGGAGCUGCCUGCCGCUCUCGCCUGGACCGAGGUGAUCGAGAGCUCAUCUGGGGCCGACGGCGAGAGCGGCAGCGGCUCCGAGGCGGGUCCCCGGUACUUCCACAACACUGUUUCAGGAGAGGUGGCUUGGUCAGCUCCUGAGGGCAGCCGCCACGUGUUUGUCGAGGCCAGCGCUGCCGACCUG
 ((((((((((((((((((..(((((.(((((((((((((((((((..((.((((((((.(((.(.(((((((.((((((.(((((((((((((..((((((((((.((((((((.(((.(..((((((((((((((((..((((((((((........))))))))))..))))....))))))))))))..)))).)))))))).)))))))))).)))))..)))))))))))))).))))))))))).)))))))).)).)))))))).)))))))))))))))).)))))))).)))))))))).((((.(((((((((((((.(((.(((((((((((((((((.(((((((((((((.......))))).....)))))))))))))))))))).((((((((((.(((.((((((((((((((((((((((((((((((.(.(((((((((((((((((.((..(((((((.(.(((((((((.(((((..((((((((((((((((......)))))..((((((((.(((((((.(((((((((((((((((((((((((((.(((((((((((((.((((((.(((((.(((((((...........(((((..(((((((.((((.(((.(((((.((((..((((((((......)))))))).))))))))).)))))))))))))))))))))))))).))))))))))))))))))))))))))))))).))))))))))))))))))))))))))).)).))))))(((((.(((((...(((((((......)))))))..))))).)))))......))).)))))))).))))).)))).))))).))))))))..)))))))).))))))))))).).)))....((((((((((((((((.((.(((.(((((((.(((((((((((((((((.((.((((((.(....).)))))).)).)))..))))))))))))))))))))).))).))))))))))).)).))))).)))))))))))))))......))))))))))))))).))))))))))....))))).))))).))))))))))).))))
+--- Score Breakdown ---
+Total Score: 73064.1
+  - MFE Score: 85030
+  - CAI Score (weighted): -11965.9
 Folding free energy: -850.3 kcal/mol
 CAI: 0.851
-Total runtime: 296.985 s
+Total runtime: 214.603 s
 ===================================================================================================================
 Protein ID: Q9SVY1
 Protein length: 383
@@ -618,15 +714,19 @@ Total Score: 59518.658
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -697.100 kcal/mol
 CAI: 0.875
-Total runtime: 586.506 s
+Total runtime: 467.121 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGACUGAUCCUUACUCCAACUUCUUCACCGACUGGUUCAAGAGCAAUCCUUUUCAUCACUACCCAAACAGUUCCACCAACCCCAGCCCACACCCACUGCCUCCUGUGACCCCUCCUUCAAGCUUCUUUUUCUUCCCUCAGUCUGGAGACCUGCGGCGGCCCCCACCCCCCCCCACGCCUCCUCCCUCCCCCCCCCUGCGGGAGGCGCUGCCGCUGCUGUCUCUGUCACCAGCAAACAAGCAGCAGGACCACCAUCACAAUCAUGAUCAUCUCAUCCAGGAGCCCCCGUCCACGUCCAUGGACGUGGACUAUGAUCAUCACCACCAGGAUGAUCAUCACAACCUGGAUGACGAUGAUCAUGAUGUGACGGUGGCCCUGCACAUCGGCUUGCCAUCUCCUAGCGCCCAGGAGAUGGCAAGCCUGCUGAUGAUGAGCAGCAGCAGCAGCUCCUCCCGCACCACCCACCACCAUGAGGACAUGAACCACAAGAAGGACCUGGAUCAUGAGUAUUCUCAUGGUGCGGUGGGGGGGGGGGAGGACGACGACGAGGACAGCGUGGGGGGGGAUGGGGGCUGCCGCAUCUCCAGACUGAACAAGGGGCAGUACUGGAUCCCCACGCCCAGUCAGAUCCUGAUUGGGCCCACCCAGUUCAGCUGCCCCGUGUGCUUCAAGACGUUCAACAGAUACAAUAACAUGCAGAUGCACAUGUGGGGGCAUGGGUCCCAGUACCGCAAGGGACCCGAGUCCCUGCGGGGGACCCAGCCCACCGGCAUGCUGCGUCUGCCCUGUUAUUGCUGCGCCCCAGGGUGCAGGAAUAACAUCGACCAUCCCCGCGCCAAGCCGCUGAAGGACUUCCGCACACUUCAGACACAUUACAAGCGGAAGCACGGCAUCAAGCCCUUCAUGUGUCGGAAGUGUGGGAAGGCCUUCGCGGUGCGCGGGGACUGGCGGACCCACGAGAAGAAUUGUGGGAAGCUGUGGUAUUGUAUCUGUGGGAGCGACUUCAAGCACAAGAGAAGCUUGAAGGAUCACAUCAAGGCAUUUGGGAAUGGGCAUGGGGCCUAUGGAAUUGAUGGGUUUGAUGAGGAGGAUGAGCCUGCCAGUGAGGUGGAGCAGUUGGAUAACGAUCACGAGUCUAUGCAGAGCAAG
 ((...(((((.(((.(((((((.(((((((.((((((...((.((.(((((((((((((..(((((..((((((((....((((((((((..((((.(((((..(((((....((((((((((((((((........((((((((((((..((((((((((((((.((((((((((((.((((((((((((((((((((.(((((.(((((.(((((((.(((.((((.(((((........(((((.(((((.((((.(((((((((((((((((((((.......(((((((((....))))))))).(((((((((........))))))))).....))))))))).)))))))))))))))).))))).))))).....(((((((((((((((.......)))))))))))))))))))).)))))))))))))).))))).))))).)))(((((...((((((((((((((((.(((...........))).)))))....))))))))))).)))))))))))))))))........)))))..)))))))))))).))))))))))))))))))))))))))....(((((((((((((........((((((((((...))))))))))....)))))...)))))))).(((((((.(((.(((((.((((((((((((.(((((((((((((((((((((((.((((((((....((((.((((((....)))))))))))))))))))))).))).)))).)))))))))..(((((((.(((((((....))))))).)))))))(((.((((((((((((...(((((.(((((.(((((.((((((((.(((((((........((((...(((.....)))))))))))))).))))))))))))).))))))))))))))))))).)))))).(((((((......))))))).....))).))))))))))))..))))).))).))))))))))))))))))))))))))))...)))))..))))..))))).)))))....)))))))).))))).)))))))))))))..))))))))))..))))))).)))))))))).)))))...))((.(((...)))))
+--- Score Breakdown ---
+Total Score: 59375.1
+  - MFE Score: 69530
+  - CAI Score (weighted): -10154.9
 Folding free energy: -695.3 kcal/mol
 CAI: 0.876
-Total runtime: 199 s
+Total runtime: 151.411 s
 ===================================================================================================================
 Protein ID: P0DW87
 Protein length: 399
@@ -643,15 +743,19 @@ Total Score: 70761.272
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -805.900 kcal/mol
 CAI: 0.884
-Total runtime: 843.611 s
+Total runtime: 652.201 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUCCGGCGCCGAGGAGGCCGGCGGCGGCGGGCCCGCCGCCGGGCCCGCCGGCGCCGUGCCUGCCGGCGUCGGCGUCGGAGCUGGACCAGGAGCAGCCGCAGGUCCUGCAGCUGCCGCCCUCGGCGAGGCGGCCGGUCCGGGCAUCCCGGACGAGGCCGCCCUCGCCGGGGCGCGGCAGCUGCAGGAGGCGGCCGGCGACCCCGACGCUCCACCGAAGAAGCGGCUGCGGGCCGCCGAGGCCGCCGAGGCGGCCGCAGCCGCUGUGGCCGCCGGCAGCGGGAAGCUGGAGGAGCGGCUGUACUCCGUGCUGUGCUGCACUGUGUGCCUGGACCUGCCCAAGGCCAGCGUAUAUCAGUGCACCAACGGGCACCUGAUGUGCGCUGGCUGCUUCAUCCACCUUCUGGCUGACGCCCGGCUGAAGGAGGAGCAGGCCACUUGCCCCAACUGCCGCUGCGAGAUUUCUAAGAGCCUGUGCUGUAGAAAUCUCGCAGUGGAGAAGGCGGUGAGUGAGCUGCCCUCCGAGUGCGGGUUCUGCCUGCGGCAGUUCCCGCGCUCUCUGCUGGAGCGUCACCAGAAGGAGGAGUGCCAGGACCGGGUCACACAGUGCAAGUACAAGCGGAUCGGGUGCCCCUGGCACGGGCCGUUUCAUGAGCUGACCGUUCAUGAGGCGGCCUGUGCCCACCCGACCAAGACCGGGAACGAGCUCAUGGAGAUCCUGGAUGAGAUGGAUCAGUCCCAUAGGAAGGAGAUGCAGCUCUACAACUCGAUCUUCUCACUGCUGAGCUUUGAGAAGAUCGGGUACACAGAGGUGCAGUUCCGGCCCUAUCGGACUGACGAUUUCAUCACCAGGCUCUACUAUGAGACUCCCCGGUUCACCGUGCUCAAUCAGACAUGGGUGCUGAAGGCCAGGGUGAACGACAGCGAGAGGAACCCCAACCUCUCCUGUAAGCGCACCCUGAGCUUUCAGCUCCUGCUGAAGAGCAAGGUGACCGCUCCUCUGGAGUGCAGCUUCCUGCUGCUGAAGGGGCCAUACGAUGAUGUGCGGAUCAGCCCCGUGAUCUAUCACUUCGUGUUCACCAACGAGAGCAACGAGACAGAUUACGUGCCUCUGCCCAUCAUCGAUUCGGUGGAGUGUAACAAGUUGCUGGCCGCCAAGAACAUCAACCUGCGGCUGUUCCUGUUCCAGAUCCAGAAG
 (((.(((((((((.(.(((((((((.(((((((((((....))))))))))).))))).)))).)))))))))))))((((.(((((.(((((((((((((((((((((((((((((((((((((((((((((((.(((((((...)))))))..))))))).))))))))).)))))))))))))))(((((((((((((....(((((((((((((..(((((((((.(((((((..((...))..))))))))))))))))((((((.((((((((((((((((((((((((((......(((((..(((((((((((((((((((((.((((.....(((((((((((((((((((.((...)))))).)))))))))))))))((....(((.((((((((.(((((((((((.((.(((((.((((..((((((((((..((.(((((((((((((((((..((......)).)))))))))))))))))))..)).))))))))..)))))))))(((((((((..(((((...)))))..))))))))))).))))).)))))))))))))).)))..)))))).))))).))))))))))).))))).)))))(((((((.....(((((((((((((((((((((.....)))))))))))))))))))))))))))).....((((((...(((((((((((((.((((((((((((.(.(((((((.(((((..((((.((((.((((...((((((((((((((..((...))..))))))))))))))....)))).)))).))))...))))).)))))))).)))))))..))))).))).))))))).)))))))))(((((.(((((..((((.((.(((.((((((((((((((((..(.((((.((((((........))))))))))..)..))))))).)))))))))))))))))).))))).)))))))))))))).......))))))))))))))))..).)))))).((((((((.(((((...((..((((((((.((...((((((((........))))).))))).)))))))).)).))))).)))))))).))))))))))))).....)))))))))))))...........)))))))))))))))).))))).)))....)
+--- Score Breakdown ---
+Total Score: 70291.6
+  - MFE Score: 81210
+  - CAI Score (weighted): -10918.4
 Folding free energy: -812.1 kcal/mol
 CAI: 0.872
-Total runtime: 288.586 s
+Total runtime: 230.753 s
 ===================================================================================================================
 Protein ID: P0DW89
 Protein length: 399
@@ -668,15 +772,19 @@ Total Score: 70879.651
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -814.700 kcal/mol
 CAI: 0.876
-Total runtime: 834.567 s
+Total runtime: 655.182 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGAGCGGCGCAGAGGAGGCCGGCGGCGGCGGCCCGGCGGCCGGGCCGGCCGGAGCCGUGCCUGCGGGGGUGGGCGUCGGGGUGGGCCCCGGCGCCGCCGCCGGCCCUGCAGCUGCCGCCCUCGGCGAGGCCGCCGGUCCGGGCAUCCCGGACGAGGCCGGCCUCGCCGGGGCGCGGCAGCUGCAGGAGGCCGCCGGGGACCCCGACGCCCCCCCCAAGAAGCGGCUCCGGGCGGCCGAGGCCGCCGAGGCCGCCGCCGCCGCCGUGGCCGCCGGCAGCGGGAAGCUGGAGGAGCGGCUGUACUCCGUGCUGUGCUGCACUGUGUGCCUGGACCUGCCCAAGGCCAGCGUAUAUCAGUGCACCAACGGGCACCUGAUGUGCGCUGGCUGCUUCAUCCACCUUCUGGCUGACGCCCGGCUGAAGGAGGAGCAGGCCACUUGCCCCAACUGCCGCUGCGAGAUUUCUAAGAGCCUGUGCUGUAGAAAUCUCGCAGUGGAGAAGGCGGUGAGUGAGCUGCCCUCCGAGUGCGGGUUCUGCCUGCGGCAGUUCCCGCGCUCUCUGCUGGAGCGUCACCAGAAGGAGGAGUGCCAGGACCGGGUCACACAGUGCAAGUACAAGCGGAUCGGGUGCCCCUGGCACGGGCCGUUUCAUGAGCUGACCGUUCAUGAGGCGGCCUGUGCCCACCCGACCAAGACCGGGAACGAGCUCAUGGAGAUCCUGGAUGAGAUGGAUCAGUCCCAUAGGAAGGAGAUGCAGCUCUACAACUCGAUCUUCUCACUGCUGAGCUUUGAGAAGAUCGGGUACACAGAGGUGCAGUUCCGGCCCUAUCGGACUGACGAUUUCAUCACCAGGCUCUACUAUGAGACUCCCCGGUUCACCGUGCUCAAUCAGACAUGGGUGCUGAAGGCCAGGGUGAACGACAGCGAGAGGAACCCCAACCUCUCCUGUAAGCGCACCCUGAGCUUUCAGCUCCUGCUGAAGAGCAAGGUGACCGCUCCUCUGGAGUGCAGCUUCCUGCUGCUGAAGGGGCCAUACGAUGAUGUGCGGAUCAGCCCCGUGAUCUAUCACUUCGUGUUCACCAACGAGAGCAACGAGACAGAUUACGUGCCUCUGCCCAUCAUCGACAGCGUGGAGUGCAACAAGCUCCUCGCUGCCAAGAACAUCAAUCUGCGCCUGUUCCUCUUCCAGAUCCAGAAG
 (.((((((((((((.(((((.(((((((((((((((((((((.(((((.((((((((((..((..(((((.((((((((((((...((((((((.....(((...((((((((((((((((((((((((((((((.((((((.....))))))..)).)))))))))))))).)))))))))))))).)))))))))))))))))))))))))))).))..)))))))))).)))))..)))))))).))))))))))))))))((((((.((((((((((((((((((((((((((......(((((..(((((((((((((((((((((.((((.....(((((((((((((((((((.((...)))))).)))))))))))))))((....(((.((((((((.(((((((((((.((.(((((.((((..((((((((((..((.(((((((((((((((((..(((....))).)))))))))))))))))))..)).))))))))..)))))))))(((((((((..(((((...)))))..))))))))))).))))).)))))))))))))).)))..)))))).))))).))))))))))).))))).)))))(((((((.....(((((((((((((((((((((.....)))))))))))))))))))))))))))).....((((((...(((((((((((((.((((((((((((.(.(((((((.(((((..((((.((((.((((...((((((((((((((..((...))..))))))))))))))....)))).)))).))))...))))).)))))))).)))))))..))))).))).))))))).)))))))))(((((.(((((..((((.((.(((.((((((((((((((((..(.((((.((((((........))))))))))..)..))))))).)))))))))))))))))).))))).)))))))))))))).......))))))))))))))))..).)))))).((((((((.(((((...((..((((((((.((...((((((((........))))).))))).)))))))).)).))))).)))))))).(((((.(((((.......))))).))))).........))..)))))))).)))).)((((........))))
+--- Score Breakdown ---
+Total Score: 70441.3
+  - MFE Score: 80850
+  - CAI Score (weighted): -10408.7
 Folding free energy: -808.5 kcal/mol
 CAI: 0.878
-Total runtime: 311.942 s
+Total runtime: 219.192 s
 ===================================================================================================================
 Protein ID: Q8W030
 Protein length: 412
@@ -693,15 +801,19 @@ Total Score: 60466.875
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -718.900 kcal/mol
 CAI: 0.871
-Total runtime: 820.524 s
+Total runtime: 633.984 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGCUGUUCUCCACGGUGCUGAGUCACAGAACCCUGUACAUCCUGACAUGCCCAAAUACGCUGAUCCACAGCUACACCCACCCCCACAUUCACGCGUAUUUGGCAUUCACAGGGUUCCUGACUCAGCUGCACCACCUGGAGAUCAGCUGUCUCCUGCUGCUCUUCUUCUCGCUGAGCAGCCUCCUCAAGCUCAUGGCCGAUCCCGACUGCAUCUUCCGGAACGGGUACGUGGACUAUUACAACUACUCCUUCAAUUAUGCUACAAGUCUGAGCCGCAUCUACAAUAGCCACGACUCCUUCUAUUACCCUCAUCAGACCACCAAUCCCAACAUUAACGAGAACCCUAAUCUCACAUCUCCUGACAGCCCUCCCCUGCGGGAGGCGCUGCCGCUGCUGUCCCUGUCCCCCAUUCACAAGCACCAGGAGCCCACCGCCAACCACCAUGAGUACUAUUUCAUGGAGACCACCGAGACGUCGUCCAAUAGCAACUUCCUGGACCAGUGCCAGGAUAGCUAUCGGCACGACGUCACGGUGGAUCUGCACCUGGGCUUGCCGAACCUGGGGGACGGGGGCAGCAGCAGCAGCGACGUGGUCCUGGACUCCACGGACCACCAGGAGGGCCACCAUGAUCAUCAUCAGGAUCAGGGCCUGGAGGUGACCAUGGCCUCUGAUCAUGAUGAUGAGCAUGGUGGCCUUCAGCGGGGCAACCAUCUGCAUCACUUUUGGAUCCCCACUCCCUCUCAGAUUCUCAUGGGCCCUACCCAGUUCUCGUGCCCCCUGUGCUUCAAGACCUUCAAUAGGUACAACAACAUGCAGAUGCACAUGUGGGGGCACGGGAGCCAGUACCGGAAGGGCCCUGAGAGUCUGAGAGGGACCCAGCCAACAGCGAUGCUGAAGUUGCCCUGCUACUGCUGCGCCCCGGGGUGCAAGAACAACAUCGACCACCCCCGGGCGCGGCCCCUGAAGGACUUCCGCACCCUGCAGACCCACUACAAGCGGAAGCACGGGGUGCGGCCCUUCGCCUGCAGGAGAUGUGGGAAGGCGUUCGCCGUUAAGGGGGAUUGGCGGACUCAUGAGAAGAAUUGUGGGAAGUUGUGGUAUUGUAGCUGCGGCUCAGACUUCAAGCAUAAGAGGAGCCUGAAGGACCACGUGAAGGCCUUCGGGAAUGGCCACGUGCCCUGCUGCGGGAUCGACCAUGAGGAGGAGGAGGCUGCCAGCGACGUGGAGCAGCAGGAG
 ((((((.((((((.((((((((((((..(((((((((.......((.(((((.((((.((((((.........................))).))).)))))))))))))))))))).)))))))))......))))))))).)))).))(((((((((((((.(...((((((.(((((((((((...(((((((.((((((((.(.(((...........((((((((((.(((((.......((((((...(((((((..((((((((((((((.(((((((.((((((((((((.(.(((...(((((.((.((.((((((((....((((((.(((((((..((((((((((((((.(((.((((((....))))))((((((.(((((((((((((((((((((((.(((((.(((((.((.............(((((((......)))))))(((((((((.((((((((((.(((((....((((((.......))))))..))))).)).)))))))).)))))).))))).))))))))))..)))..)))))))))))))))))))).))))))..((((((((((...))).)))))))...(((((((((((((.(((((((((.(((((((((((((......))).)))).)))))).))))))))).)))))))))))))(((((((((((..((.(((((.((.((((........(((((((((((((((((.(((((((.((..(((((((((((((((((((.((...((((.....)))).............)).)))))...)))))))))))))).......)).)))))))))))))))))))))))).....)))).)).))))).)).)))))))))))...(((((((((.((((((...((......))...)))))).)))))))))...((((((....((((((((((.....((.((...)).)).....)))))))))).)))))).)))))))))))))))))))).))))..))))))..)))))))).)).)).)))))...))).).)))).))))))))))))))).))))))))))))))..)))))))))))))((((((((.((.......)))))))))))))))))))))))))))).))))))))).)))))))...))))))))))))))))).).)))))))))))))
+--- Score Breakdown ---
+Total Score: 60533.2
+  - MFE Score: 72140
+  - CAI Score (weighted): -11606.8
 Folding free energy: -721.4 kcal/mol
 CAI: 0.869
-Total runtime: 309.582 s
+Total runtime: 217.066 s
 ===================================================================================================================
 Protein ID: P32527
 Protein length: 433
@@ -718,15 +830,19 @@ Total Score: 65791.339
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -760.600 kcal/mol
 CAI: 0.888
-Total runtime: 800.563 s
+Total runtime: 589.422 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUUCUCUCUCCCUACUCUGACCUCCGACAUCACCGUGGAGGUGAACUCCUCGGCCACCAAGACCCCUUUCGUCCGGCGGCCAGUCGAGCCUGUCGGCAAGUUCUUCUUGCAGCACGCGCAGCGGACUCUCCGCAAUCACACUUGGUCUGAGUUCGAGAGAAUUGAGGCCGAGAAGAAUGUGAAGACUGUGGACGAGUCCAAUGUGGAUCCCGAUGAGCUGUUGUUUGACACUGAGUUAGCAGAUGAGGAUCUGCUGACUCACGACGCCAGGGACUGGAAGACCGCCGACCUGUAUGCUGCGAUGGGCCUUAGUAAGCUGCGCUUUCGGGCCACCGAGAGCCAGAUUAUUAAGGCCCAUCGCAAGCAGGUCGUGAAGUACCAUCCUGACAAGCAGAGCGCCGCCGGGGGCUCUCUUGAUCAGGAUGGUUUCUUCAAGAUCAUCCAGAAGGCCUUCGAGACCCUGACCGACUCGAACAAGCGGGCCCAGUACGACUCGUGCGAUUUCGUGGCCGACGUGCCCCCUCCCAAGAAGGGCACCGACUACGAUUUCUACGAGGCGUGGGGGCCCGUGUUCGAGGCCGAGGCCAGGUUCUCGAAGAAGACUCCCAUCCCUUCUUUGGGGAAUAAGGAUUCCUCAAAGAAGGAGGUGGAGCAGUUUUACGCCUUCUGGCACAGGUUCGACAGCUGGCGGACCUUCGAGUUCCUGGACGAGGACGUGCCAGACGACAGCUCCAAUCGGGACCACAAGCGCUACAUCGAGCGCAAGAACAAGGCUGCGCGUGACAAGAAGAAGACUGCCGACAACGCUCGGCUGGUCAAGCUGGUCGAGAGGGCGGUGUCCGAGGAUCCACGGAUCAAGAUGUUCAAGGAGGAGGAGAAGAAGGAGAAGGAGCGCAGGAAGUGGGAGCGGGAGGCCGGGGCCCGGGCGGAGGCGGAGGCCAAGGCCAAGGCCGAGGCCGAGGCCAAGGCCAAGGCCGAGUCCGAGGCCAAGGCCAACGCCUCCGCCAAGGCCGACAAGAAGAAGGCCAAGGAGGCCGCCAAGGCCGCCAAGAAGAAGAACAAGCGGGCCAUCCGGAAUUCCGCUAAGGAGGCCGAUUACUUCGGCGAUGCUGACAAGGCUACCACCAUCGAUGAGCAGGUCGGCCUGAUCGUCGACUCGCUCAACGAUGAGGAGCUGGUCAGCACCGCCGAUAAGAUCAAGGCCAACGCAGCAGGGGCGAAGGAGGUGCUGAAGGAGUCCGCGAAGACCAUCGUGGACUCCGGCAAGCUUCCUUCGUCCCUGCUGUCCUACUUCGUG
 .((((((.(((((((.((((..(((((((((((.(((((((.......(((((((.((((.....((.(((((.(((((((((((((((((.((((((((..(((((((((...((((((((((((((((((((((.(((((((((((((.(((((....))))).)))))))).....)))))....)))))).))))))..(((((.((((((((((((((((((((.((((((((((((((((....)))))))))))))(..(((((((((((.((((.((((((((((((.(((((((((((((((((((((.(((.((((((((....))))))))))).)))))))))))))))))).)))((((.(((((.((((((((((((((.(((((.((....)).))))))))).))))))))))..))))).))))..(((((((((((((((((.((((.((..(((((((..((((((((..((((.((((((.((..((((((.((..((((((..((....)).)))))))).))))))..)))))))).)))).))))))))))))))).....)).)))).))))))))(((((((((((((((((((((((((((....))))))))))))))).))))).).))))))..))))))))).)))))))........)))))..)))).))))))))).))..)..))).)))))))))))))..)))))))))))).(((((......))))).........)))))))))).)))))))))...))))))))..))))))))))))..))))).))))).)).)))).)))))))))))))).....))))))...))))).)))).))..))))).))))))((.(((((((((((((((..((((((((((((((((((((..((((..((((..((.(..((((..(((....)))..))))..).))..))))..))))..))))))))))..((((..(.....)..))))..((.((((.....)))).))...............))))))..))))..)))))))..(..((((((((...((((((.(((((((..((((.((..(((((.(((((.(((((((......))))))).))))).))))).)))))).))))))).))))))...))))..))))..)((((((((((((((((((((..((..(((((((((((......)))))))))))..)).)))))))))))))))))))))))))))).))
+--- Score Breakdown ---
+Total Score: 65169.5
+  - MFE Score: 77020
+  - CAI Score (weighted): -11850.5
 Folding free energy: -770.2 kcal/mol
 CAI: 0.872
-Total runtime: 287.996 s
+Total runtime: 224.799 s
 ===================================================================================================================
 Protein ID: Q9Y7I8
 Protein length: 442
@@ -743,15 +859,19 @@ Total Score: 71121.813
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -793.500 kcal/mol
 CAI: 0.911
-Total runtime: 843.148 s
+Total runtime: 607.446 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUCCGCCGGCGACAGCAUCCAGCUCUUCCCCCCCACCACGAAGCAGGCCAUCGAGGCCAGCUUCGUGCCCCACGGGAAGAUCAGCCCUCUGAUCAAGAGGGCUGUGGAGCCCGUGGGGCCCCUCUUCCUGGCCCACGCCAGGCGCCAGCGUCACGGGAGAACCUUCUCCGAGGACGAGCGCCUGGAGGUGAAGAACAAGGUCCAGGAGGAGGUGAAGGAGGAGUCCGAGGACGAGGAGGAGGAUCCUGCCAUGCUCCGCGCCGACCCCAAGGAGUGGAAGCAGCAGGAUCACUACGCCGUCCUCGGACUCUCCAAGUAUCGGUACAAGGCCGAUACUGAGCAGAUCAAGAAGGCACAUCUGAAGAAGGUGCUGAAGCACCACCCCGACAAGAAGGCCGCUUCUGGGAACAUCAACGACGACUCCUUCUUCAAGUGCAUCCAGAAGGCCUACGAGAUCCUCUCCGACCCUGUGCGGCGGCGGCAGUUCGACUCCGUGGACGAGAACGCGGACGUCGAGCCACCGGAGUCCACAACCAAGGAGACCUUCUUUGAGUUGUGGACUCCGGUGUUCGAGUCCGAGGCUAGGUUCAGCAAGAAGCAGCCUGUGCCUAGCCUCGGCACCAUCGAGUCUACCCGGGCCGAGGUCGACAACUUCUACAAUUUCUGGUACAACUUCGACUCCUGGAGGAGCUUCGAGUACCUGGACAAGGACAUCCCCGACGACGGGGAGUCCAGGGACAACAAGCGCUUCCAGGAGAAGAAGAACAGAUCCGAGCGGCAGAAGAACAAGGCCAGGGACAACGCCAGGUUGCGGAACCUGGUGGACACCGCCCUGGCCUCUGACCCUCGGAUCAAGCUGUUCAAGGAGCAGGAGAAGGCCGCCAAGGCCGCCAGAAAGUGGGAGCGGGAGGCCGGGGCCCGGGAGGCUGCCGCCGCCGCACAGAAGAAGAAGGAGGAGGAGGAGCGGCGGGCCGCGGAGGAGGCCGCCGCCAAGGCCUCCGCCGCGGCCGCCAACAAGAAGGCCAAGGAGGACAAGAAGAAGGCCCAGAAGCGGGACAAGAAGGUGGUGAAGAAUGCCCUGAAGGAUUUCAACUACUUCAGCGCCACAGAUGUGCCUUCUGCUGAGCACGUGGACAGCGUGCUCAAGGACGUGGACGUGAUCAUGUCCAAGCUGGGGGAGGGAGAGCUGGGGCAGUUGGCGGCGGACAUCAAUGCGGAGAAGGCCGCCGGCGCUGCUAGCGUGCAGGCCGUGUUCGAUAAAUUCGCCAAGAUGUUUAUCGAGCGCGGCAGCAUGAGCAGCGCCGACGUGGUCUUCUUCGCACAG
 ((((((((((.((((.((.((((((((((((((((((..(((((((.((((.....)))).)))))))((((((((((.....(((((((((.....))))))))).....)))))))))).((((((((((((((((.((((((((...((((...(((((....)))))...)))).))))))))..)))........)).)))))))))))....(((.(((((((((((((..(.((..((((((((..((((((((.((........)).))))).))))))))))).)).)..)))))))))))))))).(((((((((.....)))))))))..........((((((((((((((.....(((((((((((((((((............(((((((((((................((((((((..((.(.(((....(((((......((((((((..(((((((((((((((((((((((((((((((........)))))).)))))))(((((((((((((((((((((.......))))).)))))))))))))))).((((((((((((((((((.((((........)).)).)))))))))))).))..))))((((.((((((((..((((..(..(((((((..((((((((....((((..((((((((((.((((...((.(((((((.......((((((....))))))))))))).))...)))).))))))))))..))))....((((((((.((((((.......((((((((....(((((((((....))))))))).......)))))))))))).))))))))))...((((((...)))))).....((((.....)))))))))))))))))))..)..))))..))))))))))))))))))))))))))))........)).))).)))))..(((.((((((((.(((((((........))))))).))))))))))).......)))))..)))).))..)))))))))))))))))))........)))))))..(((..((.....))..))).....)))))))))).))))))))))))))..(((((((((.....))))))))).(((((((........)))))))....)))))).)))))))))))))).)))).))))))))))(..(((((((((((((((((((((((((..(((((..((((((((((((((((((.....)).)))))))))))))))).)))))))))))))))..)))))))))))))))..)
+--- Score Breakdown ---
+Total Score: 71291.8
+  - MFE Score: 79520
+  - CAI Score (weighted): -8228.19
 Folding free energy: -795.2 kcal/mol
 CAI: 0.911
-Total runtime: 312.56 s
+Total runtime: 235.493 s
 ===================================================================================================================
 Protein ID: Q04584
 Protein length: 542
@@ -768,15 +888,19 @@ Total Score: 86741.015
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1029.500 kcal/mol
 CAI: 0.861
-Total runtime: 1505.432 s
+Total runtime: 1059.969 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCCAGUCCAGGGACACCUGGGACUAGGAUGACCACCACCGUGAGCAUCAACAUCAGCACCCCCAGCUUCUACAACCCCCAGAAGAAGUUUGCUCCGGUGGUGGCUCCUAAGCCCAAGGUGAAUCCCUUCAAGACUGGAGGGACAUCUGAGUCCUCUCAGCCCCAGCCCCCCGGGACUGGGGCUCAGAGGGCUCAGAUCGGAAGGGUGGGGGAGAUCCCGGUGAGCGUGACAGCCGAGGAGCUGCCUCUGCCUCCUCCCCCCCCCCCGGGGGAGGAGCUGAGCUUCAGCUCCAACUGCGCGUUCCCGCCCCCUCCCCCACCCUUCGAGGAGCCAUUCCCACCGGCCCCGGACGAGGCCUUCCCCAGUCCUCCACCCCCCCCUCCUCCCAUGUUCGACGAGGGGCCGGCGCUGCAGAUCCCACCUGGGUCUACGGGGUCAGUGGAGAAGCCACUGGCCCCGAAGGCCCACGUGGAGAUCAGCAGCGCCCCCAGGGACCCCACCCCACCGUUUCCCAGCAAGUUCACUCCAAAGCCCUCCGGCACGCUGAGUUCUAAGCCUCCGGGGCUCGACAGCACACCCGCACCGGCUCCUUGGGCUGCUCCCCAGCAGCGCAAGGAGCCGCUCGCUAGUGUGCCGCCUCCACCGUCCCUGCCUUCUCAGCCAACAGCCAAGUUCACUCCACCUCCUGUGGCCAGUAGCCCCGGGUCCAAGCCCGGGGCUACUGUGCCAAUGGCCCCCUCAAAUUCUACACGGUACCCGACUUCUCUGCAGACACAGUUCACUGCACCUAGCCCCUCCGGCCCGCUGAGCAGGCCCCAGCCUCCCAACUUCACCUACGCUCAGCAGUGGGAGAGGCCCCAGGUGCAGGAGAAGCCUGUGCCUACAGAGAAGUCGGCUGCCGUGAAGGAUAUGAGGAGGCCAACGGCUGAUCCCCCCAAGGGGAACAGCCCCCUGACCAUGAAGGAGGUGGAGGAGCUUGAGCUGUUGACCCAGAAGCUGAUGAAGGACAUGGACCACCCCCCCCCGGUGGAGGCGGCCACUAGCGAGCUGUGCGGGUUCUGUCGGAAGCCCCUGAGUAGAACUCAGCCUGCCGUGAGGGCUUUGGACUGCCUCUUCCACGUGGAGUGUUUCACAUGCUUCAAGUGCGAGAAGCAGCUGCAGGGGCAGCAGUUCUACAACGUGGAUGAGAAGCCUUUCUGUGAGGACUGCUACGCCGGAACACUGGAGAAGUGUUCCGUGUGUAAGCAGACCAUCACAGAUAGGAUGCUCAAGGCCACCGGGAACAGCUACCACCCGCAGUGCUUCACGUGCGUGAUGUGUCACACUCCACUGGAGGGGGCAUCCUUCAUCGUGGAUCAGGCUAAUCAGCCUCACUGCGUGGACGACUACCACCGGAAGUACGCCCCCCGGUGUAGCGUCUGCAGUGAGCCGAUUAUGCCUGAGCCCGGGAAGGACGAGACGGUGCGGGUGGUGGCCCUGGAGAAGAACUUCCACAUGAAGUGCUACAAGUGCGAGGACUGCGGAAGGCCUCUGUCCAUCGAGGCCGAUGAGAAUGGCUGCUUCCCCCUGGACGGCCAUGUGCUGUGCAUGAAGUGCCACACCGUGCGCGCCAAGACAGCCUGC
 ((((((.((((((((.((((((((..(((((.(.(((((((((.(((((.................(((((((.(........).)))))))))))))))))))))))))))..)))).))))..((((((((....)))))))).(((((((((((((.(((((((((((...))).)))))))).)))))))))))))..((((((((((((((....(((.(((((((.(((....(((((((.(((.((.(((((((((......))))))))))).)))...)))))))..)))))))))))))....))))))))))))))(((.((((((((.((.((((((.((((((((((((((.(((((((((((...((((((.((........)).))))))..((((((((.((((((((.(((((((.((((((((((((.....)))))))))))).))))))).)))).)))).)))))))).((((((.(((((((((((((((((.............(((((((((((((((((.(((((((((((...(((.((((((((((((...((((((((.(((((((((.((((((....)))))).)))))))))(((((((((((.((((((((((((((((.((((((((((((((((((((((((((.(((((((((((.((((((((((((((((((....)))))))))))))).)))).(((((.(((((.(((((.(((((((.((((((((((((.((.((((((((.((((((((.(((.((((.((..((((((((((......)))...............))))))).)).)))).)))...))))))))..)))..))))).)).)))))))))))).))))))).))))).))))).)))))..(((((.(((((....))))).)))))............)))))))))))))))))).)))))))........))))).))))).)).))))...........))))))))))))))))))))))).)))))))).))))))..)))))).)))))))))))))).))))).)))))))))))).(((((((((((.(((((((((..((((....(((.(((((.((((((.((((.((((.(((.(((((.....((((.((((...(((.(((((((((.((((((((((((((((((.....))))))))).))))).)))).)).))))))).)))...))))...))))..))))).))).)).)).)))))))))).))))).)))))))..))))))))))))))))))))((((((.(((.((.(((((((((((.((.(((((((..(((((.(((.((((((...........))))))))))))))))))))))).))))).)))))).))))))))))).))))))))).)))))).))))))))...((.(((((.....))))).))....))).)))))))).)))))))))).))))...).))))).)).)))))))).)))..))))))))))))))(((((((.(.((..(((((((...))).)))))).))))))..))
+--- Score Breakdown ---
+Total Score: 86460.9
+  - MFE Score: 102430
+  - CAI Score (weighted): -15969.1
 Folding free energy: -1024.3 kcal/mol
 CAI: 0.863
-Total runtime: 725.71 s
+Total runtime: 490.496 s
 ===================================================================================================================
 Protein ID: Q62523
 Protein length: 564
@@ -793,15 +917,19 @@ Total Score: 98012.633
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1150.200 kcal/mol
 CAI: 0.860
-Total runtime: 1672.068 s
+Total runtime: 1111.776 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCCGCCCCAAGGCCACCACCCGCCAUCAGCGUGUCCGUGAGCGCCCCCGCAUUCUACGCCCCCCAGAAGAAGUUUGCCCCUGUGGUGGCUCCGAAGCCCAAGGUGAAUCCCUUUCGCCCUGGGGAUUCGGAGCCACCAGUGGCUGCGGGGGCCCAGCGGGCACAGAUGGGGCGCGUCGGGGAGAUACCGCCACCUCCUCCCGAGGACUUCCCGCUGCCUCCCCCUCCCCUGAUUGGGGAGGGGGACGACAGCGAGGGGGCGCUGGGGGGGGCCUUCCCCCCCCCUCCUCCUCCAAUGAUCGAGGAGCCGUUCCCCCCGGCUCCUCUGGAGGAGGACAUCUUCCCCAGUCCUCCUCCACCAUUGGAGGAGGAGGGGGGGCCGGAGGCCCCCACCCAGCUGCCCCCUCAGCCUCGGGAGAAGGUGUGCAGUAUCGACCUUGAGAUCGAUAGUCUGUCAUCCCUGCUGGAUGACAUGACUAAGAACGAUCCCUUCAAGGCCAGGGUGAGCAGCGGGUACGUGCCCCCCCCGGUGGCCACCCCCUUCGUGCCCAAGCCCAGCACGAAGCCGGCCCCGGGGGGCACGGCCCCGCUGCCACCCUGGAAGACACCAUCUUCUUCUCAGCCGCCCCCUCAGCCCCAGGCCAAGCCACAGGUGCAGCUGCACGUGCAGCCCCAGGCUAAGCCGCACGUGCAGCCGCAGCCUGUGAGCUCGGCCAACACCCAGCCGAGGGGGCCGCUGAGCCAGGCUCCCACCCCGGCCCCGAAGUUUGCCCCGGUGGCUCCCAAGUUCACCCCCGUGGUGAGCAAGUUCAGCCCCGGGGCACCUUCGGGGCCGGGGCCCCAGCCUAACCAGAAGAUGGUGCCCCCCGACGCGCCCUCAUCUGUGUCCACUGGGUCCCCGCAGCCACCCAGCUUCACCUAUGCCCAGCAGAAGGAGAAGCCACUGGUGCAGGAGAAGCAGCACCCUCAGCCACCUCCUGCUCAGAAUCAGAACCAGGUCCGCUCCCCCGGCGGACCUGGCCCUCUGACUCUGAAGGAGGUGGAGGAGCUGGAGCAGCUGACCCAGCAGCUGAUGCAGGACAUGGAGCACCCCCAGAGGCAGAGCGUGGCCGUCAACGAGAGUUGCGGCAAAUGCAAUCAGCCUCUGGCCCGGGCCCAGCCUGCCGUCAGGGCGCUGGGUCAGCUGUUCCACAUCACCUGCUUCACCUGCCACCAGUGCCAGCAGCAGCUGCAGGGGCAGCAGUUCUACUCUCUGGAGGGCGCCCCCUAUUGCGAGGGGUGCUACACGGACACGCUGGAGAAGUGCAAUACCUGCGGGCAGCCGAUCACCGACAGGAUGCUGAGGGCGACAGGCAAGGCCUAUCACCCUCAGUGUUUCACCUGUGUGGUGUGCGCCUGCCCGCUGGAGGGCACUUCUUUCAUUGUGGAUCAGGCCAACCAGCCCCACUGCGUGCCUGAUUACCACAAGCAGUACGCCCCCCGGUGCUCCGUGUGUAGUGAGCCCAUUAUGCCGGAGCCCGGGCGGGACGAGACUGUGCGGGUGGUGGCCUUGGACAAGAAUUUUCACAUGAAGUGCUACAAGUGUGAGGAUUGCGGGAAGCCCCUGUCCAUCGAGGCCGAUGACAACGGGUGCUUCCCGCUGGACGGCCAUGUGCUGUGCCGGAAGUGCCACAGCGCUCGGGCACAGACC
 ((((((((((((((((((((((((((...(((((((((((((((((((((((((.....(((((.(((((((((.(((((((((((((((((((((((.((((.((((((.....)))))).))))..)))))))))))))((((((((((((((((((.((((((((((((((((((((((((.(((((.(((((((.(((((((((.((....(((((.(((((((((((.....))))))))))).).))))((((((((((((((((((((((((.((((((((((((((((((((...(((((((((.......)))))))))(((((((((((..........))))))))))).))))))))))))))))))))..)))))))))).)))))).))))))))))))))))))).))))).)).)))))..(((((((((((.(((((((((((((.....)))))))).)))))....)))))...))))))((((((((.((((((((..((((((((((..((.((((.....((((((((.........))))))))..))))))))))))))))..))))))))))))))))....(((((((((((.((((((.((((((((.((....((((.((((((((((((.(((((((((((((((...)))).....))))))))))).))).)))))).))).))))........)).)))))))).))))))..(((((....((((((((((((((..((((((((.((((.....(((((((.....)))))))......)))))))))))).))))))))))))))....)))))....)))))))))))..))))))))))))).))))))))))).))))))))))))))))))...(((((.(((.(((...)))..))).)))))((((((((((((.(((((((....(((..(((((((((..(((((.(((((.(((((((((((.....)))))))))))...))))).))))))))))))))..))).((((((((((((((((((..((((((((((.(.(((.((.((.((((((((.((((((.((((.((((....))))))))..))))..)).))))))))...))))))))))))).)))))...))))))))))))))))))......))))))).))))).))))))).((((....))))))))))))).).))))....))))).)))))........)))).)))))))).)))))))))))))(((((((((..(.((.((((((((.((..((((((((((((((((((((.((.(((.....))).)).))))))))))....))))).)))))..)).)))))))).)))..)))))))))...(((((((((((((..(((((.....))).)))))))))..))))))(((((.((((((((((.((((((.((((((((....))))))))))))))))))).))).))..)))))))))))))))))))))).....(((((((((((............)))))))))))(((((((((((((((.(((((....))))))))..))).))))))))).)).)))))))(..(((((((.(.(((((....)))))).)))))))..)
+--- Score Breakdown ---
+Total Score: 98142.6
+  - MFE Score: 115150
+  - CAI Score (weighted): -17007.4
 Folding free energy: -1151.5 kcal/mol
 CAI: 0.86
-Total runtime: 787.017 s
+Total runtime: 513.914 s
 ===================================================================================================================
 Protein ID: Q15942
 Protein length: 572
@@ -818,15 +946,19 @@ Total Score: 103785.362
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1233.300 kcal/mol
 CAI: 0.843
-Total runtime: 1970.805 s
+Total runtime: 1242.972 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCCGCCCCGCGGCCAAGUCCCGCAAUCAGCGUGUCCGUGUCUGCGCCCGCCUUCUAUGCGCCCCAGAAGAAGUUCGGGCCGGUGGUGGCUCCGAAGCCCAAGGUGAAUCCCUUUCGCCCUGGGGAUUCGGAGCCACCACCGGCCCCUGGGGCGCAGCGGGCGCAGAUGGGGAGGGUGGGGGAGAUUCCCCCCCCUCCCCCAGAGGACUUUCCUCUGCCCCCUCCUCCUCUGGCGGGGGACGGGGACGAUGCGGAGGGGGCCCUGGGGGGGGCCUUCCCCCCCCCGCCCCCUCCCAUCGAGGAGUCUUUUCCUCCAGCCCCGCUGGAGGAGGAGAUUUUUCCCAGUCCCCCUCCCCCGCCAGAGGAGGAGGGGGGGCCAGAGGCUCCAAUUCCUCCACCUCCUCAGCCCAGGGAGAAGGUCUCCAGCAUCGACCUGGAGAUCGACUCCCUGUCUAGCCUGCUGGAUGACAUGACCAAGAAUGACCCAUUCAAGGCUAGGGUCAGCUCUGGGUACGUGCCGCCACCUGUGGCAACGCCUUUCAGCUCGAAGAGCUCUACCAAGCCCGCGGCAGGGGGGACCGCCCCCCUGCCGCCUUGGAAGAGCCCUUCGAGCUCCCAGCCGUUGCCACAGGUGCCGGCACCUGCCCAGAGCCAGACCCAGUUCCACGUGCAGCCGCAGCCUCAGCCCAAGCCCCAGGUGCAGCUGCACGUGCAGAGCCAGACUCAGCCCGUGAGUCUGGCUAACACUCAGCCCCGGGGGCCCCCGGCCUCCUCACCUGCUCCUGCACCCAAGUUUUCUCCCGUGACCCCCAAGUUCACCCCUGUGGCCAGUAAGUUUAGCCCGGGGGCCCCUGGGGGGAGCGGGUCCCAGCCGAACCAGAAGCUCGGGCACCCCGAGGCUCUGUCGGCUGGGACCGGCUCCCCCCAGCCCCCGAGCUUUACUUACGCCCAGCAGCGGGAGAAGCCUCGGGUGCAGGAGAAGCAGCACCCUGUGCCCCCCCCGGCACAGAACCAGAACCAGGUGAGGAGCCCGGGGGCCCCCGGGCCGCUGACGCUGAAGGAGGUGGAGGAGUUGGAGCAGCUGACCCAGCAGCUCAUGCAGGAUAUGGAGCACCCCCAGAGACAGAACGUGGCCGUGAACGAGCUGUGUGGACGCUGCCACCAGCCCCUCGCCCGGGCCCAGCCCGCGGUGAGGGCGCUGGGGCAGCUGUUCCACAUAGCUUGCUUCACGUGCCACCAGUGCGCCCAGCAGCUGCAGGGGCAGCAGUUCUACUCUCUGGAGGGUGCUCCAUACUGCGAGGGCUGCUACACGGACACGCUGGAGAAGUGCAACACCUGCGGGGAGCCUAUCACAGACCGCAUGCUGAGAGCAACGGGGAAGGCCUACCAUCCCCAUUGCUUCACGUGUGUGGUCUGUGCUAGGCCCCUGGAGGGCACUUCCUUCAUCGUGGACCAGGCCAACCGCCCUCACUGCGUGCCCGACUACCACAAGCAGUAUGCCCCUCGCUGCAGCGUGUGCAGCGAGCCCAUUAUGCCUGAGCCUGGUCGGGACGAGACAGUGAGGGUGGUGGCCCUGGACAAGAACUUCCACAUGAAGUGCUACAAGUGCGAGGACUGCGGGAAGCCCCUGUCCAUCGAGGCCGAUGACAACGGGUGCUUCCCGCUGGAUGGGCACGUGCUGUGUCGCAAGUGCCACACAGCACGUGCCCAGACC
 ((((((((...)))))))(((((((((.(((((((((((((((((((((((((......((((((((((.........((((((((((((((((((((.((((.((((((.....)))))).))))..))))))))))))))))))))))))))))))))))))))))).((((((((.((((((...))))))))))))))(((((((...))))))).((((((((((((((((((((((.((((((((((.(((((((((...((((((((....)))))))).)))))))))))))((((((((((((((((((((...))))))))))))))))))))...)))))).))))))))))))))))))))))(((.(((..(((((((((((((((((((((((((.(((((((..(((((((((.......)))))))))..)))))))..((((((..((((((.(((........)))...))))))))))))(((((.((((((((((.((((((.((((((((((((((.((...(((((((((.(((((.(((((...((((((((((((....))))))))))))))))).))))).)))))))))...)).)))))))))))))).)))))).))))))))))..))))).....((((((((((.(((.(((..((....))...)))))).))))))))))...(((((((((((.....))))))))))).....((((((((((((((((((((.((((((((((((((((((((((.((.((((((((((.................(((.(((..((((((..(((.(((((((...((((((((((.((((((((((((..((((..((((.(...).))))..)))))))))))))))).))))))))))))))))).)))..))))))))))))..)))))))))).)).)))))))))))..........(((((((......))))))).........))))))))))).)))))))))))))))..))))).)))).)))))))))))))))))))))..))).)))((((((((.(((((..(((((((((((((((((((.((((((((((((((((((((((((((((((((((((.((((((((((((((((((...))))).)))))))).))))))))))).)).)))))))))))).)))))).)))))...(((((((.((....))..)))).))))))))..))))))).))))))))))))))))).)))))))).)))))))))))))).(((((((....(((.(((((.(((((.(((((((((((((((((.(((((.(((((.((....)).))))).)))))))).)))))))))))))).)))))))))).))))))))))((((((.(((((((((((((.(((((((((((((.((((((((((...((.(((..(((...(((((((((.....)))))))))..)))..))).))....)))))))).)).).))))))))))))))))).))).........))))))))))).........)))).)))))(((((((((((((((.(((((....))))))))..))).))))))))))((.((((((((((((((((.((....)).))))))))))))))))..))
+--- Score Breakdown ---
+Total Score: 103296
+  - MFE Score: 122790
+  - CAI Score (weighted): -19494.4
 Folding free energy: -1227.9 kcal/mol
 CAI: 0.843
-Total runtime: 984.785 s
+Total runtime: 578.008 s
 ===================================================================================================================
 Protein ID: Q5RA78
 Protein length: 591
@@ -843,15 +975,19 @@ Total Score: 90633.757
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1041.500 kcal/mol
 CAI: 0.892
-Total runtime: 2998.328 s
+Total runtime: 1602.075 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUGGGAGCGGCUGAACUGUGCUGCUGAGGACUUCUACUCCAGGCUGCUGCAGAAGUUCAACGAGGAGAAGAAGGGCAUCAGGAAGGACCCCUUCCUGUAUGAGGCAGAUGUGCAGGUCCAGCUGAUCUCCAAGGGGCAGCCUAAUCCACUGAAGAACAUCCUGAACGAGAACGACAUCGUGUUCAUCGUGGAGAAGGUGCCCCUGGAGAAGGAGGAGACCAGCCACAUCGAGGAGCUCCAGUCCGAGGAGACCGCCAUCAGCGACUUCAGCACCGGCGAGAACGUCGGCCCCCUGGCACUGCCCGUGGGGAAGGCAAGGCAGCUGAUCGGGCUCUACACGAUGGCUCAUAACCCCAAUAUGACCCAUCUGAAGAUCAACCUGCCCGUCACUGCCUUGCCUCCCCUCUGGGUGCGCUGCGACAGCAGCGACCCAGAGGGGACUUGUUGGCUGGGGGCCGAGCUGAUCACCACCAACAAUAGCAUCACUGGGAUCGUGCUGUACGUGGUGUCAUGCAAGGCGGACAAGAACUACAGCGUGAACCUGGAGAACCUCAAGAACUUGCACAAGAAGAGGCACCACCUCUCUACUGUGACAAGUAAGGGGUUCGCCCAGUACGAGCUGUUCAAGUCUUCCGCCUUGGAUGACACCAUUACAGCAUCCCAGACUGCUAUUGCCCUGGACAUCAGCUGGUCCCCAGCCGACGAGAUUCUCCAGAUUCCACCUCUGAGUUCAACGGCCACGUUGAACAUCAAGGUGGAGUCUGGAGAGCCCCGCGGGCCCCUGAACCACCUGUACAGGGAGCUGAAGUUCUUGCUGGUGCUGGCUGAUGGCCUUCGGACUGGAGUGACCGAGUGGCUGGAGCCUCUGGAGGCGAAGUCCGCCGUCGAGCUUGUUCAGGAGUUCCUGAACGACCUGAACAAGCUCGACGGCUUCGGGGACUCCACCAAGAAGGACACCGAGGUGGAGACCCUGAAGCACGACACUGCCGCCGUGGACAGGAGCGUGAAGCGCCUGUUCAAGGUGCGCAGUGAUCUGGACUUCGCCGAGCAGCUGUGGUGCAAGAUGAGCAGCAGCGUCAUCAGCUACCAGGAUCUGGUGAAGUGCUUCACCCUGAUCAUCCAGAGUCUGCAGAGGGGGGAUAUCCAGCCCUGGCUGCAUUCAGGGAGCAACAGCCUCCUGUCCAAGCUGAUCCAUCAGUCCUACCACGGGACGAUGGAUACAGUGAGCUUGUCCGGCACGAUCCCAGUGCAGAUGCUGCUGGAGAUCGGGCUGGACAAGCUGAAGAAGGAUUACAUUUCCUUCUUCAUUGGACAGGAGCUGGCCUCCCUGAAUCACCUGGAGUACUUUAUCGCCCCCUCUGUGGACAUCCAGGAGCAGGUGUACAGGGUGCAGAAGCUUCACCACAUCCUGGAGAUCCUGGUGAGCUGCAUGCCCUUCAUCAAGUCGCAGCACGAGCUGCUCUUCAGCCUGACCCAGAUCUGCAUCAAGUAUUACAAGCAGAACCCGCUGGACGAGCAGCACAUCUUCCAGCUGCCCGUCCGGCCCACUGCUGUGAAGAACCUCUACCAGUCUGAGAAGCCUCAGAAGUGGAGGGUGGAGAUUUACAGUGGGCAGAAGAAGAUCAAGACAGUGUGGCAGCUGUCUGAUUCUUCUCCCAUUGACCACCUGAAUUUCCACAAGCCCGACUUCUCCGAGUUGACUCUGAACGGCAGCCUGGAGGAGAGGAUCUUCUUCACCAACAUGGUCACCUGCUCCCAGGUCCACUUCAAG
 ((.(((((((((.(((.(((((.((.(((((((((((.(((((((((((((((((.((.((((..(((((((..((((..((((((((...))))))))..(((.((((((.((..((((..(((((((((((.((((((.(((..(((((.((.((((((..((..((....)).))..)))))).)))))))..))))))))))))))).(((((...((((((((.(((.(..((((((((((((((.....(((((((((.....((((((((((((((((.(((((.((((((((..((((((((((..((((((((((.(((.((((((((.((.(((((.(((((.......))))).))))))).))).......))))))))))))))))))((((((((((((.((((((....))))))))))))))))))(((((((((((((((((.(((((((..(((....((((((((...((((((...(((((((.((((((((((.(((((((((..(((...(((((.((...((((.(((((((....((((((((((((.((((.....)))))))..)))).)))))..)))))))..))))..)).))))).....)))))))))))).)))))))))))))))))))))))..))))))))...)))..)))))))))))))))))))))))).(((((((((((((((((.(((((((((((....)))))))).))))))))))))))))))))))))))))))............))).))))).))))).)))))))))))))))))))))))))))))))))))))))..))))))))))))..)))))...(((((((((((.(((((((((((((((((.(((....)))..)))))))))))))))))(((((((((.(((((((..(........)..))))))).)))))))))..((((((((((((.((((((((.((.....)).)))))))).)))).)))))).)))))))))))))(((((((((((.(((..(((((((((((((.(((((((((.(((((((.(((((((((.((.((((((((((.(((.((((((((((((((((((((....((((.((.((.((((((((((...((((.(((((((((((((((((((((.((((.......))))))))))).))))..(((((((((((.((((((((((((....)).))))).))))).)))))))))))((((((((((.......))))))))))))))))))))))))..)))))))))))))).)).))....)))).)))))))))))))).))..)))...)))...))))))).))..))))))))).)))))))))...)))))))))))).)))...))))).....))).))).)))))))).)))))..)))))).)))))).)))....((((.(((((.....((((((((.(((((..........))))).))))))))...)))))))))....(((((((...((((((....)))))).)))))))((((((((((((((((((.((((((..(((.(((((((......)))))))))))))))))))))))......)))))))))))..))))..)))))))..))))))))))..))))))))))))).)))))....)))))).)).)))))))).))))))))).))(........)
+--- Score Breakdown ---
+Total Score: 90192.3
+  - MFE Score: 103690
+  - CAI Score (weighted): -13497.7
 Folding free energy: -1036.9 kcal/mol
 CAI: 0.892
-Total runtime: 1224.74 s
+Total runtime: 735.235 s
 ===================================================================================================================
 Protein ID: Q6IRM9
 Protein length: 597
@@ -868,15 +1004,19 @@ Total Score: 96936.304
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1083.300 kcal/mol
 CAI: 0.909
-Total runtime: 3326.410 s
+Total runtime: 1633.855 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUGGGCGGAGCGCCAUCGCGCUGCUGUGGAGCUGCAGCAGUUCCUCAGCAGCGUGUAUGAGCAGGUGAAGAAGGAGGAGUCCCUCGGUCCCUUCCAGUUCAAGGAUGACAUCCAGGUGCAUGUGGUGUGCGACGGCCACUGCAAGCCCCUGGAGUCAUUCUGCUCCGGGUCAGAGGUUCUCUACAUCCUGGAGAAGAAGCCUCUGACCCUGGAGGACAAUGUGCUGGAUGAGACCGAGAACAACGAGGGCAUCUCCUUCUACACCUCACUGCAGGAGAUUCCCCAGCCUCAGGCCAUUCCGACCAUGCGGGCUCGGCAGUUCCUCACCUCAUACACGCUGACCCACAACCCGAACAUGGUCCAGCUGAACAGCGGAGCCCCUGUGAAGGUGCUGCCUCCCUUGUGGGUCCGGUGCGACUGUUCAGACGCCGAGGGGACUUGUUGGCUGGGGGCCGAGCCCAUCAAGUCCAGCCGGAAUGAGAUCACCGGGAUGUCAUUCCGGACUGUGACUUGCGCCGGCCCCACAGCCGACAAGUCCACCUUCCCCAGUCUGGACAGUCUGCGCCAGGCCCACAAGGAGAGGCACUACUCUUCAGUGAUGCAGACCAGGGGCUUCGCUCAGUACGACCUGUUCGGGUGCAACACUGUGGAGAACAGCGUGAUUGAGAGCCAGUCCAGCGUGACAGUCGACUUCGUGUGGAACGGAGUGGAGAGGAUUCUGCAGCUCCCCCCUCUGGCCAGCGCCGCCACCUUGAACAUCAAGGUGGAGAGCGGGGACCUGCGGAGUCCUGUCUACUCCGUCUACAAGGAGCUCGACUUUCUGCUGGUGCUGGCUGAGGGACUGAAGACCGGCGUGACGGAGUGGCCUGAGACUGGGGAAACUAAGUCUGCAGUGGACCUGGUGCAGCUGCUCCUGAAUGACCUGAAGAACAAGGUGGACGGGCUGACCAGUUCCGUGUCCAAGAAGGACAACGAGAAGAUCAAGUCCGACACCGCAGCCGUCGACUGCAGCAUCCAGUCCUUCAUCACCGAGAGGGGGGACCUGGAUUUUGCAGAGAUGCUGUGGUGUCGGAUGAGAAAGUCCGUGUCCUCUUACCAGGACGUCGUGAACUGCUUCAGCCUGGUGAUCCAGAGCCUGAAGAAUGGCGAGGUCCACCCAUGGAUCCACAGGGGGUCCUCUUCAGCCUUGUCCAAGCUGAUCCAGCAGUCAUACCAUGGGAAGAUGCAGUCCGUGUCCCUGACCGGACUGACUCCCAUGCGUAUGCUGCUGGAGAUCGGCUUGGACAAGAUGAAGAAGGACUACAUCUCCUGUUUCAUUGGGCAGGACCUCGCCACCUUCAACUAUCUGGAUUACUUCAUCAGUUCUUCAGUGGACAUUCAGGAGCAGGUGCAGCGGGUCAAGAAGCUCCACCACAUGCUGGAGGUUGUCGUGGUCUGCAACGCUUUCCUGAGUCUGGGGCACGAGAACCUGUUCCCCCUGACCCAGUCAUGUCUGAAGUAUUACAAGGAGAAUCCUUGGAAUGAGCAGCACGUCUUCCAGCUGCCCAUCCGGCCGUCUGUGAUCUCCACCUUCUACCAGAACAGUCACCCCCAGACUUGGAGGGUGGAGAUCAUCAGCGGCCAUGGGCAGAAGGAGGUGAAGACCACGUGGCAGCUGACCUCCCGGAGGCCAGUUGACCACGUGAGCUUCGCCGUGCCAGACGUGCCUAUAGACAUGACUAUCUCAGGGGAGAACGAGGAGAUCGUGUACUACCCGACUCAGGUGAGCUGCAGCCAGGUCAACUUCUGC
 ((((((..((((((((((((((((((((.(((((((...))))))).)))))))))).))).))(((((.(((((((((.(((((((((((.(.((((((.((((((((((.((((((.((.(((((((.((....))))))))).)).)))))))))))))).(((((((((((((((((((((.....))))))....))))))))))).)))).....)).)))))).).)))))))........)))).))))))))).)))))(((((((((((.((((((((.((((((((((((((..(((((.((.((..(((((((((..((((..(((((((.(((((((((((((((.((((..(((((...((((((((((((((((((((.(((((((((((((((((.(((((((((((((((((...(((((((((((((((((((((((((.((....((((((((((((((((((.(((.....))).))))))))).))).)))))).))))))))).)))))))))))))).)))).....)))))))))))).))))).))))))))))).)))))).))).)))))...........)))))))))))))))))..))))))))))))).......))))).)..)))))))..))))(((((((((((((.((.((((((((((.((((((.(((((((((.((((((((((((.(((((.(((((((....))).(((((((((...))))))))))))).))))).)))))))))))).))))))))))))))).)))).)))))).)))))))).))))))))))))))))..)))).))))).)))))))))))))).)))))))).))...)))))))))((((((.((((.(((((((((((((.((((((((((..((((((((((((((.(((((((((((((((((.(((((.((.((...((..(((((((((((((((.(((..((((((.((((((((((((.(.......).)))))).)))))).)))))).))))))))))))))))))..))...)))))))))))))....))))).)).))))))..))))))))((((((((((...(((((..(((((((((((.((((..((...(((((((((((((((((..((((((((((((((((((((((.((((((((((((.....(((((((.(((...))))))))))..))))))).)))))))))))))..)))))))))))))).)))))).)))).....))))))).))..))))..))))))))))).)))))....)))))))))))))))).))))))))).)..))))))))))))).)))).)))))).....))))).))))))((.((((((((.(.(((.(((((..((((.((((((((.(((((((((...((((((((((((((...(((((((((((.(((((..((((((...))))))..)))....(((((((((((..((((((((..(((((.(((((((((((((((((((.......((((.......)))))))))))))))))))).))))))))))))))))..)))(((((((..(((((((((((((.((((...)))).)))))).)))))))..))))))).....)))))))))).)))))))))))...))))))).)))).)))...))))))....))))))))))).)))))))))))).).))))))))))
+--- Score Breakdown ---
+Total Score: 96811.8
+  - MFE Score: 111140
+  - CAI Score (weighted): -14328.2
 Folding free energy: -1111.4 kcal/mol
 CAI: 0.887
-Total runtime: 1350.5 s
+Total runtime: 758.872 s
 ===================================================================================================================
 Protein ID: Q0IJ01
 Protein length: 597
@@ -893,15 +1033,19 @@ Total Score: 96236.034
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1098.400 kcal/mol
 CAI: 0.892
-Total runtime: 3409.320 s
+Total runtime: 1591.654 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGUGGGCCGAGAGACAUCGCGCCGCCGUGGAGCUGCAGCAGUUCCUGAGCAGCAUCUACGAGCAGGUGAAGAAGGGCGAGUCUCUCGGCCCAUUCCAGUACAAGGACGACGUGCAGGUGCACGUGGUGUGCGAUGGACACUGCAAGCCCCUCGAGAACUUCUGCUCCGGGUCUGAGGUGCUGUACAUCAUGGAGAAGAAGCCGCUGACACUGGAGGACAAUGCUUUAGACGAGACUGAGAACAAUGAGGGGAUCAGCUUCUACAUGUCCCUGCAGGAGAGCCCCCAGCCCCAGGCCAUUCCCACGAUGUCCGCCAGACAGUUUCUGACCUCAUACACGCUGACCCACAACCCGAACAUGAUCCAGCUGAACAGCGGAGUCCCCGUGAAGGUGCUGCCUCCCUUGUGGGUCCGGUGCGACUCCAGCGAUGCGGAGGGGACUUGUUGGCUGGGGGCCGAGCCCAUCAAGUCAAACCGGAAUGAGAUCACCGGGAUGUCAUUCCGGACCGUGACUUGCGCCGGCCCCACAGCCGACAAGUCCACCUUCCCAUCGCUGGACAGUCUGCGCCAGGCCCACAAGGAGAGGCACUACAGCAGCGCCAUGCAGACACGGGGCUUCGCUCAGUACGAUCUGUUCGGGUCCAACACUGUGGAGAACAGCGUGAUUGAGAGUCAGAGCUCUGUCACGGUGGACUUCGUGUGGAAUGGCGUGGAGCGCAUCCUGCAGCUGCCCCCACUGACUUCCGCAGCUACACUCAACAUCAAGGUGGAGUCCGGGGACCUGCGCUCCCCGGUGUACUCUGUGUACAAGGAGCUGGACUUCUUGCUGGUCCUGGCCGAGGGCCUGAAGACAGGCGUGACCGAGUGGCCAGAGACCAGCGAGACCAAGUCCGCCGUGGACCUGGUGCAGCAUCUUCUCAAUGACCUGAAGAACAAGGUGGACGGCCUGUCCACCUCUGUGUCUAAGAAGGACAAUGAGAAGAUCAAGAGCGACACCGCCGCGGUGGACUGCUCCAUACAGAGUUUCAUCACGGAGCGCGGGGACCUGGACUUCGCCGAGAUGUUGUGGUGUAAGAUGCGGAAGUCAGUGAGCAGCUACCAGGAUGUGGUGAACUGCUUCUCCCUGGUGAUCCAGUCCCUGAAGCACGGGGAGAUGCACCCCUGGAUCCACAGGGGAAGCAGUUCCACCCUGUCCAAGCUGAUCCAGGAGUCAUACCAUGGGGACAUGCAGAGCCUGUCCCUGACAGGCCUGACCCCCAUGCGUAUGCUCCUGGAGAUCGGCUUGGACAAGAUGAAGAAGGACUACAUUAAUUGUUUCAUUGGCCAGGACCUGGCCACCUUCAAUUAUCUGGACUACUUCAUCUGCACCAGCGUCGACCUCCAGGAGCAGGUGCAGCGGGUGAAGAAGCUGCACCACAUGCUGGAGGUCGUGGUGGUGUGCAACGCUUUCCUGUCCCUGGGACAUGAGAACCUGUUUCCCCUCACUCAGUCUUGUCUGAAGUAUUACAAGGAGAAUCCUUGGAAUGAGCAGCAUGUGUUUCAGCUGCCCAUUCGUCCUUCAGUGAUCAGCACCUUCUACCAGAACAGCCACCCUCAGACCUGGAGGGUGGAGAUCAUCAGCGGGCACGGCCAGAAGGAGGUGAAGACCACCUGGCAGCUGACCUCUCGGCGGCCAGUGGAUCACGUCUCCUUCGCCGUGCCCGAUGUCCCCAUUGAUAUGACUAUCAGUGGGGACAACGAGGAGCUGGUGUACUAUCCCACCCAGGUGUCCUGCAGUCAGGUCCACUUCUGC
 ..((((((((((((((.((((((((((((((((((((..(((...))).))))).)))))).)).)))........))))))))))))))))))..(((.....(((((((.((((((.((((.(((.(((.((((((((((...(((.(((((.((.(((((.((((((((((((((.(((((...((.(((...(((((..(((((((((((((((((((((((((((((((((((((.....((((((((.(((.((((.((((((((.((((((((((.....((.(((.(((((((((((((.(((((((.(((((.(((((((((((..(((((((.(((((((((((((((.((((..(((((...((((((.(((((((..((((((((((((((((((((((.((((((((((((((((((.((((((((((((((((((((((((((.((....(((((((..(((((((((.(.(.....).).)))))))))....))))))).))))))))).)))))))))))))).))))).))))))))))..))).))))).))))))))))).)))))........)))))).......))))))))))))))))))..))))))))))))).......))))).)..)))))))..)))).)))))))..)))))..))))))).))))).)))))))).))).))((((((((.((((((...((((((((((((((.((((((((((((((..(((((((((((((..((((((((((..((((.(((((((((....((((((((...((((((((((((((((((.(((((((....)))))....))...))))))).))))))))))))))((((((((((((...(((((..(((((((((((.((.(((..((((((((((((((.....)))))))).))).)))....))).)).))))))))).....))..)))))))))))))))))))))))))))))))..))))..))))))))))..)))))))))))))..))))))).))))).)).)))))))))))))).))))))..))))))))(((((((((((((.(((((..(((((((((((((.....)))))).........)))))))..)))))))))))))).)))).((((((((((((((((((((.((((((((((((.....(((.(((((((...))))))))))..))))))).)))))))))))))..))))))))))))((((((((.((..(.....((((((......(((((((...)))))))....))))))...)..)).))))))))((((((.((.((((((((((.(...((((((((..........))))))))...).)))))))))))).)))))).....))))))))))....)))))))))))).)))..))))))))))))))))))))))))))))).((((((...))))))(((((.(((((.((.....))))))).)))))))))))))))).)))))..))))).))))))))))...)))))))))))))).).)))).)).....((((((((((..(((((((((((...(((.(((((.(((((....))))).)))))))).))))..))))))))))))))))).((((((((((((((....)))))))))))))).))))).)))))))).))))).)))))).)))))))))))))..))))....))).
+--- Score Breakdown ---
+Total Score: 95705.4
+  - MFE Score: 108790
+  - CAI Score (weighted): -13084.6
 Folding free energy: -1087.9 kcal/mol
 CAI: 0.896
-Total runtime: 4048.83 s
+Total runtime: 768.331 s
 ===================================================================================================================
 Protein ID: Q9U3F4
 Protein length: 603
@@ -918,15 +1062,19 @@ Total Score: 89507.751
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1069.300 kcal/mol
 CAI: 0.865
-Total runtime: 2528.753 s
+Total runtime: 1675.765 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGGGCCGCCCCCUCCCCCUCCGCCUCCCCCUCUGCUGCCCUCCGGGGAGAUCCUCCCUUCCAGAAAGUGGAAGACGGAGGAUGCUCCCCGGAGGAACAACCACCCUGCGCCUGCUCCGCCCAAGCCGAGCAGGCCCACGGUGGAUGCCUCAGCCUUGCAGCACGCCGCUGCAAGGCUGAGGAAGACCGGCUACAACGAGCCGGUCCGGGGGGACGUGGAGAAUCUCAGCGACGGGAGGCUGGACCGGCCGCACCAGCAGCUGCCCGAUGGGGACCGGACCUAUCGGGCAAACCUGCAGCAGCUGGCCCAGCCUAAGACCCGCGCUGAGAUUCCCAGUCCCCCCACCUACUCGAACCAGCCCAGGCCAUUGGGGGACUUCCACAGGGACCCCAAUGCCCUGAGCCAGUUCCAGCAGAGCAGGGAGGCGCUGCUCAGCUCCACAUCCCCAACCUCUAACUACAGUCCAAUCAACAAGUUCUCGUCCAGCACACUCACCCAGUACGCCAACAAGUCUCCUUCUCCCCCAUCCUUUGGCAACAGCAACAGCGAGGCCACAUACGUGAGUCCUUACUCCAGCAAGCACUCCUAUCCAACGAACUUCCGCAGCUACCACAAGGACGACGACUACUUCAACAACACAGCAACCACGGCCACCACCACCACAAGCUCCAACAGCUUGAACGAGAACAACAACAGCAACAAGUAUGGCAACAAGGAGACUGUUCUGCAGUGGUCCGAGCCUUACGAUCCUAGUAAGAUCAGGAGGAGCCAGUCACCAAUUCGGAAUGCUCGGGAGAUGAUCCACGAGUAUUCCACCACGAAUUACGUGACGGAGGUGCAGCAGCCACCUCCCCCUCCUCCUGAUCUGUACCAGAGGAUGACCCAGGCUCGGACCUUCCUGCAGAACAGUCUCGCCAAGCAGUUGCGGGAUGAGGGGCUGACAGAGUCCCAGAAGGCUGCCAACCGCAACCAGACUGGGGCUCUGUCAGCCUCCUCAUCCAUCCCAUUUGAUGCCAGCCAGAUCGUCAAGAAUUCCUACAAUGGGGAUGAGGUUGACCAUCUGGUGCAUCAGAUGCGGACCAAGCUCAACCAGCCGGCCGACACUUCUCCAAGCAUUGUGCAGUACCCCCGCAGGCAGGCUCCUGAUAGUAGUCGCGCUAACUAUAGCGCGACUACUAGCACCUCCUUCUCCAGCAGCACCACGCGGAAGAUUAUGAACAUUAAUAUCUGCGUGGGCUGCGGGAAGGAGAUCACUGGCGACCAGCCAGGGUGUAAUGCUAUGAACCAGAUCUUCCACGUGGACUGCUUCAAGUGCGGCCAGUGUAGCAAGACCCUGGCUGGCGCCAGUUUCUACAACAUCGACGACAAGCCUACCUGCGAGGGGUGCUACCAGAAUAGCUUGGAGAAGUGUACGGCCUGCAACAGAGCUAUCUCGGACAAGCUGUUGAGAGCUUGUGGUGGGGUGUACCACGUGAAUUGCUUCGUGUGCUUUAGCUGCAAGAAGUCGUUGGAUGGGAUCCCCUUCACGCUGGAUAAGGACAACAACGUGCACUGUGUGCCUUGCUUCCACGAUAAGUUUGCUCCACGGUGCGCACUGUGCAGCAAGCCUAUCGUGCCACAGGAUGGGGAGAAGGAGAGCGUGCGGGUGGUGGCCAUGGACAAGAGCUUCCACGUGGACUGUUACAAGUGUGAGGAUUGCGGGAUGCAGCUGAGCAGCAAGCUGGAGGGGCAGGGGUGCUACCCCAUCGACAACCACCUGCUGUGCAAGACCUGCAACGGCAACCGCCUGCGGGUCGUGAGCAGCACG
 ((((((..(((((((.((((((((((((((.((((((((.((((((((((((((((((((((((.....))))))..))))))).)))))))))))..((.(((((.((.((((((((.((....)).)))))))).)).))))).))(((((((((((((((.....)))))))))))))))..((((((((......)))))))).((((((((.(((.(((((((((((.(((((((((((.(((((.((....((((.(((((((((((.......)))))))))))...)))).)).))))).)))))))....))))))))))))))))))))))))))........((((..((.((((.((((((((..(((....)))..)))))))).)))).))..))))))))))))..)))))))(((((((((((...(((((((((((((..(((((((((((......(((((((.(((((((.(((.(((((.((((((.......(((((((((((((.(((((.((((.........(((((((((((((((((..(((((((.(((((((((...(((((((((((((.((((.(((((((....(((.((.((((...............(((((.(((((.((((.(((((((((((((((((((((((..(((((.........(((((..((.((((......(((((((((((((((.(((((((((((....(((((.((((((((((((((((...(((((.((((((((((((((((((.....))).)))))))))).....)))))..)))))((((((((....)).))))))..))))))))))))).)))...))))).....)))))))))))...))))))))))))))))))).)).))))).(((((((((((((((((((((((((..((.(((.....))).))...))))))))))))))))).)))))))).(((((((((((((..(((((((.(((((..(((((((...)))))))....))))).))))))))))))))))).)))...(((((.....((.((((((((((((((((((((((.((.((((((((((((((.(((((..((.((((((((((((((....)))))))))))))).)).(((((((.((.(((((.(((((((((..(.((.......)).).)))))))))))))))))))))))...(((((((.(((((((((((.(..(((((..............(((.(((.((((.......)))))))))))))))).))))))))))))))))))...................))))).)))))).))))))))..)).))).)))))))))))))).))))).))....))))).)))))..)))))))))).)))))))))))))))))...).))))..))))))))))).))))))))))..)))))))))))))))))....)))...)))))))))))))....)))))...)))).))))))))...((((((.(((((((.((((((....)))))).))))))).)))))))))).))))))))))))))))))))))))))))))))))..))))).))))))).....))))))))....)))..)))).))).)))))).))))))))))).....))))))).))))).))..))))))((.........((((((.((.((((((((..(((....))))))))))).)).))))))))
+--- Score Breakdown ---
+Total Score: 89338
+  - MFE Score: 106980
+  - CAI Score (weighted): -17642
 Folding free energy: -1069.8 kcal/mol
 CAI: 0.864
-Total runtime: 1064.84 s
+Total runtime: 789.541 s
 ===================================================================================================================
 Protein ID: A2BFL2
 Protein length: 627
@@ -943,15 +1091,19 @@ Total Score: 103910.313
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1191.300 kcal/mol
 CAI: 0.886
-Total runtime: 4558.370 s
+Total runtime: 2786.993 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGCAUGGCAGGGAAAGCUGACGGACCGGACAGCUUCAAUCUUCCAGGGGAAGCAGAUGAGCCUGAAGCUCAUCAACAUCCCCCGGGUGAAGCUGUCCGCCGCAGCUUUCACCAAGGCCUUCUGCCAUCACAAGUUGAUUGAGGUGAACGCCACCUCAGUCGACUCUGAGCUGCUGGCUCCGGACAUCAUCCACGCCCUGCAGAGCUCAGCUUGGAUCCAGAAGAACCUGCAGUGCCUGGUGCUGGACAGCGUGAGCAUCCCGCCCAACAGCGGGCUGGUCGCGCUGUCCCACUUCACCGGCCUGCACACUCUGUCUGUGGCCAACGUGAGCUUCUGCAACGAGGACCUGGUGUCCGUGAGCCAGCUGCCCAACCUUGGGUCCUUGGAUAUUUCGAACACACUGGUGACGAACAUCAGCGCCCUGCUGAGCUGCAAGAACAGGCUGAGGAGCCUGACCAUGCACUACCUGAAGUGCCUGGCCAUGAACUCACCCCAGGUGCUGGCUGUGAUCCGGCAGCUGAAGUGUCUGCUCCAUCUGGACAUCUCCGAUCACCAGCAGCUGCGCAGCGACCUCGCCUUCUACCUGCUGCAGCAGAAGGACAUCCUGCCCAACCUGACCAGUCUGGACAUCAGUGGCGGCACUGAUGUCACAGACCAGGCGGUGGAGUCCUUCCUGCAGCACAGGCCCGCUAUGCGGUUCGUGGGGUUGCUGUACACCGACGCCGGGUACAGCGACUUCUUUACCGCAAAGCAGGGCCUGAAGGUGGCCGGGGGCGCUAACAUGAGUCAGAUUUCAGAGGCCUUGAGCAGGUACAGGAACAGGUCAUGCUUCGUCAAGGAGGCCCUGUUUCGGCUCUUCACUGAGACCCUGUCCCUCAGGGCUGUGCUGCCAGUGAUGCUGAAGCUCGUGGCCAUCGGUAUGCGGAACCACCCUUUGGACCUCCCUGUGCAGUUCACAGCCAGCGCAUGCGCCCUGAACUUGACGCGGCAGGAGCUGGCGAGGGGCAUGCCAGUGCGGCUGCUGGCAGAGAUAACAGACCUGCUGUUUAAGGCCACCAAGAACUUCCCUUAUUAUCAGCAGCUGCAGAAGAACUGUCUGUUGUCUCUGACCAGCAGCCGCAUCCUGAUGGACGUGCCCUUCGACCGGUUCGAUGCCGCCAAGUUGGCGCUGCGCUGGGUGUGCCGCAGGGAGAGUCCAAAGCUGCGUACCAUGGCCGUGAGCAUCACCAGCAUCCUGGCCCUGAAGCUCAGCCCUGAGGAGAUGGGGCAGCUGCAGGAGGAGCUGAUCAUGGCCAUCAAGGAGCUUCUGACGAUCAUUCGUCAGAAGCUCGCUGAGAACCUUGACGACGUGACCUUCCUGUUCACGCUCAAGGCCCUCUGGAAUCUGACUGAUGAGUGCCCCCUGGCCUGCAAGUACUUCAUGGAGAACGAGGGCCUUGCUACUGUGAUCAGGGUGCUGGAGACCUUCUCCAUCAGCGUGAUCCAGAGCAAGGUCCUCGGGCUCCUGAACAACGUUGCAGAGGUGAGGGAGCUGAGCAGCAAGCUGGUGACGGAGGAUGUGAUCGAGCGGAUCAUUUCACUGCUGCACAGCAGCAACCUGGAGGUGAGCUUCCUGGCCGCAGGGGUGCUGGCCCACCUGACCUGUGAUCGCCAGCACUGGCUGUCGCGGGACCUGCAGCGGACCGAUCUGCUGCGGUACCUGCACUUGGCCAUCCAGAAUUGGCCAAGUAGCAGGUGCGACAUGUCAGUGCUGGUGACUUACAGGUCAUUCAAGGCCUUCAGCCCCCUGCUGGUCAACUUCUCUCAGCCUGAGGUGCAGCGCUGGGCGCUGUGGGCCAUUCACCACGUGUGUUCGAAGAAUCCAAGGCCCAAGGAUGUG
 ((((((.(((.((((((((((.(((..((((((((((.(....(((.(((((.(..(((((((.....)))))))..).))))).)))).))))))))))))))))))))).))...)))...))))))((((((((((((((((((.....)))))))))))))).((.((.((((((((((((((((((((.((...(((((((((((..((((.(((((((((...(((((.(((.((((..(((((((((((.((.(((((......))))).)).))))))))))).....))))))))))))...))).)))).))))))..)))))).))))).)).)))..))))))))).)))))))).)).)).(((((((.((((((((.((((((((((((((((((.(..((.((((((((.((...((((((....((((((((((((..((((((.(((((......)))))..(((((.((((((((((((((((((.((((((...((((((.((((((((((((((.(((...(((((((((.((((((((.(((((.((((..(((((((((.....((((((((..(((((((.(((.(((...((((....(((((((((((((((....)))))))))).))))))))).)))))))))))))))))))))((((((((((.((((((....(((((((((((((.(((....))))))))))))))))...)))))).))).))))))).....(((((((((((((..(((.((((((((((((((((((((((((..(.((((((..((((((((..(((((((((.((((.((..((((((((((.(((((.((((((((((((((((((.((((((((.(((((((..((((((((((((.(((((((((.......(((((((((((((((((.....((((.((((((((.(((((...((((((..((((((.((((((((((((((((((((((((((((((((((((((((((((((((((((((..(((((..............)))))....)))))).............)))))))))))))).))))))))))))).....))).))))))))))).)))))))..))))))))))))))))))))))))).)))).))))))))).))))))))))))))))))))))))))))).....)))))))))))).....))).))))))))))).)))))))...)).))))))))))))).)).)))).(((..(((((((((((((....)))))))))))))..)))...))))))))))))))))))))))).)..)))))))))).)))))))))))))).)))))))))))).))))(((((((..((((.((((..(((((((((((((.(((.(((((.(.((.((((((...)))))).)).).)))))))))))))))))))))..))))))))..)).))))))))))))))..)))).)))))..))))))))))))).))))))).))))))).))))))))))))))))))))))).))))).)))))).))).)))))(((((((.(((((((....((((((((((((((((((((((((((((((...(((.((((((((....)))))))))))(((((((((((((((........))))))))).)))))))))))).)))))))))))))).)))))))))).....))))...))))))))))))))))..))).)))))))))...)))))))).))))))))))..)...)))))).)))))))))))).))))))))))))))).))))
+--- Score Breakdown ---
+Total Score: 103876
+  - MFE Score: 120930
+  - CAI Score (weighted): -17053.8
 Folding free energy: -1209.3 kcal/mol
 CAI: 0.873
-Total runtime: 1260.28 s
+Total runtime: 1311.89 s
 ===================================================================================================================
 Protein ID: A5H447
 Protein length: 663
@@ -968,12 +1120,209 @@ Total Score: 114888.334
   - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
 Folding free energy: -1371.500 kcal/mol
 CAI: 0.845
-Total runtime: 1762.984 s
+Total runtime: 18903.501 s
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Circular RNA Reconstruction:
 Coding sequence and its secondary structure :
 AUGGAUCCUGCGGCACCAGCGACAAGGAUGACCUCAUCCUUCACCAUCAACAUCAGCACCCCGAGCUUCUACAACCCCCCCAAGAAGUUCGCCCCUGUGGUUCCUCCGAAGCCUAAGAUCAACCCCUUCAAGGCUCCGGAGGAGCCACAGUCGCUGGUGCCGCAGGAGAACAGCGCCGGCCCUGGCCUGCACCAGGCCUUCGUGGGGAAGGUGGGGGAGAUGCCCCCCGGGGUGGAUCACGAUGACUUCGUGCUUCCACCCCCCCCCCCCUCGGAGGAGAGCAUCUCUCCUCCGAGCUCGAGCUUCCCACCCCCUCCCCCCAGCUUUGGGGACGAGGGGCUGGGAAGCCCGAGCGGGGGGUCAUUUCCCCCACCUCCCCCACCCGAGUUCUCCGAGCCGUUCCCUCCUCCAAUCGAGGAGUUCUUCCCUAGCCCUCCUCCAUUGGAGGAGUGCGUCUCGGAUACACAGGACCUGCCCGUGCCAGUGCCGCCCCCGCCUCCUCCGCCUCUGCCCAGCCCACCCGCAGCUCCUCCACCUAAGCCUAGCGCACCAUGUGAGGCUCCCAAGCCCGCACCAGUGUUUCCCAAGUCCAGCCCCCCUCCCGCAUUCCCCAAGCCGGAGCCACCCAGCGUGGCUCCGAAGGCUGCUAGCAGCAUCUUCAUCCCGAAGCCAUCGGCCCCGAUGGCUGUGGCCCCCAAGCCACUGGCCCCCCCGCCAGUGGCUGCCAAGCCAUCGGGGCCGGUGAGCUUCGCUCCUCCAUCUCCUGCCCCUCAUACCUUCAGCCCCGACCCCAGCGCUCCUGCUCACACCUUCAGCCCCAAGACCGUGACCUUCAGCCCCAAGUCUGCCCCCCACACCUUCAUGCCGAAGCCAUCGGCUCCUGUGACCUACCCCCAGAAGACCACAGAGCCUCCGGCAGAGGCUUCACAGUCCUCCCCCAAGGUGACUCCUGCCGCCAAGCACGAGGCUCCUCCCCCGACUGUGCCGUCUGGGGGCCGGGCUCCUGGCUUCUCCUUUGCCCAGCAGCGGGAGCGGCCUCGGGUUCUGGAGAAGCCCCGGGCCAACCUGCAGGGCUCAGAGCCCGAGCACGAGCCCACUGUGGAGGUGCAGGUGGAGAGGACCAGGAGCCUCGGCCCCCAGACGGAGUCGGGGAGGAGCCCUGGCGCGCAGAGCACCGGGGGGAAGGACAUGAAGCCUCUGCCGGAGGGUCUGAGGUCACAGAAGCCGAUGAGCGACGGCAUCCACAGGACUGGGGGGCAGCACUCGGGGCACAAGGUCACGGGGCAGCAGGACCAGACGCUGGGGUCCCAGGGGCUGAAUAUGAAGGAGGUGGAGGAGCUGGAGAUGCUGACUCAGCAGCUGAUGCGGGAGAUGGACAAGCCCCCUACCGCAGAGGCCCACAGCAUGGAGCUGUGCGGCUUCUGCGGUAGGGGGCUGUCCAGGACGGAGACAGUGGUGCGGGCUGGGGAGCACCUGUACCACGUGGCCUGCUUCACCUGCAGCCGCUGUGAUCAGCAGUUGCAGGGGCAGCAGUACUACGAGAGUGCCGGGAAGCCUCUGUGCGAUGAGUGCUACCAGGACACUCUCGAGUGCUGCGCCGUCUGCGACAAGAAGAUCACCGAGCGGCUGCUGAAGGCCAUUGGUAAGAGCUACCACCCUAGCUGUUUCACCUGCGCCGUGUGCAAGUGUUCACUGCAGGGGGAGCCCUUUAUCGUGGACGAUAAUAAGCUCCCCCACUGCGUGAACGACUACCACCGGCGCUACGCGCCCAGGUGCUGCGUGUGUGGGGACCCCAUCGCACCAGAGCCUGGGCGCGAUGAGACAGUUAGGGUGGUGGCUCUGGAGAAGAACUUUCACAUGAUGUGCUAUAAGUGCGAGGACUGCGGGUGCCCGCUGAGCAUCGAGGCGGACGACGCGGGGUGCUUCCCACUGGACGGGCACGUCCUGUGUAAGAAGUGCCACACGGUGCGGGCCAGGGCCGCGCUGGGC
 .....(((((((((((((((((((((((((....)))))))....................(((((((((............)))))))))....(((((((((((((.((((((((........)))..))))).)))))))))))))))))))))))))))))))(..((((((.((((((((((((((((.(((((((((((((.((((((((((((((((((((((((((((.(((((.....)))))..))))))))........(((((((((((...)))))))))))(((((.((((((((.((((((.(((((....)))))..)))))).)))))))).))))))))))).)))))))))))))).))))))........((((((.(((...((((((((((.((((((..((.....))..)))))).)))))))))).))).))))))((((((((((.(((((((.((((((..((((((((.((.(((((((((((.((((.(((((((((.((((((((.((....(((((((.((((((((((((((.(((((((((((.(((((((...((((.......((((((((((........(((((((((.....)))))))))..((((((((((((((((((((....((((((((((((((((((((((.((((.....((((((((((......))))))))))))))))))))))))))))))).)))))(((((((((((((((.....(((((..(((((((((((((((((((((((((((..........(((((......((((((((..(((((.(((((((((((((..(((..((((((..((((((((((.(((((((((...............((((.((((((((((((((((((..((((((((((..((((.(((.((((((((.....(.(((((((((((.((((...(((((((((((((((((((((((((((((((((((((.((((.(((..((..((((((.((((....(((((((((....))))..))))))))).))))))..))..))).))))...)).))))).))))))).))))))))).))))))))))))))))))))))))))))))))))).)))))))))).)))))).)))).)))))))))))))))))).))))))))))))).)))))))).))..))))))....)))..)))))))))).))).)))))..))))))))))))))))))))...).))))))))))...)))))))))))))))))))))))))))))))))))))))).)).))))))))))))))))).((((((.(((((((((((((((((((((((((.....)))))).)))))))))))))))))))))))))))))))))))).))))))))))).)))))).....(((((.(((((((...(((...(((((((((((((((..(.(((((((((((.((((((((.((((((((((.((.((((((........))).))).)).)).))))))))))))))))))).))))))))..)..))))))..))))))))))))))))))))))))((((((((((((((((((((((((...((((((.(((..(((((((((.(((((((((((...((((((....))))))...))))))))..))))))))).)))..)))))))))..(((((((((((.(((.(((((((((...)))).)))))))).))))))))))).))))))))))))))))))))))))...........)))))))).))))))))).))).))))))))))))))...)))).)))..)))))))).)).)))))).))....))))))))))))).)))))))))).)))).)))....))))))))))))))))))))))..)
+--- Score Breakdown ---
+Total Score: 114488
+  - MFE Score: 136750
+  - CAI Score (weighted): -22261.7
 Folding free energy: -1367.5 kcal/mol
 CAI: 0.845
-Total runtime: 937.181 s
+Total runtime: 1002.09 s
+===================================================================================================================
+Protein ID: Q0VA45
+Protein length: 674
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGGACCCCGCCGCCCCGGCCGCACGGAUGACAUCUUCUUUCACCAUCAACAUCAGCACGCCCAGCUUCUACAAUCCACCCAAGAAGUUCGCCCCCGUCGUGCCGCCCAAGCCCAAGGUGAACCCGUUCAGGGCCGCCGAGGAGCCCGUGCCCCAGGAGAACUCCGCGGGGCCCGGGCUCCGGCGGGCCUUCGUGGGAAAGGUGGGCCAGAUCCCCUCAAUGGCUCCUCCGGGGGGGGACCCGGAGGACUUCGUCCUCCCCCCUCCCCCCCCGAACGAGGAGCCAAUGAGCCCCCCUGGCUCAUCUUUCCCACCCCCUCCCCCCAGCUUCGGGGACGAUGGCCCCGGCAGCCCUCUGGGUCUUUUUCCGCCACCGCCCCCUCCUGAGUUCUCUGAGCCCUUCCCUCCUCCAAUCGAGGAGAGCUUCCCUAGCCCUCCUCCAUUGGAGGAGGCCGCAGGGCUCAGCGACACUCAGGACCCUCCUGCAUCAGUGCCUCCACCUCCUCCACCCCUUCCUUCACCCCCUGAGCCCGCUCCUCCGGUCCUGUGUGAGGCGCCCAAGCCUGCGCCUGUGCUGCCCAAGCCCCCCCCACCCAGUGCGUUCCCAAAGCCGGAGCCUCCCCAGUCCGUGGCCCCUAAGGCACAGAGCAGUAUCUUCAUCCCCAAGCCUUCCCCCCCAUCGGCUGUGGCCCCGAAGCCUGUGGCCCCCCCCCCGGUGGCCGCUAAGCCUAGCGGCCCCGGGCCGUUUGUGGGCCCCAGCGCCGCUCCCCCCACCCACACACCGGCGCCUCCGGCACCAGCCCACACGUUUAGCCCCAAGCCGGUGGCGGGGCCUACCUUCGCCCCGAAGUCAGCUUCGCACACGUUCAUGGCUAAGCCAAGCGCUCCUGUGUUCUCUCCGAAGGCGGCUACCGAGCCGCCUACGGAGGCCCCACAGGAGCGCUUCCCGGCUAGCCAGAGCAGUCCGAAGCUGACUCCGGCGGCGAAGCACGAGGCCCCGCCACCGGCUGCUAAGCACGAGGCUCCUCCACCAGCCUCGGCUACUCGCGCUCCUGGGUUCAGCUUUGCCCAGCAGCGCGACAAGCCGAGGGUGCUGGAGAAGCCUCGUGCUAACGUGCGGGACCUGGUGCCGGAGCCGCCGGUGGAGACCCGGGGGGAGCGGACGCUGGGGCCCCAGGCGGAGGGGGGCCGCAGCUUCGGGGCCCAGCCGAUCGGGGGGAAGGAUACUAAGCCUCUGCCUGAGGGGCUGCGGAACCAGACUCCGGAUGGGACGCACCGGGUGGGGGGGCAGCCUGGGACGCACAGGCCCACGCCUCACCAGGACCAGACGAGCGGGUCUCAGGGGCUGAACAUGAAGGAGGUGGAGGAGCUGGAGAUGCUGACCCAGCAGCUGAUGCAGGAGAUGGACAAGCCCACCCCUGCAGCUGAGGCUCACACUAUGGAGCUGUGCGGGUUCUGUGGUAGAGGGCUCUCCCGCACCGAGACCGUGGUCCGGGCGGGAGAGCACCUCUACCACGUGACCUGCUUCACAUGCUCCAAGUGUGAGCAGCAGCUGCAGGGGCAGCAGUACUACGAGAGUGCCGGGAAGCCUCUGUGCGAGGAGUGCUACCAGGACACUCUCGAGUGCUGCGCGGUGUGCGAGAAGAAGAUCACAGAGCGGCUGCUGCGGGCCAUCGGCCAGGCCUACCACCCUAGCUGUUUCACUUGCGCCGUGUGCAAGUGCUCACUGCAGGGGGAGCCCUUUAUCGUGGACGAUAAUAAGCUCCCCCACUGCGUGAGCGAUUACCACAGACGGUACGCCCCCCGGUGUACCGUCUGUGGUGAUCCCAUCGCGCCCGAGCCCGGGCGCGAUGAGACAGUUAGGGUGGUGGCCCUGGAGAAGAAUUUUCACAUGAUGUGCUACAAGUGUGAGGAUUGCGGGUGUCCCUUGAGCAUUGAGGCGGACGACGGGGGCUGCUUCCCCCUGGAUGGGCACGUGCUGUGUAAGAAGUGUCAUACCGUGCGGGCCCGGGCGGCCCUGGGG
+.....(((((((((((.((((((((((((((((.((((((.........(((.(((((((((((..........((((.....(((((..(((((((((((.((((((((((.(((((.((((((((..(((.(((((..((((((((.(((((.(((....)))..))))).))))))))))))).)))..((((((((((((((((((.....((((.(((((((((((((((((((...(((((((...)))))))....))))))))))...))))))))).)))).....))))))))))))))))))....(((((........)))))(((((((((((((((((((((((((((((((((((((((((....((((((((((.(((((((((..(((((((((((.((((((.(((.....))).)))))).)))))))))))....))))))))).)).))))))))..(((((((((((((..(((((.(((((((((((((((.((((.(((((((((((((((.((.(((((((.((((((((........((.((((((((..((((.(((((((((((((.((((((.((((...((((((.((......((((((((((((.(((((.((.(((((((.............((((((((((.((((((((.(((((((((((.(((((((((((.(((((.((((((((....)))))))))))))(((((((.((((((((((((((((((((((.......((((((((.(((((((((((((((.((((((((((....(((((((((((((((((..((((((((((.(((((((((((.((..((((.((((((.((((((((((((((((...((((((.((((((((....)))))))).))))))...)))))))))))))...))))))))))))).)).))))))))))).))).)))))))....)))))))))))))))))))))(((((((((((.(((((.((.((((((((..(((((((.((((((........)))))).)))))))..)))))))).)).))))).))))))))))))))))).)))..)))))))))))).)))))))).......))))))))))).)))))))))))))))))).)))))))))))))))))))))))))))))).)))))))))))))))..)))).))))).))))))))))))...)).)))))).)))))))))).)))))))))))..)).))))..)))))))).))))))))))))))))).)).))))))).)))))))).))))...))))).)))))))))).))))).(((((...)))))))))))))))))).(((......)))((((((((((((..(((((((((.((((((((((((((((.(((((((((((((((((((((.(((.(((....)))))))))))))))).))))))))))).)))))))...))).)))))))))))))))..))))))))))))..((((((((.((((((((((.((.(((((((......)))).))).)).)).)))))))))))))))))))))).))).)))))))))).))))).)))))))).))))))))).(((((.(((((((((((((((((((((((((((...))))))))((((((.(((((((((((...((((((....))))))...))))))))..)))))))))(((((((((((((((((((((....)))))))))))))))))))))..((((((((((....))))))))))))))))))))))))))))).))))).....(((((((((((..(((...))).))))))))))))))))).))))))).)).))).)))))))))))))))).)))))....)))))))))..))))))))))))))))))))).)))))))).)).)))))))...))))
+--- Score Breakdown ---
+Total Score: 120469.308
+  - MFE Score: 147120.000
+  - CAI Score (weighted): -26650.692
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1471.200 kcal/mol
+CAI: 0.821
+Total runtime: 1953.627 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGGACCCCGCAGCCCCAGCCGCUCGGAUGACUUCUUCUUUCACAAUCAACAUCAGCACUCCAAGCUUCUAUAACCCUCCCAAGAAGUUCGCACCAGUGGUGCCCCCCAAGCCCAAGGUGAAUCCAUUCCGGGCGGCGGAGGAGCCAGUCCCACAGGAGAACUCGGCCGGCCCCGGGCUGCGGAGGGCCUUCGUGGGAAAGGUGGGCCAGAUCCCCUCAAUGGCUCCUCCGGGGGGGGACCCGGAGGACUUCGUCCUCCCCCCUCCCCCCCCGAACGAGGAGCCAAUGAGCCCCCCUGGCUCAUCUUUCCCACCCCCCCCUCCCAGCUUCGGGGACGACGGGCCGGGUUCUCCUCUGGGACUGUUUCCUCCGCCGCCCCCUCCUGAGUUCUCUGAGCCCUUCCCUCCUCCAAUCGAGGAGAGCUUCCCUAGCCCUCCUCCAUUGGAGGAGGCCGCAGGGCUCAGCGACACUCAGGACCCUCCUGCAUCAGUGCCUCCACCUCCUCCACCCCUUCCUUCACCCCCUGAGCCCGCUCCUCCGGUCCUGUGUGAGGCGCCCAAGCCUGCGCCUGUGCUGCCCAAGCCCCCCCCACCCAGUGCGUUCCCAAAGCCGGAGCCUCCCCAGUCCGUGGCCCCUAAGGCACAGAGCAGUAUCUUCAUCCCCAAGCCUUCCCCCCCAUCGGCUGUGGCCCCGAAGCCUGUGGCCCCCCCCCCGGUGGCCGCUAAGCCUAGCGGCCCCGGGCCGUUUGUGGGCCCCAGCGCCGCUCCCCCCACCCACACACCGGCGCCUCCGGCACCAGCCCACACGUUUAGCCCCAAGCCGGUGGCGGGGCCUACCUUCGCCCCGAAGUCAGCUUCGCACACGUUCAUGGCUAAGCCAAGCGCUCCUGUGUUCUCUCCGAAGGCGGCUACCGAGCCGCCUACGGAGGCCCCACAGGAGCGCUUCCCGGCUAGCCAGAGCAGUCCGAAGCUGACUCCGGCGGCGAAGCACGAGGCCCCGCCACCGGCUGCUAAGCACGAGGCUCCUCCACCAGCCUCGGCUACUCGCGCUCCUGGGUUCAGCUUUGCCCAGCAGCGCGACAAGCCGAGGGUGCUGGAGAAGCCUCGUGCUAACGUGCGGGACCUGGUGCCGGAGCCGCCGGUGGAGACCCGGGGGGAGCGGACGCUGGGGCCCCAGGCGGAGGGGGGCCGCAGCUUCGGGGCCCAGCCGAUCGGGGGGAAGGAUACUAAGCCUCUGCCUGAGGGGCUGCGGAACCAGACUCCGGAUGGGACGCACCGGGUGGGGGGGCAGCCUGGGACGCACAGGCCCACGCCUCACCAGGACCAGACGAGCGGGUCUCAGGGGCUGAACAUGAAGGAGGUGGAGGAGCUGGAGAUGCUGACCCAGCAGCUGAUGCAGGAGAUGGAUAAGCCUACCCCUGCAGCUGAGGCUCACACUAUGGAGCUGUGCGGGUUCUGUGGUAGAGGGCUCUCCCGCACCGAGACCGUGGUCCGGGCGGGAGAGCACCUCUACCACGUGACCUGCUUCACAUGCUCCAAGUGUGAGCAGCAGCUGCAGGGGCAGCAGUACUACGAGUCUGCUGGGAAGCCACUGUGCGAGGAGUGUUAUCAGGACACCUUGGAGUGCUGUGCUGUGUGUGAGAAGAAGAUCACCGAGCGGCUGCUGCGGGCCAUCGGCCAGGCCUACCACCCUAGCUGUUUCACUUGCGCCGUGUGCAAGUGCUCACUGCAGGGGGAGCCCUUUAUCGUGGACGAUAAUAAGCUCCCCCACUGCGUGAGCGAUUACCACAGACGGUACGCCCCCCGGUGUACCGUCUGUGGUGAUCCCAUCGCGCCCGAGCCCGGGCGCGAUGAGACAGUUAGGGUGGUGGCCCUGGAGAAGAAUUUUCACAUGAUGUGCUACAAGUGUGAGGAUUGUGGGUGCCCCCUGUCCAUCGAGGCCGAUGACGGGGGGUGCUUUCCCCUGGACGGCCACGUGCUGUGCAAGAAGUGCCACACUGUGCGCGCACGGGCCGCCCUGGGG
+((((..((((((((...((((((((((.((((((((((((.((((..((.((.((((((((((((.(((((((((.((((........((((((.((((((..(((.........((((..((((((...((((((((((((((.((((((((.((((((((((((((.(((((((((((.((((((.....((((((((((((((((((.....((((.(((((((((((((((((((...(((((((...)))))))....))))))))))...))))))))).)))).....))))))))))))))))))....))))))))))).)))))....).)))))))))))))).)))))))).))))))))))))))..((((((((((.(((((((((..(((((((((((.((((((.(((.....))).)))))).)))))))))))....))))))))).)).))))))))..(((((((((((((..(((((.(((((((((((((((.((((.(((((((((((((((.((.(((((((.((((((((........((.((((((((..((((.(((((((((((((.((((((.((((...((((((.((......((((((((((((.(((((.((.(((((((.............((((((((((.((((((((.(((((((((((.(((((((((((.(((((.((((((((....)))))))))))))(((((((.((((((((((((((((((((((.......((((((((.(((((((((((((((.((((((((((....(((((((((((((((((..((((((((((.(((((((((((.((..((((.((((((.((((((((((((((((...((((((.((((((.(....).)))))).))))))...)))))))))))))...))))))))))))).)).))))))))))).))).)))))))....)))))))))))))))))))))(((((((((((.(((((.((.((((((((..(((((((.((((((........)))))).)))))))..)))))))).)).))))).))))))))))))))))).)))..)))))))))))).)))))))).......))))))))))).)))))))))))))))))).)))))))))))))))))))))))))))))).)))))))))))))))..)))).))))).))))))))))))...)).)))))).)))))))))).)))))))))))..)).))))..)))))))).))))))))))))))))).)).))))))).)))))))).))))...))))).)))))))))).))))).(((((...))))))))))))))))))))))))..)))).((((((((((((..(((((((((.((((((((((((((((.(((((((((((((((((((((.(((.(((....)))))))))))))))).))))))))))).)))))))...))).)))))))))))))))..)))))))))))).(((((.(((...)))))))))))..)))))))))))))))).))))).))))...)))))))))))))).)))))).))))))))).))))))))))))))))))))))))((..(((((.(((((((((((((((((((((((((((...))))))))((((((.(((((((((((...((((((....))))))...))))))))..)))))))))(((((((((((((((((((((....)))))))))))))))))))))..((((((((((....))))))))))))))))))))))))))))).))))).))(.(((((((((((..(((...))).))))))))))).)(((((((((((((.(((((....)))))))))))))))))))((((.((.(((((.(((((.(((((...((((...)))).))))))))))))))).)).))))
+--- Score Breakdown ---
+Total Score: 120011
+  - MFE Score: 146270
+  - CAI Score (weighted): -26258.9
+Folding free energy: -1462.7 kcal/mol
+CAI: 0.823
+Total runtime: 1046.64 s
+===================================================================================================================
+Protein ID: P89681
+Protein length: 701
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGGCCACCACCCACACCCUGCUUUCCUUCGACAAUCUGGAGUUCCUUCUGCACCGGAAGGAUCUCACAGAUCUGUAUGGAAAGCGGUGUGGGACCCUGAACCUGGUGAUUAAUCCCUAUGAGCUGUUUCUGCCCGAUGAGCUGGACGACGACUGUUGCGACGAUCCCUUCAAUUGUUGCUUCAGCGACGUCUACGCUAGCAUCGGGACAGAGUACAGCUAUAUUGAUCCCCCAGAUCUGAUCUACGAGGAGCAUUGUGCUACUAAUGGGACUUGGCCGGAUGGGACUCCCUGCGAGCCCAUCCUGCCCCCCUUUACCAUUACUGGCACGCACCACUACUACGCCACCAAGCCUGGGGAGGUGGUGUCCGGCAUCCUGUCCAAGCUGCGGGUGUUCCUGGGGUCAUUGCUCCGGUCCACCGCGGACGUGAAUAGCAAUUUCACGUUCCGGGCCGAGAGCGAUGGCCCCGGGAGCACCGAGAUUGUGACUGAGGAGCAGGGCACGAUUGUGCAGCAGCAGCCCGCUCCUGCUCCAACCGCUCUUGCCACGCUGGCCACCGCCAGCACUGGCAAGAGCGUGGAGCAGGAGUGGAUGACCUUCUUCAGCUACCACACCUCCAUCAAUUGGAGCACUGUGGAGAGCCAGGGGAAGGUGCUGUACAGUCAGGCCCUGAAUCCCAGUAUCAAUCCCUAUCUCGAUCACAUUAGUAAGCUGUACUCCACCUGGAGUGGUGGAAUCGAUGUCCGUUUCACCGUGUCUGGGAGCGGGGUCUUCGGGGGGAAGCUCGCCGCUCUGCUGGUGCCCCCUGGCGUCGAGCCCAUCGAGAGCGUGAGCAUGCUGCAGUAUCCUCACGUUCUGUUCGACGCCAGGCAGACAGAGCCGGUGAUCUUCACCAUCCCCGACAUCCGGAAGACCCUGUUCCACAGCAUGGAUGAGACGGACACCACGAAGCUGGUGAUUAUGGUGUACAAGAACGGGGCUGACACUAAGACCACAUGCUCCAUCACCGUGGAGACCCGGCCAAGCGCGGACUUCACCUUCGCCCUGCUGAAGCCUCCUGGGAGUCUGAUCAAGCACGGGAGCAUCCCGUCUGAUCUGAUUCCCAGGAACUCCGCGCAUUGGCUGGGCAACCGGUGGUGGAGCAUGAUCUCUGGUUUUAGUGUGCAGCCCCGGGUGUUCCAGAGUAAUCGCCACUUCGACUUCGAUUCCACCACUACCGGGUGGAGUACACCUUACUAUAUCCCGAUCGAGAUCACCAUCACCGCCAAGGUGAAGGGGAACAACCACUGGUACCACGUUAUCGCCCACGAUAAGGCCCUGGUGCCAGGGAUCCCCGACGGGUGGCCGGACACCACCAUCCCCAGCGAGGUGCAUGCCAGUAAUGGUAACUUUGAUUACGCCAAGGGGUUCCAUGAUGACAAGGAGAUCGUGAAUCCCGCAAAUAACAAUACCCACUUCAAGGGUACCUAUAUUUGCGGGACACUCUCCACCAUCAAGGACCCCGAGAAGGCCGAGAAUCAGAGCGAGUCCCAGAAGAAGAGUAGCACAAUGUACGUCGCCACCGCAGAUCUGGGGGACAAUAAGGUGAAGCCUCAGCACAAGAUCAGCUCCCAGAAGCUGGUGGUGUACUUCGAUGGGCCAGAGAAGGAUUUGACCAUGAAUGCUACUCUGAGCCCAUUGGGGUACACCCUGGUGGACGAUCAGCCCAUCGGGAGCAACAGCUCCACGGUGGUGCGGAUCGCCACCCUGCCUGAGGCCUUCACCCAGGGUGGGAACUAUCCCAUCUUCUAUGUCAAUAAGACCAACAAGGGUUACUUUGACAAGGCCACCACUGACUGCUACAACAGUCAGAUCCUGAUGACCAGCCAGAGGCUGGCGGAGGGGAACUACUCCCUUCCGCCAGACUCUCUGGCUGUGUACAGGAUCACUGACAGUAGCAGUCAGUGGUUCGACAUAGGGAUUAAUCACGACGGGUUCAGCUAUGUGGGUCUGCCUGACCUGCCGGCCGACUUGACCUUCCCACUGACCUCCACCUUCAUGGGGGUGCAGCUGGCGAGGGUCAAGUUGGCCAGCAAGGUCAAGGUGACCCGCAAUAGCAUCAAG
+..........((((((((..(((((((....(((((((((((.((((((((...)))))))).))).))))).)))..)))))))))))))))....(((((((((((((((((((((((((((((((((((((((((((((((((((.((.(((..((((((((.......))))))))..))))).)))))).)))..))))))).))))).)))))).(((((.(((((((((((((.....(((.(.(((((((((((((..(((((((((((.(((((((.(((.....)))))))))).))).....(((((((((((((((.(((((................((.(((((((((((((((((((..((((((.........((((((((((((((((((((((((((...(((.(((((((((.......)))))))))))))))).))))))))))))))))))))))..(((((..((((.(((.((((((..(((((((((((..((..((((((((((((((..(((((((((((.((((((....))))))..))))))))))))))))))))))))).))(((((((((.(((.(((((.(((((.....)))))...)))))..)))..))))))))))))))))))))..))))))..)))))))..)))))...(((((((((....(((((((.((((((((((((((((((((((((((((((((((((((((((((.((((((((((((((((((((((((((.((((((((((((((......(((((((((((((......((((((((((.((((....)))).)))))))))))))))))))))))))).)))))).))))).))))....)))))))........)))))))))))).)))))))).)))))))))))...(((((.((((((((((..((.(((....(((((((((((((((((((((((((((((((((((.(..(.(((((((((((((((((((((.(........).)))))..(((((((((((.(((((.(.((((((...)))))))))))).)))))))))))..))))))).))))))))))..)))))))))))))))).....)))))))))))).))))))))..)))..))..)))))))))))))))...)))))))))))))).)))))))))))))).)))))))......))))))))).....(((((.....))))).(((((....((.((((((((((.((((((....)))))).)...))))))))))).)))))))))))..))))))))))))).))))))))..))))).)))))))))))))))((((((((..(((..(((((.((.(((((....(((((..(((..(((((((((((....(((((.......)))))....)))))))))))))))))))..))))).))))))).....)))....)))))))).)))))))).......))))))))))))).).)))......)))))))))))))))))).(((((((((((((((....(((((((......)))))))((((((((((((((((((((((.((.((((......)))).)).))))).)))))))))))))))))..(((((.(((((.(((((((((((((....))))).)))))).)).)))))))))).))).)))))).)))))).(((((((((....)))))))))((.((((((...((((......))))...)))))).))..(((((((((((((((..((((..(((((((...(((((((((((((((((((((((((.....))))))))))))).).))))))))).)).)))))))))))...)))))))))))))))....))))))))))))))))..))))))))((((((((((((.(((((((((((.(((((((((((((((((((((((((((((......))))))).))).))).)))))))))))))))).))).))))).))))))))))).))))......
+--- Score Breakdown ---
+Total Score: 105800.759
+  - MFE Score: 125790.000
+  - CAI Score (weighted): -19989.241
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1257.900 kcal/mol
+CAI: 0.867
+Total runtime: 2209.718 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGGCAACAACGCACACGUUGUUGUCUUUUGACAACCUGGAGUUCCUGCUGCACCGCAAGGACCUGACAGACCUGUACGGGAAGCGGUGCGGCACGCUGAACCUGGUGAUUAAUCCCUAUGAGCUGUUUCUGCCCGAUGAGCUGGACGACGACUGUUGCGACGAUCCCUUCAAUUGUUGCUUCAGCGACGUCUACGCUAGCAUCGGGACAGAGUACAGCUAUAUUGAUCCCCCAGAUCUGAUCUACGAGGAGCAUUGUGCUACUAAUGGGACUUGGCCGGAUGGGACUCCCUGCGAGCCCAUCCUGCCCCCCUUUACCAUUACUGGCACGCACCACUACUACGCCACCAAGCCUGGGGAGGUGGUGUCCGGCAUCCUGUCCAAGCUGCGGGUGUUCCUGGGGUCAUUGCUCCGGUCCACCGCGGACGUGAAUAGCAAUUUCACGUUCCGGGCCGAGAGCGAUGGCCCCGGGAGCACCGAGAUUGUGACUGAGGAGCAGGGCACGAUUGUGCAGCAGCAGCCCGCUCCUGCUCCAACCGCUCUUGCCACGCUGGCCACCGCCAGCACUGGCAAGAGCGUGGAGCAGGAGUGGAUGACCUUCUUCAGCUACCACACCUCCAUCAAUUGGAGCACUGUGGAGAGCCAGGGGAAGGUGCUGUACAGUCAGGCCCUGAAUCCCAGUAUCAAUCCCUAUCUCGAUCACAUUAGUAAGCUGUACUCCACCUGGAGUGGUGGAAUCGAUGUCCGUUUCACCGUGUCUGGGAGCGGGGUCUUCGGGGGGAAGCUCGCCGCUCUGCUGGUGCCCCCUGGCGUCGAGCCCAUCGAGAGCGUGAGCAUGCUGCAGUAUCCUCACGUUCUGUUCGACGCCAGGCAGACAGAGCCGGUGAUCUUCACCAUCCCCGACAUCCGGAAGACCCUGUUCCACAGCAUGGAUGAGACGGACACCACGAAGCUGGUGAUUAUGGUGUACAAGAACGGGGCUGACACUAAGACCACAUGCUCCAUCACCGUGGAGACCCGGCCAAGCGCGGACUUCACCUUCGCCCUGCUGAAGCCUCCUGGGAGUCUGAUCAAGCACGGGAGCAUCCCGUCUGAUCUGAUUCCCAGGAACUCCGCGCAUUGGCUGGGCAACCGGUGGUGGAGCAUGAUCUCUGGUUUUAGUGUGCAGCCCCGGGUGUUCCAGAGUAAUCGCCACUUCGACUUCGAUUCCACCACUACCGGGUGGAGUACACCUUACUAUAUCCCGAUCGAGAUCACCAUCACCGCCAAGGUGAAGGGGAACAACCACUGGUACCACGUUAUCGCCCACGAUAAGGCCCUGGUGCCAGGGAUCCCCGACGGGUGGCCGGACACCACCAUCCCCAGCGAGGUGCAUGCCAGUAAUGGUAACUUUGAUUACGCCAAGGGGUUCCAUGAUGACAAGGAGAUCGUGAAUCCCGCAAAUAACAAUACCCACUUCAAGGGUACCUAUAUUUGCGGGACACUCUCCACCAUCAAGGACCCCGAGAAGGCCGAGAAUCAGAGCGAGUCCCAGAAGAAGAGUAGCACAAUGUACGUCGCCACCGCAGAUCUGGGGGACAAUAAGGUGAAGCCUCAGCACAAGAUCAGCUCCCAGAAGCUGGUGGUGUACUUCGAUGGGCCAGAGAAGGAUUUGACCAUGAAUGCUACUCUGAGCCCAUUGGGGUACACCCUGGUGGACGAUCAGCCCAUCGGGAGCAACAGCUCCACGGUGGUGCGGAUCGCCACCCUGCCUGAGGCCUUCACCCAGGGUGGGAACUAUCCCAUCUUCUAUGUCAAUAAGACCAACAAGGGUUACUUUGACAAGGCCACCACUGACUGCUACAACAGUCAGAUCCUGAUGACCAGCCAGAGGCUGGCGGAGGGGAACUACUCCCUUCCGCCAGACUCUCUGGCUGUGUACAGGAUCACUGACAGUAGCAGUCAGUGGUUCGACAUAGGGAUUAAUCACGACGGGUUCAGCUACGUGGGUCUGCCUGACCUGCCGGCCGACUUGACCUUCCCACUGACCUCCACCUUCAUGGGGGUGCAGCUGGCGAGGGUCAAGUUGGCCAGCAAGGUCAAGGUGACCCGGAACUCCAUCAAG
+(.((((((((((....)))))))))))(((((.....((((((((((((((((((((.....(((((((....))).))))..))))))))))).(((((((((((((((((((((((((((((((((((((((((((((((((((((.((.(((..((((((((.......))))))))..))))).)))))).)))..))))))).))))).)))))).(((((.(((((((((((((.....(((.(.(((((((((((((..(((((((((((.(((((((.(((.....)))))))))).))).....(((((((((((((((.(((((................(.((((((((((((((((((((..((((((.........((((((((((((((((((((((((((...(((.(((((((((.......)))))))))))))))).))))))))))))))))))))))..(((((..((((.(((.((((((..(((((((((((..((..((((((((((((((..(((((((((((.((((((....))))))..))))))))))))))))))))))))).))(((((((((.(((.(((((.(((((.....)))))...)))))..)))..))))))))))))))))))))..))))))..)))))))..)))))...(((((((((....(((((((.((((((((((((((((((((((((((((((((((((((((((((.((((((((((((((((((((((((((.((((((((((((((......(((((((((((((......((((((((((.((((....)))).)))))))))))))))))))))))))).)))))).))))).))))....)))))))........)))))))))))).)))))))).)))))))))))...(((((.((((((((((..((.(((....(((((((((((((((((((((((((((((((((((.(..(.(((((((((((((((((((((.(........).)))))..(((((((((((.(((((.(.((((((...)))))))))))).)))))))))))..))))))).))))))))))..)))))))))))))))).....)))))))))))).))))))))..)))..))..)))))))))))))))...)))))))))))))).)))))))))))))).)))))))......))))))))).....(((((.....))))).(((((....((.((((((((((.((((((....)))))).)...))))))))))).)))))))))))..))))))))))))).))))))))..))))).)))))))))))))))((((((((..(((..((((.(((.(((((....(((((..(((..(((((((((((....(((((.......)))))....)))))))))))))))))))..))))).))))))).....)))....)))))))).)))))))).......))))))))))))).).)))......)))))))))))))))))).(((((((((((((((....(((((((......)))))))((((((((((((((((((((((.((.((((......)))).)).))))).)))))))))))))))))..(((((.(((((.(((((((((((((....))))).)))))).)).)))))))))).))).)))))).)))))).(((((((((....)))))))))((.((((((...((((......))))...)))))).))..(((((((((((((((..((((..(((((((...(((((((((((((((((((((((((.....))))))))))))).).))))))))).)).)))))))))))...)))))))))))))))....))))))))))))))))..)))))))))).....(((((.(((((((((((.((((((((((((((((((((((((((((........)))))).))).))).)))))))))))))))).))).))))).))))))))))))))))))))))
+--- Score Breakdown ---
+Total Score: 105379
+  - MFE Score: 125800
+  - CAI Score (weighted): -20420.8
+Folding free energy: -1258 kcal/mol
+CAI: 0.864
+Total runtime: 1175.77 s
+===================================================================================================================
+Protein ID: Q621J7
+Protein length: 709
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGUCCGGCGGGAAGUCGGGCACCAAGCUUUCUAGUUUUCAGAACCUGCAGCAGAUCGGCCAGGGGGGGUUCGGCGUGGUGUACAGCGCCCAGCGGGAGAAUGGGGAGAAGGUUGCCAUCAAGAAGAUCGGCAACGCUGCUUCCCAGACCCGCAUCAAGGAGGAGAUCAAGACCAUGAAGCUGCUCCGUCACCGGAACAUCGUGCAGUUCUACGAGACCUUUUUCGAGAACGGCGAGACGUAUCUGGUGAUGGAGCUGUGCGAGGGUGGCUCCUUGAUGGACUACGUGAAGCAGAAGGGUCCCCUGGACGAUAGCACCGCCGUGCAUAUACUGCGGCAGCUGAUUGCUGCCGUGAAGUAUAUCCACGACGAGAAUAUCCUCCACCGGGACCUUUCUGCUGGCAACGUGUUCAUCAAGGACGCCACCAAGAGCACAAUCACGGUGAAGCUGGGCGAUUUCGGGCUGGCCACAAACCUGGGCCAGCACGGAACCGCCUGCACCAUCGUGGGCACCCCAGGCUUCAUUGCACCUCAGGUGUUUGGUCAGAACUAUGACCAGGCAGCUGACGUGUACAGCCUGGGGGCCGUGCUGUACACCAUGCUGACCAAGCACACCCCCCCUACUAAGGGCCCUCCAAACCUGGAGAGCCUGAAGAAGCGGAACCCCUCCGCUGCCGAUCUGGUGGAGCGGAUGAUGCACACAGAUGCUCGGAGGAGGAUCCAGCUGAAGGAGAUCGUGAUGACUGACUACGUGAAGGCCAAGAUGGGGGAGGCCACUCCUGGGUCCCGGGAGCACUCCCGGGACUCCAGGAGCCAGCGCUCCAGGGAGCCAUUCCGGUCCAGCCGGGAUGGCAUCUCCCUGGAGCGCCGGCCCCCCGCACGCUCCUCCUCUCAGCCUGUGAACUCACGCCGGGACCCUGACGGGUACCGCGCUGCUCACGAGAUGCCCACCACAUCUCGGACCAGCGUGGAGCCCGACAGGGCCCGGGUGAGGCACAGGCUGAGCGCUCGGGGAAUUGGGAGCAGCCAGGAGGACGACCUCCGGCAGCAGAUCUGGCCCAUCAGGAUGGAGCGGCUGGUGGGGCAGCGGGUCAGGACACCAGGUGGUCGGUACAUUGUGGAGAUGAACACCCGGUGCAGGUUCGAGGUGGUCAGCAAGGGGAACAUCGUGCUCCGCAUCCUGGUUGUGGAGUACGAUCCCCACCUGCUGAUCCAGACCGUGUACGUGCACAAGAUGAGCAACCGGGUGGAGCAUGCCCGCAAUGAGACCGACGACCUGAUUGAGCUGACCCGCAGCCCCAUCAGCUACACCAGCCUGAGCCAGCUGCCCAAGGAGGUGAUGAAUGAUUACAUGCGGCUCGAGAAGAUGAUGGUGUCAACCAUCGCUUCUCGGGUCGCAAAGAUCACUCAUCGCCGCCCCUCCCAGUUCCCCGACGCCUCCGCACAGCUGAUGGAGAAUGGGGACCUGAGGAUCAGGUUCCCAAACUCCCUCAUUGUGCGGAGGAAGAGCAAUGGCGAGGUCCACAAUUACAUUGAUGGCUUCGCCAACAACAAGGAGGAGGUGCGGGGGCUCCAGCUGAGUAAGGUGCGCGAGGUGUACGCGUGCCUUACUCAGCUGGAGCAGUGUCUGAGCCGGAUGAACCCCACCAUGAAGAUCCUGCCCAUGGUGUUUUCAGCCGGCCCAGACAUUGUGGCUACCUACAACAAUAGCCCCUCCUCCAUCUUGCCUUCCACCAGUAGUCAGGCAUCACGGUUUCCCUUCAGCGAGAUCUCCUCCUCCCAGCAGCUGGUGCCUCACUCCGCUCCAAUCCCCAACAAGCCACUGUCCUCCCGGACCACCUCCAGCCUGAACGUGCGGAAUGGCGUGAGCAGCGACGAGAACACCGCUCCCGCUGCUACACGCCAGAAGUACAAGGCCAGGCUGGACCCGGUGACCGGGAGGAUAGUGAGCGUGCAGGCUGAGGACAAUAGAAAGCUGCGGUGCUCGACUUCCAAGCCGGACCAGUUCAUCUUCACCGACCCCAGCAUCAGCAGCAGCGAGCAGCGUUUCAUGAGGAACGGUCGGGUGCCCGAGCGGGCCUCUGAGAUGCUGCACGCUCUGCUGGUGUACAUGAAGAAGAAGCAGAAC
+..(((((((.((((((((((((((.(((((((((((((((((..((((((.(((((((((.((((((((((((((((((((((((((((...(((((....(((((((.(((((((((((.....))).)))))).)).)))))))..))))).(((.((............)).)))....((((((((((((((((.((.(((.(((((.(((((....)))))))))).))).)).)).))))))))))))))(((((...((((((((((((((((((.((((..((((((((((((((.((((.((((....((.((((.(((((((((((((((.....))))))))..))))))).)))).))....)))).))))..))))))))))))))....)))))))))))))))).))))))....)))))..(((((((..((.(((((.(((((.(((((((.((....))))))))).))))).)))))))..)))))))(((.(((((((((....(((((.((((.((((((((((......)))))))))).)))).))))).)))))))))))))))))))))))))))))))........))))))))).((..((((.(((((....))))).))))..)).((((((.....))))))))))))))).((((((((((((.((((.(((.((((.(((((((((((..(((((((((((((((((((.(((((((((((((((.((((((((((((((....(((((((((((((((....))))))))).))))))(((.(((((((((((((((((((((((...)))))))))))...)))))))))))).)))(((((((((.(((((((((((((((((((..(((((.(((((.(((((.(((((.((((((((.((.(((((((.......))))))))).)))))))).))))).))))))))))))))).)))))))))))((.(((((((((((((((..(((.(((((....)))))))).((((..(((((...(((((.(((.(.((((((((((((.(((((((((..((.(((((.((((((.((((((((..(((..(((((((((((.((.((.(((((((((((.(((((...((((((((((((.......)))))))))))))))))...))))))))...))).)).)).)))............))))))))...)))..))))))))..)))))).)))))..))..))))))))).)))))))))))).).))).))))))))))))))....((.((((((((.(((((...((((((((((((((.(((((((....)))))))))))))))))))))..))))).)))))))).)).)))))))))))))))))(((((((((((.(((.((((..(((((((((((...)))))))))))..)))).))))))))))))))........((((((((.(((((((...)))).)))))))))))......)))))))))))))))))((((((((((((((((((((((.......))))))))))))))))))))))(((((((((.(((((.((((...(((((((...........)))))))..)))).))))).))))))))).(((((..........)))))))))))))))))))))))).))..)))))))).))))))))))))).))))))..))..))))))))).)))).))))))).))).)))))))))...........((((((((((((((((..(((((((((((((..(((((....((((((((((((((..(((.......))).))))))).)))))))...))))..)..)))))))))...)))).)))))))))))))).)).))))))))))))))..)))))))))..))))))))))))))..)))))))..((((..((((..(.......((((((((((.((((.(((((((((((.((((..((.((((....)))).))..))))))))))))))).)))))))))))))).......)..))))..))))
+--- Score Breakdown ---
+Total Score: 119899.180
+  - MFE Score: 134670.000
+  - CAI Score (weighted): -14770.820
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1346.700 kcal/mol
+CAI: 0.901
+Total runtime: 3415.991 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGUCCGGCGGGAAGUCGGGCACCAAGCUUUCUAGUUUUCAGAACCUGCAGCAGAUCGGCCAGGGGGGGUUCGGCGUGGUGUACAGCGCCCAGCGGGAGAAUGGGGAGAAGGUUGCCAUCAAGAAGAUCGGCAACGCUGCUUCCCAGACCCGCAUCAAGGAGGAGAUCAAGACCAUGAAGCUGCUCCGUCACCGGAACAUCGUGCAGUUCUACGAGACCUUUUUCGAGAACGGCGAGACGUAUCUGGUGAUGGAGCUGUGCGAGGGUGGCUCCUUGAUGGACUACGUGAAGCAGAAGGGUCCCCUGGACGAUAGCACCGCCGUGCAUAUACUGCGGCAGCUGAUUGCUGCCGUGAAGUAUAUCCACGACGAGAAUAUCCUCCACCGGGACCUUUCUGCUGGCAACGUGUUCAUCAAGGACGCCACCAAGAGCACAAUCACGGUGAAGCUGGGCGAUUUCGGGCUGGCCACAAACCUGGGCCAGCACGGAACCGCCUGCACCAUCGUGGGCACCCCAGGCUUCAUUGCACCUCAGGUGUUUGGUCAGAACUAUGACCAGGCAGCUGACGUGUACAGCCUGGGGGCCGUGCUGUACACCAUGCUGACCAAGCACACCCCCCCUACUAAGGGCCCUCCAAACCUGGAGAGCCUGAAGAAGCGGAACCCCUCCGCUGCCGAUCUGGUGGAGCGGAUGAUGCACACAGAUGCUCGGAGGAGGAUCCAGCUGAAGGAGAUCGUGAUGACUGACUACGUGAAGGCCAAGAUGGGGGAGGCCACUCCUGGGUCCCGGGAGCACUCCCGGGACUCCAGGAGCCAGCGCUCCAGGGAGCCAUUCCGGUCCAGCCGGGAUGGCAUCUCCCUGGAGCGCCGGCCCCCCGCACGCUCCUCCUCUCAGCCUGUGAACUCACGCCGGGACCCUGACGGGUACCGCGCUGCUCACGAGAUGCCCACCACAUCUCGGACCAGCGUGGAGCCCGACAGGGCCCGGGUGAGGCACAGGCUGAGCGCUCGGGGAAUUGGGAGCAGCCAGGAGGACGACCUCCGGCAGCAGAUCUGGCCCAUCAGGAUGGAGCGGCUGGUGGGGCAGCGGGUCAGGACACCAGGUGGUCGGUACAUUGUGGAGAUGAACACCCGGUGCAGGUUCGAGGUGGUCAGCAAGGGGAACAUCGUGCUCCGCAUCCUGGUUGUGGAGUACGAUCCCCACCUGCUGAUCCAGACCGUGUACGUGCACAAGAUGAGCAACCGGGUGGAGCAUGCCCGCAAUGAGACCGACGACCUGAUUGAGCUGACCCGCAGCCCCAUCAGCUACACCAGCCUGAGCCAGCUGCCCAAGGAGGUGAUGAAUGAUUACAUGCGGCUCGAGAAGAUGAUGGUGUCAACCAUCGCUUCUCGGGUCGCAAAGAUCACUCAUCGCCGCCCCUCCCAGUUCCCCGACGCCUCCGCACAGCUGAUGGAGAAUGGGGACCUGAGGAUCAGGUUCCCAAACUCCCUCAUUGUGCGGAGGAAGAGCAAUGGCGAGGUCCACAAUUACAUUGAUGGCUUCGCCAACAACAAGGAGGAGGUGCGGGGGCUCCAGCUGAGUAAGGUGCGCGAGGUGUACGCGUGCCUUACUCAGCUGGAGCAGUGUCUGAGCCGGAUGAACCCCACCAUGAAGAUCCUGCCCAUGGUGUUUUCAGCCGGCCCAGACAUUGUGGCUACCUACAACAAUAGCCCCUCCUCCAUCUUGCCUUCCACCAGUAGUCAGGCAUCACGGUUUCCCUUCAGCGAGAUCUCCUCCUCCCAGCAGCUGGUGCCUCACUCCGCUCCAAUCCCCAACAAGCCACUGUCCUCCCGGACCACCUCCAGCCUGAACGUGCGGAAUGGCGUGAGCAGCGACGAGAACACCGCUCCCGCUGCUACACGCCAGAAGUACAAGGCCAGGCUGGACCCGGUGACCGGGAGGAUAGUGAGCGUGCAGGCUGAGGACAAUAGAAAGCUGCGGUGCUCGACUUCCAAGCCGGACCAGUUCAUCUUCACCGACCCCAGCAUCAGCAGCAGCGAGCAGCGUUUCAUGAGGAACGGUCGGGUGCCCGAGCGGGCCUCUGAGAUGCUGCACGCUCUGCUGGUGUACAUGAAGAAGAAGCAGAAC
+..(((((((.((((((((((((((.(((((((((((((((((..((((((.(((((((((.((((((((((((((((((((((((((((...(((((....(((((((.(((((((((((.....))).)))))).)).)))))))..))))).(((.((............)).)))....((((((((((((((((.((.(((.(((((.(((((....)))))))))).))).)).)).))))))))))))))(((((...((((((((((((((((((.((((..((((((((((((((.((((.((((....((.((((.(((((((((((((((.....))))))))..))))))).)))).))....)))).))))..))))))))))))))....)))))))))))))))).))))))....)))))..(((((((..((.(((((.(((((.(((((((.((....))))))))).))))).)))))))..)))))))(((.(((((((((....(((((.((((.((((((((((......)))))))))).)))).))))).)))))))))))))))))))))))))))))))........))))))))).((..((((.(((((....))))).))))..)).((((((.....))))))))))))))).((((((((((((.((((.(((.((((.(((((((((((..(((((((((((((((((((.((((((((((((((((.(((((((((((((....(((((((((((((((....))))))))).))))))(((.(((((((((((((((((((((((...)))))))))))...)))))))))))).)))(((((((((.(((((((((((((((((((..(((((.(((((.(((((.(((((.((((((((.((.(((((((.......))))))))).)))))))).))))).))))))))))))))).)))))))))))((.(((((((((((((((..(((.(((((....)))))))).((((..(((((...(((((.(((.(.((((((((((((.(((((((((..((.(((((.((((((.((((((((..(((..(((((((((((.((.((.(((((((((((.(((((...(((((((((.((.......)).))))))))))))))...))))))))...))).)).)).)))............))))))))...)))..))))))))..)))))).)))))..))..))))))))).)))))))))))).).))).))))))))))))))....((.((((((((.(((((...((((((((((((((.(((((((....)))))))))))))))))))))..))))).)))))))).)).)))))))))))))))))(((((((((((.(((.((((..(((((((((((...)))))))))))..)))).))))))))))))))........((((((((.(((((((...)))).)))))))))))......)))))))))))))))))((((((((((((((((((((((.......))))))))))))))))))))))(((((((((.(((((.((((...(((((((...........)))))))..)))).))))).))))))))).(((((..........))))))))))))))))))))))).)))..)))))))).))))))))))))).))))))..))..))))))))).)))).))))))).))).)))))))))...........((((((((((((((((..(((((((((((((..(((((....((((((((((((((..(((.......))).))))))).)))))))...))))..)..)))))))))...)))).)))))))))))))).)).))))))))))))))..)))))))))..))))))))))))))..)))))))..((((..((((..(.......((((((((((.((((.(((((((((((.((((..((.((((....)))).))..))))))))))))))).)))))))))))))).......)..))))..))))
+--- Score Breakdown ---
+Total Score: 119769
+  - MFE Score: 134540
+  - CAI Score (weighted): -14770.8
+Folding free energy: -1345.4 kcal/mol
+CAI: 0.901
+Total runtime: 1637.04 s
+===================================================================================================================
+Protein ID: A0JMZ3
+Protein length: 732
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGGAGGAGAGCAGCCCCAAGAGCCUGCUGGAUAUUACUCUGCUCUACCUGAGCACUCACUUGGAGAAGUUUUGUUGGGAGAGGCAGGACGGCACCUACUGCCUGCAGGACGCCGCCAUCUUCCCCCAGGAGGUGGCCGACCGGCUCCUGCAGGCCAUGGCCGUCCAGCGGCAGCUGAAUGAGGUGACGGUCGGCAUCUUCAGGGGCAAUCAGCUGCGGCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGUCACCACAAGCUGAUUGAGCUGGACGCCACUGGGGUGAAUGCCGACAUCACCAUCACCGACAUCAUCUCCGGGUUGUCCUCCAGCAAGUGGAUCAGGGAGAACCUGCAGUGCCUCGUGCUGAACAGCCUGACGCUGUCCCUGGAGGACCCUUACGAGCGGUGCUUCUCUCAGCUGUCUGGGCUGAGGGUCCUCUCCAUCACCAACGUGCUCUUCUACAAUGAGGAUCUCGCCGAUGUGGCCAGCCUCCCUCGCCUGGAGUCCCUGGACAUCAGCAACACCAGUGUGACAGAUAUCACUGCUCUGGUGGCCUGCAAGGAUAUCCUGAAGAGCCUGACCAUGCAUCAUCUGAAGUGUCUGAAGAUGACAACUACUCAGAUCCUGGAGGUGAUCCGGGAGCUGAAGAAGUUGAAUCAUCUGGACAUGUCAGAUGAUAAGCAGUUCACCAGCGAUAUCGCUUGCAGGCUGCUGGAGCAGAAUGAUAUCCUGUUGCACCUGGUGUCGCUGGACAUCAGCGGCCGGAAGCACGUGACGGAUAAGGCCGUGGAGGCCUUCAUCCGUCACCGGCCGCAGAUGCAGUUCGUGGGACUCCUGGCGACGGAGGCUGGCUACAGCGAGUUCCUCAGCGGGGAGGGGUGCGUGAAGGUGAGUGGAGAGGCCAAUCAGACCCAGAUAGCUGAGGCCCUGCGCCGCUACAGUGAGCGGUCCUUCUUCGUGCGCGAGGCACUGUUCCACCUGUUCUCCCUGACCCACGUGAUGGACAAGGCCAACCCGGAGAUGCUGAAGCUGGUGGUGAUCGGCAUGCGGAAUCACCCCACCAACCUGCCAGUUCAGCUGGCGGCCAGUGCCUGCGUGUUCAACCUGACCAAGCAGGAUCUGGCCGCCGGCAUGCCCGUGAAGCUGCUGGCCGACGUCACUCACCUGCUGCUGGAGGCCAUGAAGCACUUUCCCAACCACCAGCAGCUUCAGAAGAACUGCCUCCUGUCCCUGUGUUCCGAUAGAAUCCUGCAGGAUGUGCCUUUCAAUCGGUUCGAUGCCGCAAAGCUGGUGAUGCAGUGGUUGUGCAACCAUGAGGACCAGAACAUGCAGAGGAUGGCCGUGGCCAUCAUCAGCAUUCUGGCCGCCAAGCUCAGCACCGAGCAGACCGCUCAGCUCGGUGCUGAGCUGUUCAUUGUGAGGCAGCUGCUGCAGAUCGUGCGGCAGAAGACCUCACAGAACAUGGUUGACACAACCCUGAAGUUCACCCUGUCAGCUUUGUGGAAUCUGACCGAUGAGAGCCCCACAACCUGCAGGCAUUUUAUCGAGAACCAGGGACUGGAGCUGUUCAUGAAGGUGCUGGAGACUUUUCCAAGUGAGAGUAGUAUCCAGCAGAAGGUCUUGGGGCUGCUCAACAACAUCGCGGAGGUGAAGGAGCUGCACACAGAGCUGAUGUGCAAGGACUUCAUCGAUCAGAUCUCCAAGCUCCUCCACUCCGUGGAGGUCGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUCGUCUCCCGGGGGGAGGAGACUUGGACAUUGAGCAGUAGCAUGCGGGAGACCUUGCUGGAGCAGCUGCAUAGCGCCAUACUGUCCUGGCCCACCCCGGAGUGCGAGAUGGUGGCCUACAGGAGCUUCAACCCCUUCUUCCCCCUGCUGGCCUGCUUUCGCACUCCCGGGGUGCAGCUGUGGGCAGUGUGGGCUAUGCAGCAUGUCUGCAGCAAGAAUCCCGUGCGCUACUGCUCAAUGCUGAUCGAGGAGGGCGGCCUGGUGCGGCUCCAUCGCAUCCGCGAUCACAUGUGUGCCGAUCCAGAUGUGUUGAGGAUCACCAUCACGAUCCUCGACAAUCUGGAUCGGCACCUGAAGAAGCACGGGAACCCCCCGUGCCAGAAGCCUCCAUUCACCAAG
+(((((((.((((((((((((((.((((((((((((((((((((((.....))))).((((((((((((((((.(((((((((((((((......)))...((((((((((.((((((((((((.....))))))))).....)))))))))))))(((((((.(((((((((((.(((.(((.((..(((((((((.(((((.(((((((((((((.((.((((((((((((...((((((((((((.(........).))))))))))))))))))))).))))).)).))))))((((((((.......(((((((((((((((..(((((((((.(..((.(((((((((((((.((((((.((.((((.(((((((((((..((((((((((((((((((((((.....)))))....((((((((((((((((((((((...(((((((((((((((((((.((.(((((((((((((.((((((((((((....((((((.(((((...((((((((((((((.(((((.(((((((((((((.(((((.((((((((((((((((((((((((((((((((((((((((((((((((((..((((.......((((((((((((.((((((..(((((((((((.(((((.(((((((.....))))))).)))).).)))))..)))))))))))).)))))))))..)))))))..))).)))))).))))))))))))))))))))..))))))).)))))))).)))))).))))).((((.((((((((.......((((((((((((((.....)))))).)))))))))))))))).))))..))))).)))))))).))))).))))))))))))))))))).))))))....))))))))))))...))))).))))))))))..)))).)))))))))))))))....)))))))).).))))).)))))))).))).)))))))))))))).......))))))))))).)))).)).))))...)).))))))))))))).))..).))))))))))))))))......))))))))........))))))))((((((((((((..(((((.((.(((...))).)).)))))..)))))))))))).))))).))))).))))))))))).))).))).))))))))))))))))))..)).))))))))))..((((((.(((((...((((.(.((((.(((((((.(((((((((((((((((((((.((((.((((((.((((((.(((.(((((((((((((((..(((.(((((((((((((((.((.(((((..((((.((.((((((....)))))).)).)))))))))))....(((((((((((((((.((....)).))))))))))))))).....(((((((((..((((((((.....))))))))..).))))))))..)))))))).))))))))))....))))).....)))))))))).))).))))))))))))...)))).)))))))).))))))))).))))))))))).))))).)))).))))).))))))))))))))))))))))))))))))))))))))..).))))))))))))))......((((((((.((((.((((((((((.(((.((((...........((((.((((((((...(((((((((((((.(((((.(((((.(((((((((((((..((((...))))..)))))))))))))))))))))))))))))).))))))((((((((((((((.(((((((...(((((((.((((((((((((((.(((((((((((((((.(((((((((((((((((.(..((((..((((....................))))..))))..)))))))))))).))))))..)))).))))))))))))))))))))).)).)).)))))))..))))))).))))))))))))))))))))))))))..))))))))))))))))).)))).)))))))).......((((((((((((((.(((((((((((........)))))))))))))))))))))))))(((.....(((((((.....))))))))))...)))))))........
+--- Score Breakdown ---
+Total Score: 120219.358
+  - MFE Score: 138230.000
+  - CAI Score (weighted): -18010.642
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1382.300 kcal/mol
+CAI: 0.884
+Total runtime: 3538.280 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGGAGGAGAGCAGCCCCAAGAGCCUGCUGGAUAUUACUCUGCUCUACCUGAGCACUCACUUGGAGAAGUUUUGUUGGGAGAGGCAGGACGGCACCUACUGCCUGCAGGACGCCGCCAUCUUCCCCCAGGAGGUGGCCGACCGGCUCCUGCAGGCCAUGGCCGUCCAGCGGCAGCUGAAUGAGGUGACGGUCGGCAUCUUCAGGGGCAAUCAGCUGCGGCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGUCACCACAAGCUGAUUGAGCUGGACGCCACUGGGGUGAAUGCCGACAUCACCAUCACCGACAUCAUCUCCGGGUUGUCCUCCAGCAAGUGGAUCAGGGAGAACCUGCAGUGCCUCGUGCUGAACAGCCUGACGCUGUCCCUGGAGGACCCUUACGAGCGGUGCUUCUCUCAGCUGUCUGGGCUGAGGGUCCUCUCCAUCACCAACGUGCUCUUCUACAAUGAGGAUCUCGCCGAUGUGGCCAGCCUCCCUCGCCUGGAGUCCCUGGACAUCAGCAACACCAGUGUGACAGAUAUCACUGCUCUGGUGGCCUGCAAGGAUAUCCUGAAGAGCCUGACCAUGCAUCAUCUGAAGUGUCUGAAGAUGACAACUACUCAGAUCCUGGAGGUGAUCCGGGAGCUGAAGAAGUUGAAUCAUCUGGACAUGUCAGAUGAUAAGCAGUUCACCAGCGAUAUCGCUUGCAGGCUGCUGGAGCAGAAUGAUAUCCUGUUGCACCUGGUGUCGCUGGACAUCAGCGGCCGGAAGCACGUGACGGAUAAGGCCGUGGAGGCCUUCAUCCGUCACCGGCCGCAGAUGCAGUUCGUGGGACUCCUGGCGACGGAGGCUGGCUACAGCGAGUUCCUCAGCGGGGAGGGGUGCGUGAAGGUGAGUGGAGAGGCCAAUCAGACCCAGAUAGCUGAGGCCCUGCGCCGCUACAGUGAGCGGUCCUUCUUCGUGCGCGAGGCACUGUUCCACCUGUUCUCCCUGACCCACGUGAUGGACAAGGCCAACCCGGAGAUGCUGAAGCUGGUGGUGAUCGGCAUGCGGAAUCACCCCACCAACCUGCCAGUUCAGCUGGCGGCCAGUGCCUGCGUGUUCAACCUGACCAAGCAGGAUCUGGCCGCCGGCAUGCCCGUGAAGCUGCUGGCCGACGUCACUCACCUGCUGCUGGAGGCCAUGAAGCACUUUCCCAACCACCAGCAGCUUCAGAAGAACUGCCUCCUGUCCCUGUGUUCCGAUAGAAUCCUGCAGGAUGUGCCUUUCAAUCGGUUCGAUGCCGCAAAGCUGGUGAUGCAGUGGUUGUGCAACCAUGAGGACCAGAACAUGCAGAGGAUGGCCGUGGCCAUCAUCAGCAUUCUGGCCGCCAAGCUCAGCACCGAGCAGACCGCUCAGCUCGGUGCUGAGCUGUUCAUUGUGAGGCAGCUGCUGCAGAUCGUGCGGCAGAAGACCUCACAGAACAUGGUUGACACAACCCUGAAGUUCACCCUGUCAGCUUUGUGGAAUCUGACCGAUGAGAGCCCCACAACCUGCAGGCAUUUUAUCGAGAACCAGGGACUGGAGCUGUUCAUGAAGGUGCUGGAGACUUUUCCAAGUGAGAGUAGUAUCCAGCAGAAGGUCUUGGGGCUGCUCAACAACAUCGCGGAGGUGAAGGAGCUGCACACAGAGCUGAUGUGCAAGGACUUCAUCGAUCAGAUCUCCAAGCUCCUCCACUCCGUGGAGGUCGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUCGUCUCCCGGGGGGAGGAGACUUGGACAUUGAGCAGUAGCAUGCGGGAGACCUUGCUGGAGCAGCUGCAUAGCGCCAUACUGUCCUGGCCCACCCCGGAGUGCGAGAUGGUGGCCUACAGGAGCUUCAACCCCUUCUUCCCCCUGCUGGCCUGCUUUCGCACUCCCGGGGUGCAGCUGUGGGCAGUGUGGGCUAUGCAGCAUGUCUGCAGCAAGAAUCCCGUGCGCUACUGCUCAAUGCUGAUCGAGGAGGGCGGCCUGGUGCGGCUCCAUCGCAUCCGCGAUCACAUGUGUGCCGAUCCAGAUGUGUUGAGGAUCACCAUCACGAUCCUCGACAAUCUGGAUCGGCACCUGAAGAAGCACGGGAACCCCCCGUGCCAGAAGCCUCCAUUUACCAAG
+(((((((.((((((((((((((.((((((((((((((((((((((.....))))).((((((((((((((((.(((((((((((((((......)))...((((((((((.((((((((((((.....))))))))).....)))))))))))))(((((((.(((((((((((.(((.(((.((..(((((((((.(((((.(((((((((((((.((.((((((((((((...((((((((((((.(........).))))))))))))))))))))).))))).)).))))))((((((((.......(((((((((((((((..(((((((((.(..((.(((((((((((((.((((((.((.((((.(((((((((((..((((((((((((((((((((((.....)))))....((((((((((((((((((((((...(((((((((((((((((((.((.(((((((((((((.((((((((((((....((((((.(((((...((((((((((((((.(((((.(((((((((((((.(((((.((((((((((((((((((((((((((((((((((((((((((((((((((..((((.......((((((((((((.((((((..(((((((((((.(((((.((((((.......)))))).))).)).)))))..)))))))))))).)))))))))..)))))))..))).)))))).))))))))))))))))))))..))))))).)))))))).)))))).))))).((((.((((((((.......((((((((((((((.....)))))).)))))))))))))))).))))..))))).)))))))).))))).))))))))))))))))))).))))))....))))))))))))...))))).))))))))))..)))).)))))))))))))))....)))))))).).))))).)))))))).))).)))))))))))))).......))))))))))).)))).)).))))...)).))))))))))))).))..).))))))))))))))))......))))))))........))))))))((((((((((((..(((((.((.(((...))).)).)))))..)))))))))))).))))).))))).))))))))))).))).))).))))))))))))))))))..)).))))))))))..((((((.(((((...((((.(.((((.(((((((.(((((((((((((((((((((.((((.((((((.((((((.(((.(((((((((((((((..(((.(((((((((((((((.((.(((((..((((.((.((((((....)))))).)).)))))))))))....(((((((((((((((.((....)).))))))))))))))).....(((((((((..((((((((.....))))))))..).))))))))..)))))))).))))))))))....))))).....)))))))))).))).))))))))))))...)))).)))))))).))))))))).))))))))))).))))).)))).))))).))))))))))))))))))))))))))))))))))))))..).))))))))))))))......((((((((.((((.((((((((((.(((.((((...........((((.((((((((...(((((((((((((.(((((.(((((.(((((((((((((..((((...))))..)))))))))))))))))))))))))))))).))))))((((((((((((((.(((((((...(((((((.((((((((((((((.(((((((((((((((.(((((((((((((((((.(..((((..((((....................))))..))))..)))))))))))).))))))..)))).))))))))))))))))))))).)).)).)))))))..))))))).))))))))))))))))))))))))))..))))))))))))))))).)))).)))))))).......((((((((((((((.(((((((((((........)))))))))))))))))))))))))(((.....(((((((.....))))))))))...)))))))((....))
+--- Score Breakdown ---
+Total Score: 119909
+  - MFE Score: 137960
+  - CAI Score (weighted): -18050.8
+Folding free energy: -1379.6 kcal/mol
+CAI: 0.884
+Total runtime: 1770.11 s
+===================================================================================================================
+Protein ID: Q9C0D3
+Protein length: 744
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGCCUGAGGACCAGGCCGGGGCUGCCAUGGAGGAGGCCUCCCCAUACAGCCUGCUGGAUAUCUGUCUGAACUUCCUGACCACUCACCUCGAGAAGUUCUGCAGCGCUAGGCAGGAUGGCACCCUCUGCCUCCAGGAGCCCGGGGUGUUCCCUCAGGAGGUGGCUGACAGGCUGUUGAGGACCAUGGCAUUCCACGGGCUGCUGAAUGAUGGUACUGUCGGCAUUUUCCGGGGCAACCAGAUGCGCCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGUCACCACAAGCUGGUGGAGCUGGAUGCCACCGGAGUGAAUGCCGACAUUACCAUCACCGACAUCAUCAGCGGCCUGGGAUCCAACAAGUGGAUCCAGCAGAACCUGCAGUGCCUGGUCCUCAACAGCCUGACCUUGUCAUUGGAGGAUCCAUAUGAGAGGUGCUUCAGCCGGCUGAGCGGCCUGCGGGCCCUCAGCAUCACCAACGUCCUGUUCUACAACGAGGAUCUGGCCGAGGUGGCAUCCCUGCCACGCCUGGAGAGCCUGGAUAUCAGUAAUACCUCUAUUACUGAUAUCACGGCUCUCCUGGCGUGCAAGGACAGGCUGAAGAGCCUGACCAUGCACCACCUGAAGUGCCUGAAGAUGACCACCACCCAGAUCCUCGAUGUGGUGCGGGAGCUGAAGCACCUCAAUCAUCUGGAUAUCUCCGAUGACAAGCAGUUCACCUCCGACAUCGCCCUGCGGCUCCUGGAGCAGAAGGACAUCCUGCCUAACCUGGUGAGCCUCGACGUGAGUGGCAGGAAGCACGUGACAGACAAGGCCGUGGAGGCCUUUAUCCAGCAGCGGCCAUCCAUGCAGUUCGUGGGGUUGCUGGCCACUGACGCCGGCUAUAGCGAGUUUCUGACCGGUGAGGGGCACCUGAAGGUGUCCGGCGAGGCAAACGAGACUCAGAUCGCUGAGGCGCUGAAGCGCUACAGCGAGAGGGCCUUCUUCGUGAGGGAGGCCCUCUUCCACCUCUUCUCCCUGACCCACGUCAUGGAGAAGACCAAGCCAGAGAUUCUGAAGCUGGUGGUGACUGGGAUGCGGAAUCAUCCCAUGAAUCUGCCCGUGCAGCUGGCCGCCAGUGCCUGCGUGUUCAACCUGACCAAGCAGGAUCUGGCGGCCGGCAUGCCCGUGCGCCUUCUGGCAGAUGUGACACAUCUGCUGCUGAAGGCCAUGGAGCAUUUUCCCAAUCACCAGCAGCUUCAGAAGAACUGCUUGCUGAGUCUCUGCUCCGACCGGAUCCUUCAGGACGUGCCCUUCAACCGGUUCGAGGCCGCUAAGCUGGUGAUGCAGUGGCUGUGCAACCACGAGGACCAGAACAUGCAGCGGAUGGCCGUGGCCAUCAUCUCCAUUCUGGCGGCCAAGCUCAGUACCGAGCAGACCGCUCAGCUCGGUACUGAGCUCUUCAUCGUGCGGCAGCUGCUGCAGAUCGUCAAGCAGAAGACCAACCAGAAUUCCGUGGACACGACUCUGAAGUUCACCCUGAGCGCCCUGUGGAAUCUGACUGACGAGUCACCCACCACCUGCAGGCACUUCAUCGAGAAUCAGGGGCUCGAGCUCUUCAUGCGGGUGCUGGAGUCCUUCCCCACGGAGUCCAGCAUCCAGCAGAAGGUGCUCGGGCUCCUGAACAACAUCGCUGAGGUGCAGGAGCUGCACAGCGAGCUGAUGUGGAAGGACUUCAUCGACCACAUCAGCUCGCUGCUGCACUCCGUGGAGGUGGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUGAUUUCACGGGGCGAGCAGGCGUGGACUCUGAGUCGGUCCCAGCGGAAUUCUCUGCUUGACGAUCUGCACAGCGCCAUACUGAAGUGGCCCACGCCAGAGUGCGAGAUGGUGGCCUACCGCAGCUUCAACCCCUUCUUCCCACUCCUGGGGUGCUUCACCACCCCAGGAGUGCAGCUGUGGGCUGUGUGGGCCAUGCAGCACGUGUGCUCCAAGAAUCCAAGUCGCUACUGCAGUAUGCUGAUCGAGGAGGGCGGGCUCCAGCACCUGUACAACAUCAAGGACCACGAGCACACCGACCCUCACGUGCAGCAGAUUGCAGUGGCGAUCUUGGAUUCUCUGGAGAAGCACAUCGUGCGGCAUGGGAGGCCUCCUCCAUGCAAGAAGCAGCCCCAGGCCCGCCUCAAC
+.....(((((....(((((((((((((((((((((((((((((((((((((((((((((((((((((((..(((((((.((((((((.(((((..((((..(((.(.(((((((((((...((.((((.((((((((((((((((((.....((.(((((((((((.(((((((((((((((((.((((((...(((((((((((.((((((((.((((((((((((((((((((.((((.(.((((((((((((((((...((((((((((((.(........).))))))))))))))))))))).))).........)))).).)))).)))).)))))..))))))))))).)))))))).........)))))))))))(((((((.....))))))).((((...)))))))))))))))))))))))))))..(((((((((((((((((((.(((((((((((((((((..((((((.((((....))))))))))..........((((((.(((((.(((((((((((....((((((((((((..((((((.((((((((..(((((((((((((....)))))))))))))..)))))))).))))))..))).((((((....))))))..((.((((........)))).))..)))).)))))..))))))))))).))))).)))))))))))))))))))..)))).))))).)))))))))))))))))).)))))))))...))))))).))))))))))))))).)).))))))))))).))))..))))))))).)))))))))))))))..)).)))))).((((((.....))))))))))))))))(((((((((.((((((((.((((((((((((((((((.((((((((.(((((.(((((.(((((((((((((((((((((((.((((((((.((((...(((((((((.((((((.(((((....))))).))))))((((((((((((....)))))))))))).......((((((((.((((....)))).)))))))).(((((.((...(((((((((((.((((((.(((((.(((((.((((...)))).))))).......((((((((((((..(((((.((.(((...))).)).)))))..))))))))))))(((((((((.((((((.(((((((((...)))))))))...))))))))))).))))..))))).)))))).)))))))))))...)))))))))))))))))))).)).))))))))))))))...))))))))).)))))).))))))))))))))))))...))))))))).)))))).......))))))).))))..))))))))).(((((((((((((((((((((((((((((((((((((((((.((....)).)))))))))))))))(((((..(((.(((.((((.((((((((((((((((((..........(((((((((((((.((((((.(.(((((((((((..(((((((((((((((((((....)))))....((((((.((.((((((((.(((...(((((((((((((((((((.(((((((((((((.(((........))).)))))))))).)))))))).))))))))))))))......))).)))))))).((((.((((((((((((((((((((..(........)..)))))))))))))))).)))))))).)).))))))(((((((((((..((((...))))..)))))))))))))))))))))))))..)))).)))))))).))))))))))..)))))))))))))))))))))))))))))))))).)))))))))))))...))))))))).))))))))))))..((((((((...............(((((((((((((......))))))))))))).))))))))))))))))))((((((.(((((((((((((((((((((((((((((((((((((.(((((..((..((((((((((((.....(((...........))).....))))...))).))))).))..))))).))))))))))))).)))))))))).))))...))))).))))).)))))))))))))))))))))......)))))))).))))..)))))..
+--- Score Breakdown ---
+Total Score: 122433.159
+  - MFE Score: 139920.000
+  - CAI Score (weighted): -17486.841
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1399.200 kcal/mol
+CAI: 0.889
+Total runtime: 3594.522 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGCCUGAGGACCAGGCCGGGGCUGCCAUGGAGGAGGCCUCCCCAUACAGCCUGCUGGAUAUCUGUCUGAACUUCCUGACCACUCACCUCGAGAAGUUCUGCAGCGCUAGGCAGGAUGGCACCCUCUGCCUCCAGGAGCCCGGGGUGUUCCCUCAGGAGGUGGCUGACAGGCUGUUGAGGACCAUGGCAUUCCACGGGCUGCUGAAUGAUGGUACUGUCGGCAUUUUCCGGGGCAACCAGAUGCGCCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGUCACCACAAGCUGGUGGAGCUGGAUGCCACCGGAGUGAAUGCCGACAUUACCAUCACCGACAUCAUCAGCGGCCUGGGAUCCAACAAGUGGAUCCAGCAGAACCUGCAGUGCCUGGUCCUCAACAGCCUGACCUUGUCAUUGGAGGAUCCAUAUGAGAGGUGCUUCAGCCGGCUCAGCGGCCUGCGGGCCCUGAGCAUCACCAACGUCCUGUUCUACAACGAGGAUCUGGCCGAGGUGGCAUCCCUGCCACGCCUGGAGAGCCUGGAUAUCAGUAAUACCUCUAUUACUGAUAUCACGGCUCUCCUGGCGUGCAAGGACAGGCUGAAGAGCCUGACCAUGCACCACCUGAAGUGCCUGAAGAUGACCACCACCCAGAUCCUCGAUGUGGUGCGGGAGCUGAAGCACCUCAAUCAUCUGGAUAUCUCCGAUGACAAGCAGUUCACCUCCGACAUCGCCCUGCGGCUCCUGGAGCAGAAGGACAUCCUGCCUAACCUGGUGAGCCUCGACGUGAGUGGCAGGAAGCACGUGACAGACAAGGCCGUGGAGGCCUUUAUCCAGCAGCGGCCAUCCAUGCAGUUCGUGGGGUUGCUGGCCACUGACGCCGGCUAUAGCGAGUUUCUGACCGGUGAGGGGCACCUGAAGGUGUCCGGCGAGGCAAACGAGACUCAGAUCGCUGAGGCGCUGAAGCGCUACAGCGAGAGGGCCUUCUUCGUGAGGGAGGCCCUCUUCCACCUCUUCUCCCUGACCCACGUCAUGGAGAAGACCAAGCCAGAGAUUCUGAAGCUGGUGGUGACUGGGAUGCGGAAUCAUCCCAUGAAUCUGCCCGUGCAGCUGGCCGCCAGUGCCUGCGUGUUCAACCUGACCAAGCAGGAUCUGGCGGCCGGCAUGCCCGUGCGCCUUCUGGCAGAUGUGACACAUCUGCUGCUGAAGGCCAUGGAGCAUUUUCCCAAUCACCAGCAGCUUCAGAAGAACUGCUUGCUGAGUCUCUGCUCCGACCGGAUCCUUCAGGACGUGCCCUUCAACCGGUUCGAGGCCGCUAAGCUGGUGAUGCAGUGGCUGUGCAACCACGAGGACCAGAACAUGCAGCGGAUGGCCGUGGCCAUCAUCUCCAUUCUGGCGGCCAAGCUCAGUACCGAGCAGACCGCUCAGCUCGGUACUGAGCUCUUCAUCGUGCGGCAGCUGCUGCAGAUCGUCAAGCAGAAGACCAACCAGAAUUCCGUGGACACGACUCUGAAGUUCACCCUGAGCGCCCUGUGGAAUCUGACUGACGAGUCACCCACCACCUGCAGGCACUUCAUCGAGAAUCAGGGGCUCGAGCUCUUCAUGCGGGUGCUGGAGUCCUUCCCCACGGAGUCCAGCAUCCAGCAGAAGGUGCUCGGGCUCCUGAACAACAUCGCUGAGGUGCAGGAGCUGCACAGCGAGCUGAUGUGGAAGGACUUCAUCGACCACAUCAGCUCGCUGCUGCACUCCGUGGAGGUGGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUGAUUUCACGGGGCGAGCAGGCGUGGACUCUGAGUCGGUCCCAGCGGAAUUCUCUGCUUGACGAUCUGCACAGCGCCAUACUGAAGUGGCCCACGCCAGAGUGCGAGAUGGUGGCCUACCGCAGCUUCAACCCCUUCUUCCCACUCCUGGGGUGCUUCACCACCCCAGGAGUGCAGCUGUGGGCUGUGUGGGCCAUGCAGCACGUGUGCUCCAAGAAUCCAAGUCGCUACUGCAGUAUGCUGAUCGAGGAGGGCGGGCUCCAGCACCUGUACAACAUCAAGGACCACGAGCACACCGACCCUCACGUGCAGCAGAUUGCAGUGGCGAUCUUGGAUUCUCUGGAGAAGCACAUCGUGCGGCAUGGGAGGCCUCCUCCAUGCAAGAAGCAGCCCCAGGCCCGCCUCAAC
+.....(((((....(((((((((((((((((((((((((((((((((((((((((((((((((((((((..(((((((.((((((((.(((((..((((..(((.(.(((((((((((...((.(((((.(((((((((((((((((.....((.(((((((((((.(((((((((((((((((.((((((...(((((((((((.((((((((.((((((((((((((((((((.((((.(.((((((((((((((((...((((((((((((.(........).))))))))))))))))))))).))).........)))).).)))).)))).)))))..))))))))))).)))))))).........)))))))))))(((((((.....))))))).((((...)))))))))))))))))))))))))))..(((((((((((((((((((.(((((((((((((((((..((((((.((((....))))))))))..........((((((.(((((.(((((((((((....((((((((((((..((((((.((((((((..(((((.(((((((....))))))).)))))..)))))))).))))))..))).((((((....))))))..((.((((........)))).))..)))).)))))..))))))))))).))))).)))))))))))))))))))..)))).))))).))))))))))))))))).))))))))))...))))))).))))))))))))))).)).))))))))))).))))..))))))))).)))))))))))))))..)).)))))).((((((.....))))))))))))))))(((((((((.((((((((.((((((((((((((((((.((((((((.(((((.(((((.(((((((((((((((((((((((.((((((((.((((...(((((((((.((((((.(((((....))))).))))))((((((((((((....)))))))))))).......((((((((.((((....)))).)))))))).(((((.((...(((((((((((.((((((.(((((.(((((.((((...)))).))))).......((((((((((((..(((((.((.(((...))).)).)))))..))))))))))))(((((((((.((((((.(((((((((...)))))))))...))))))))))).))))..))))).)))))).)))))))))))...)))))))))))))))))))).)).))))))))))))))...))))))))).)))))).))))))))))))))))))...))))))))).)))))).......))))))).))))..))))))))).(((((((((((((((((((((((((((((((((((((((((.((....)).)))))))))))))))(((((..(((.(((.((((.((((((((((((((((((..........(((((((((((((.((((((.(.(((((((((((..(((((((((((((((((((....)))))....((((((.((.((((((((.(((...(((((((((((((((((((.(((((((((((((.(((........))).)))))))))).)))))))).))))))))))))))......))).)))))))).((((.((((((((((((((((((((..(........)..)))))))))))))))).)))))))).)).))))))(((((((((((..((((...))))..)))))))))))))))))))))))))..)))).)))))))).))))))))))..)))))))))))))))))))))))))))))))))).)))))))))))))...))))))))).))))))))))))..((((((((...............(((((((((((((......))))))))))))).))))))))))))))))))((((((.(((((((((((((((((((((((((((((((((((((.(((((..((..((((((((((((.....(((...........))).....))))...))).))))).))..))))).))))))))))))).)))))))))).))))...))))).))))).)))))))))))))))))))))......)))))))).))))..)))))..
+--- Score Breakdown ---
+Total Score: 121933
+  - MFE Score: 139420
+  - CAI Score (weighted): -17486.8
+Folding free energy: -1394.2 kcal/mol
+CAI: 0.889
+Total runtime: 1881.78 s
+===================================================================================================================
+Protein ID: Q3UFS0
+Protein length: 744
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGCCCGAGGAUCAGGCCCACGCUGCCAUGGAGGAGGCCAGCCCCUACAGCCUGCUGGACAUCUGCCUGAGCUUCUUGACCACCAACCUCGAGAAGUUCUGCAGUGCCCGGCAGGAUGGAACGCUGUGUCUGCAGGAGCCCGGCGUCUUCCCCCAGGAGGUCGCCGACCGGCUCCUGCAGACCAUAGCGUUCCAUGGCCUCCUGAACGAUGGCACCGUGGGCAUCUUCCGGGGCAAUCAGAUGCGCCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGCCACCACAAGCUGGUGGAGCUGGACGCCACGGGGGUGAACGCCGACAUCACCAUCACGGACAUCAUCUCCGGCCUCGGCAGUAACAAGUGGAUUCAGCAGAACCUCCAGUGCCUUGUGCUGAAUAGCUUGACUCUGUCUCUCGAGGACCCUUAUGAGCGGUGCUUCAGUCGGCUCAGCGGCCUCCGGGCACUGUCCAUCACCAACGUCCUGUUUUACAAUGAGGACCUGGCGGAGGUGGCCAGCCUGCCCAGGCUGGAGUCAUUGGAUAUUUCCAAUACCAGCAUCACCGACAUCACGGCCCUGCUGGCUUGCAAGGACAGGCUGAAGAGCCUGACCAUGCAUCAUCUGAAGUGUCUGAAGAUGACCACCACUCAGAUCCUGGACGUGGUCCGGGAGCUGAAGCACCUGAAUCAUCUGGACAUUUCAGAUGACAAGCAGUUCACGAGCGACAUCGCUCUGAGGCUGCUGGAGCAGAAGGACAUUCUGCCCAACCUGGUCUCUCUGGACGUGAGUGGGAGAAAGCACGUGACGGAUAAGGCCGUGGAGGCCUUCAUCCAGCAGCGGCCUUCCAUGCAGUUCGUGGGCCUGCUCGCUACCGACGCAGGGUACAGCGAGUUUCUCAUGGGCAAGGGACACCUGAAGGUGUCCGGCGAGGCCAAUGAGACACAGAUCGCUGAGGCCCUGCGUCGGUACAGCGAGCGGGCCUUCUUUGUGCGGGAGGCCCUGUUUCACCUGUUUUCUCUCACUCACGUCAUGGAGAAGACCAAGCCAGACAUCCUGAAGUUGGUGGUGACUGGUAUGCGGAAUCAUCCAAUGAACCUGCCUGUGCAGCUGGCCGCCUCCGCCUGCGUCUUCAACCUGACAAAGCAGGACCUGGCCCUGGGCAUGCCCGUGAGGCUGCUGGCCGACGUGACGCACCUGCUGCUGAAGGCCAUGGAGCACUUUCCAAACCAUCAGCAGCUGCAGAAGAACUGCCUCCUGUCCCUGUGUUCCGAUAGAAUCCUGCAGGAUGUGCCUUUCAAUCGGUUCGAGGCCGCCAAGCUGGUGAUGCAAUGGCUGUGCAACCAUGAGGACCAGAACAUGCAGCGCAUGGCCGUUGCCAUCAUCAGCAUCCUGGCGGCCAAGCUGUCCACAGAGCAGACAGCUCAGCUGGGUGCCGAGCUGUUCAUCGUUCGUCAGCUGCUUCAGAUCGUGAAGCAGAAGACGAACCAGAACAGCGUGGACACCACGCUGAAGUUCACGCUGUCUGCUCUGUGGAAUCUGACCGAUGAGAGCCCCACAACCUGCAGGCAUUUUAUCGAGAACCAGGGACUGGAGCUGUUCAUGAGGGUCCUCGAGAGCUUCCCCACAGAGUCAAGCAUUCAGCAGAAGGUGCUGGGGCUGCUGAAUAACAUUGCCGAGGUCCAGGAGCUGCACAGCGAGCUGAUGUGGAAGGACUUCAUCGACCACAUCAGCUCGCUGCUGCACUCCGUGGAGGUGGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUCAUCAGCAGGGGGGAGCAGGCAUGGACGCUGAGCAGGUCCCAGCGGAACUCUCUGCUGGACGACCUGCACAGCGCCAUCCUGAAGUGGCCAACUCCUGAGUGCGAGAUGGUCGCAUACAGGAGUUUCAACCCAUUCUUCCCCCUGCUGGGGUGCUUCACCACCCCUGGCGUCCAGCUGUGGGCGGUGUGGGCCAUGCAGCACGUGUGCUCCAAGAAUCCAAGUCGCUACUGCAGUAUGCUGAUCGAGGAGGGCGGUCUGCAGCACCUGUACAACAUCAAGGAGCACGAGCAGACCGACCCUUACGUGCAGCAGAUUGCAGUGGCGAUCUUGGAUUCUCUGGAGAAGCACAUCGUGCGGCAUGGCCGGCCACCGCCCUGCAAGAAGCAGCCUCAGGCGCGUCUGAAC
+.(((((..(((....(((((((.((((((.((((((((((..........((((((((.((.((((..(((((((((((.........))))))))))).)))))).)))))))).(((((((((((((((((((((((((((((.(((((....))))).)))))...))))))))))))).))))))))))))))))))))...).)))))).)))))))....))).))))).(((((((((((((((((((((((...((((((((((((.(........).))))))))))))))))))))).((((((.....))))))((((((((((((.(((((((((((((.....((((.(((((((......((((((((((((((((.....((..(((((((((...((((((((((((.((((((((.((((((((((((((((((((((((((((((((((((((.(((((((((.((((((((((((((((.((((((...(((..((((((((((.((.((((((((.((((((((((((((((.(((.(((((.((..(((((((((..((((.(((((((((((((((((.(((.((...((((((((((((.((.((((((....)))))).)).))))(((((((((((((((..((((((.((....((((.((((((((...)))))))).))))......))..)))))))))))))))))))))..(((((((((.(((((....))))))))).)))))((.((((((.....))))))))....((((((((((.((((((((((((((((((((.((((.((((((((((.....)))))).))))(((((.((((((((.(((((.....((((((((((((((((((((((((((.((((((((.((((((.(((...(((((((....)))))))......))).)))))).))...))))))..)))))))))))))..)))))))))))))...))))).))))))))))))))))).))))))))))))))))))))..))))).))))))))))).)).))))).)))))))))).)))))))..))))..))))))))).)).))))).))))))))))))))))))).).)))))))...))..)))))))))).)))...)))))))))))).)))))))))))))))).))).))))).((((((((.((...(((((....)))))..)).)))))))).((((.....))))((((.(((((((.(((((((((((((((((((((.((((.((((((.((((((.((((((((((.((((((((((((((((((((((...((((..........))))....))))))))))))).)))))))))....))))))))......((((((((((((((((((((((..(((((((.(((((((...(((((((..((((((((.....))))))))..)))))))..))))))).))).))))..))))).......))))))))))))))))).)).))))))))))))...)))).)))))))).))))))))).))))))))))).))))..))))))))))))))))))))).......)))))))))))))))))))).))))))))))))))))))))).)))))))))))).)).)))).((((((((((((((((((((..(........)..)))))))))))))))).)))).))))))).))))((((((((((((..((((...))))..)))))))))))).((((((((((((((((((.((((.(((((.(((((((((((((((....))))))))..))))))).))))))))))))).(((((..((((((((.((((((.....)))))).)))))))).....))))))))))))))))))))))).)))))).))).))))))))))))..(((((((((.((((((((.(((((((((((((((((((((((((((((((((((((.(((((..((..(((((((((((((.((.(((...........))).))....)))))))).))))).))..))))).))))))))))))).)))))))))).))))...))))).))))).)))))))).)).)))))))(((.....)))...))))))))))))))..
+--- Score Breakdown ---
+Total Score: 122834.612
+  - MFE Score: 141530.000
+  - CAI Score (weighted): -18695.388
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1415.300 kcal/mol
+CAI: 0.882
+Total runtime: 3660.907 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:
+Coding sequence and its secondary structure :
+AUGCCUGAGGAUCAGGCCCACGCUGCCAUGGAGGAGGCCAGCCCCUACAGCCUGCUGGACAUCUGCCUGAGCUUCUUGACCACCAACCUCGAGAAGUUCUGCAGUGCCCGGCAGGAUGGAACGCUGUGUCUGCAGGAGCCCGGCGUCUUCCCCCAGGAGGUCGCCGACCGGCUCCUGCAGACCAUAGCGUUCCAUGGCCUCCUGAACGAUGGCACCGUGGGCAUCUUCAGGGGUAAUCAGAUGCGCCUGAAGAGGGCCUGCAUCCGGAAGGCCAAGAUCAGCGCCGUGGCCUUCCGGAAGGCCUUCUGCCACCACAAGCUGGUGGAGCUGGACGCCACGGGGGUGAACGCCGACAUCACCAUCACGGACAUCAUCUCCGGCCUCGGCAGUAACAAGUGGAUUCAGCAGAACCUCCAGUGCCUUGUGCUGAAUAGCUUGACUCUGUCUCUCGAGGACCCUUAUGAGCGGUGCUUCAGUCGGCUCAGCGGCCUCCGGGCACUGUCCAUCACCAACGUCCUGUUUUACAAUGAGGACCUGGCGGAGGUGGCCAGCCUGCCCAGGCUGGAGUCAUUGGAUAUUUCCAAUACCAGCAUCACCGACAUCACGGCCCUGCUGGCUUGCAAGGACAGGCUGAAGAGCCUGACCAUGCAUCAUCUGAAGUGUCUGAAGAUGACCACCACUCAGAUCCUGGACGUGGUCCGGGAGCUGAAGCACCUGAAUCAUCUGGACAUUUCAGAUGACAAGCAGUUCACGAGCGACAUCGCUCUGAGGCUGCUGGAGCAGAAGGACAUUCUGCCCAACCUGGUCUCUCUGGACGUGAGUGGGAGAAAGCACGUGACGGAUAAGGCCGUGGAGGCCUUCAUCCAGCAGCGGCCUUCCAUGCAGUUCGUGGGCCUGCUCGCUACCGACGCAGGGUACAGCGAGUUUCUCAUGGGCAAGGGACACCUGAAGGUGUCCGGCGAGGCCAAUGAGACACAGAUCGCUGAGGCCCUGCGUCGGUACAGCGAGCGGGCCUUCUUUGUGCGGGAGGCCCUGUUUCACCUGUUUUCUCUCACUCACGUCAUGGAGAAGACCAAGCCAGACAUCCUGAAGUUGGUGGUGACUGGUAUGCGGAAUCAUCCAAUGAACCUGCCUGUGCAGCUGGCCGCCUCCGCCUGCGUCUUCAACCUGACAAAGCAGGACCUGGCCCUGGGCAUGCCCGUGAGGCUGCUGGCCGACGUGACGCACCUGCUGCUGAAGGCCAUGGAGCACUUUCCAAACCAUCAGCAGCUGCAGAAGAACUGCCUCCUGUCCCUGUGUUCCGAUAGAAUCCUGCAGGAUGUGCCUUUCAAUCGGUUCGAGGCCGCCAAGCUGGUGAUGCAAUGGCUGUGCAACCAUGAGGACCAGAACAUGCAGCGCAUGGCCGUUGCCAUCAUCAGCAUCCUGGCGGCCAAGCUGUCCACAGAGCAGACAGCUCAGCUGGGUGCCGAGCUGUUCAUCGUUCGUCAGCUGCUUCAGAUCGUGAAGCAGAAGACGAACCAGAACAGCGUGGACACCACGCUGAAGUUCACGCUGUCUGCUCUGUGGAAUCUGACCGAUGAGAGCCCCACAACCUGCAGGCAUUUUAUCGAGAACCAGGGACUGGAGCUGUUCAUGAGGGUCCUCGAGAGCUUCCCCACAGAGUCAAGCAUUCAGCAGAAGGUGCUGGGGCUGCUGAAUAACAUUGCCGAGGUCCAGGAGCUGCACAGCGAGCUGAUGUGGAAGGACUUCAUCGACCACAUCAGCUCGCUGCUGCACUCCGUGGAGGUGGAGGUGAGCUAUUUUGCCGCCGGCAUUAUAGCUCACCUCAUCAGCAGGGGGGAGCAGGCAUGGACGCUGAGCAGGUCCCAGCGGAACUCUCUGCUGGACGACCUGCACAGCGCCAUCCUGAAGUGGCCAACUCCUGAGUGCGAGAUGGUCGCAUACAGGAGUUUCAACCCAUUCUUCCCCCUGCUGGGGUGCUUCACCACCCCUGGCGUCCAGCUGUGGGCGGUGUGGGCCAUGCAGCACGUGUGCUCCAAGAAUCCAAGUCGCUACUGCAGUAUGCUGAUCGAGGAGGGCGGUCUGCAGCACCUGUACAACAUCAAGGAGCACGAGCAGACCGACCCUUACGUGCAGCAGAUUGCAGUGGCGAUCUUGGAUUCUCUGGAGAAGCACAUCGUGCGGCAUGGCCGGCCACCGCCCUGCAAGAAGCAGCCUCAGGCGCGUCUGAAU
+((.(((((((((...(((((((.((((((.((((((((((..........((((((((.((.((((..(((((((((((.........))))))))))).)))))).)))))))).(((((((((((((((((((((((((((((.(((((....))))).)))))...))))))))))))).))))))))))))))))))))...).)))))).)))))))))))))))).))(.(((((((((((((((((((((((...((((((((((((.(........).))))))))))))))))))))).((((((.....))))))((((((((((((.(((((((((((((.....((((.(((((((......((((((((((((((((.....((..(((((((((...((((((((((((.((((((((.((((((((((((((((((((((((((((((((((((((.(((((((((.((((((((((((((((.((((((...(((..((((((((((.((.((((((((.(((((((((((((((.((((.(((((.((..(((((((((..((((.(((((((((((((((((.(((.((...((((((((((((.((.((((((....)))))).)).))))(((((((((((((((..((((((.((....((((.((((((((...)))))))).))))......))..)))))))))))))))))))))..(((((((((.(((((....))))))))).)))))((.((((((.....))))))))....((((((((((.((((((((((((((((((((.((((.((((((((((.....)))))).))))(((((.((((((((.(((((.....((((((((((((((((((((((((((.((((((((.((((((.(((...(((((((....)))))))......))).)))))).))...))))))..)))))))))))))..)))))))))))))...))))).))))))))))))))))).))))))))))))))))))))..))))).))))))))))).)).))))).)))))))))).)))))))..))))..))))))))).)).))))).))))))))))))))))))).).)))))))...))..)))))))))).)))...)))))))))))).)))))))))))))))).))).))))).((((((((.((...(((((....)))))..)).)))))))).((((.....))))((((.(((((((.(((((((((((((((((((((.((((.((((((.((((((.((((((((((.((((((((((((((((((((((...((((..........))))....))))))))))))).)))))))))....))))))))......((((((((((((((((((((((..(((((((.(((((((...(((((((..(((((((.......)))))))..)))))))..))))))).))).))))..))))).......))))))))))))))))).)).))))))))))))...)))).)))))))).))))))))).))))))))))).))))..))))))))))))))))))))).......)))))))))))))))))))).))))))))))))))))))))).)))))))))))).)).)))).((((((((((((((((((((..(........)..)))))))))))))))).)))).))))))).))))((((((((((((..((((...))))..)))))))))))).((((((((((((((((((.((((.(((((.(((((((((((((((....))))))))..))))))).))))))))))))).(((((..((((((((.((((((.....)))))).)))))))).....))))))))))))))))))))))).)))))).))).))))))))))))..(((((((((.((((((((.(((((((((((((((((((((((((((((((((((((.(((((..((..(((((((((((((.((.(((...........))).))....)))))))).))))).))..))))).))))))))))))).)))))))))).))))...))))).))))).)))))))).)).)))))))(((.....)))...)))))))))))))).)
+--- Score Breakdown ---
+Total Score: 122659
+  - MFE Score: 141580
+  - CAI Score (weighted): -18920.8
+Folding free energy: -1415.8 kcal/mol
+CAI: 0.881
+Total runtime: 1893.63 s
+===================================================================================================================
+Protein ID: Q5TYQ1
+Protein length: 746
+Lambda: 2.000
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Linear RNA Reconstruction:
+Coding sequence and its secondary structure:
+AUGAUCCAUCUGAGCCAGACGAUGGACAAGAGCAGCCUGCCCUCUCUGUCAGACCUGUGCAUGUCGCUGGUGUCUUCUCGGCUGGAGCUGUUCUGCGAGAUGCGGGAUGACGGCAGUCUGUCAUUCAGGGAGCCAUUGGUGUUCCCACAGGAGCUGGCCGACCAGCUCCUGUGCAAGAUGGCCACCGAUGGCGUCCUGAAUGACAGCACUGUCGGCAUCUUCCGCAAUUGCCAGCAGUUCCGGCUGAGACAUGCCUGCAUCAGGACCGCCAGGAUAUCCGCGGAGGCCUUCCAUCGGGCUCUGUGUCCACACCGGCUGGUGGAGCUGGACGCCAGCCGGGUGAACGCAGACCUGACCAUCGCGGAUAUCCUGCGCGGCCUGAGCAGCAACAAGUCUCUGCAGGAGUCCCUGCAGAGACUUGUGCUGAACGGGCUGACAAUGUCCUCCCUCGAGGAGCCCUCCCGCCGCUGUUUCUCCGCCAUGCAGGGCCUGCGGGCCCUGAGCGUGAGCAACGUGGACUUCUACGACUGGGGCCUCGCAGAUGUGUGUCUCCUGCCUCGCCUGGAGAGCCUCGACAUUAGCAACACCAGCGUCAGUAACCUGACUCCGCUGCUGGGCCUGCGGAGUAGACUGCGUUAUCUGACGAUGCACCAGCUGAAGCGCCUCGAGAUGACUACAGCACAGCUGCUGGCUGUGCUGAGUCAGCUCGAGGUGCUUCAGCACCUGGACAUCUCAGAUGACAAGCAGUUUACCUCCGACGUGGCCCGGCAGCUGCUGGAGACUCCAGGGAUACUGCCCCAGCUGGUGUCCCUGGACGUCUCCGGCAGGAAGCAGGUUACUGACGCUGCCGUGAAGGCUUUUGUCGAGGCUCGGCCAGGGAUGACCUUCGUGGGACUCCUCGCCACUGACGCUGGCUUCAGCGAGUUCCUCAGUGGCGAGGGGUCCCUGAAGGUCACCGGCGAGGCAAACGAGACACAGAUCUGCGAGGCCCUGCGGAGAUACAGCGAGCGGGAGGGCUUCGUGAGGGAGGCAUUGUUCCACCUGUUCAGCCUGACACACGCAAUCGAGAAGCCCCGGCCGGACAUUCUGAAGCUGGUGGCCCUGGGGAUGAAGAAUCACCCCACCACCCUGAAUGUCCAGCUGGCGGCUUCCGCUUGCGUGUUCAACCUGACCAAGCAGGAGUUGGCCUUCGGGAUCCCUGUGCGGCUGCUGGGCAACGUGACGCAGCAGCUCCUGGAGGCCAUGAAGACCUUCCCCAAUCACCAGCAGCUGCAGAAGAACUGCCUCCUGUCCCUGUGUUCCGAUAGAAUCCUGCAGGAGGUGCCUUUCAAUCGGUUCGAGGCCGCCAAGCUGGUGAUGCAAUGGCUGUGCAACCAUGAGGACCAGAACAUGCAGCGCAUGGCCGUUGCCAUCAUCAGCAUCCUGGCGGCCAAGCUGUCCACAGAGCAGACAGCGCAGCUCGGGGCUGAGCUGUUCAUCGUGAAGCAGCUGCUGCACAUCGUGCGGCAGAAGACCUGCCAGAGCACGGUGGACGCCACCCUGAAGUUCACGCUGUCUGCUCUGUGGAAUCUGACCGAUGAGAGCCCCACCACCUGCAGGCAUUUUAUCGAGAACCAGGGACUGGAGCUGUUCAUCAAGGUGCUGGAGAGCUUUCCCAGCGAGAGCAGCAUCCAGCAGAAGGUGCUGGGGCUGCUCAACAACAUCGCUGAGGUGAGCGAGCUGCACGGGGAGCUGAUGGUCCAGAGCUUUCUGGACCACAUCAGGACCCUGCUGCACUCCCCCGAGGUGGAGGUGAGCUACUUUGCCGCCGGCAUCCUGGCUCACCUCACAUCUCGGGGGGAGAAGGUCUGGACUCUGGAGCUGACCCUGCGGAACACGUUGCUCCAGCAGCUGCACAGCGCGAUCCUGAAGUGGCCAACUCCUGAGUGCGAGAUGGUGGCCUACCGGAGCUUCAACCCCUUCUUCCCCCUCCUGGAGUGCUUCCAGACCCCCGGCGUUCAGCUGUGGGCUGCAUGGGCCAUGCAGCACGUCUGCAGCAAGAACGCCGGGCGGUACUGUAGCAUGCUCCUGGAGGAGGGGGGGUUGCAGCAUCUGGAGGCCAUCACCUCGCACCCCAAGACACACAGCGACGUGCGCAGGCUGACAGAGAGCAUCCUGGACGGGCUGCAGCGCCAUCGGGCUCGGACGGGUUACACUGCCAUCCCUAAGACCCAGGCUCAUAGGGAGAAGUGUAACCCG
+........((((((((...((((((......(((((((((((((((((((((.(((((((((((((((((((((((((((((((((((((((..((((..(((((((((.((((((((((((((((((((.((((((((((..((((((((((((((....))))))))))))......)).)))))))))).))))))))))))).))))))).))))..))))).)))).)))))))))))))))))..(((.(((.(((((.((((((((((((((((((.((.......(((((.(((((((.(((.((((((((((........))))))))))))).)))))))))))))).)))))))))))))).)))))))))))))))(((((((((((((((....)))))))))))))))((((((((((..(((((((.(((((((((.(((((((((((((((((((.((((((((((((((((((....))))))..))))).....(((((....)))))...((((((((((((((.((((((((.((((((((((((.(((((((((((..(((..(((((((((((((((((((..((((((((((((((((((((((((((((((((((((((.((((..(((((((((((((((((((.(((((.((((((((((...))))))))))))))).))))))))))))))))...))).)))))))))))))..))))))))).)))).)).)))))))))))((((((((((((((((((((((((....)).)))))))))))).)))))))))))))..))))))))))))))))..)))...)))..)))))))))))..))).((.(((((((((.((((((((((((((((((.(((.((....)).)))...))))))))))))))))))))))))))))))))))))))...)))))))).))))))))))))))))))))).)))))).))))))))))))).))))))))))))))))...)))))))))).(((.((((((((.((.(((((((((((.((((((((.(.....(((((...(((((.(((....)))))))))))))).)))))))).))))).)))))))).)))))))))))...........(((((((((((((((((((((((((((((((((((((((((((((.((((((((((((.((((.((....((((((((.((..((.((((((.((...((.((((.(.((((.(((((((.(((((((((((((((((((((.((((.((((((.((((((.((((((((((.((((((((((((((((((((((...((((..........))))....))))))))))))).)))))))))....))))))))......((((((((((((((((((.(((((((((.((.((.((((((((((..(((((((((((((...))))))))).....)))).....)))))))))))))))))))).)))..)))))))))))))))))).)).))))))))))))...)))).)))))))).))))))))).))))))))))).))))).)))).)).)).)))))).))((((.(((((((((((((((.(((((((.....)))))))))))))).......)))))).)).))))(((.(((((((((..(((((((((((((....)))))))))..))))..))))).)))))))(((((((((((((((((((((...((((...))))...))))))))))).)))))))))))).)))))))))).)))))))))))...)))))...)))))))).))))))))))))))).).)))))))))..)))))))))))).(((((((.(((((((((.((((((((.(((((((.....((((((((.((((((((..((((((((((((((((.(((((((((((((((...))))))))....)))))))..)))))))))).))).))).)))..))))).))))).)))))))))).))).)))))))))))))).)))))))....)))))).)))))))))))))))))))))))))))......)).))))))))....))))))))))))))(((((((((((....((((((.(((....).)).))))))..)))))))))))
+--- Score Breakdown ---
+Total Score: 131746.063
+  - MFE Score: 151160.000
+  - CAI Score (weighted): -19413.937
+  - Crosspair Penalty Score: -0.000 (count: 0, penalty: 0.000)
+Folding free energy: -1511.600 kcal/mol
+CAI: 0.878
+Total runtime: 4438.573 s
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Circular RNA Reconstruction:

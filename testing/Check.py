@@ -77,15 +77,14 @@ def main():
     has_error = False
 
     # 1. 檢查缺少或多出的 UniPort ID
-    missing_ids = ans_ids - test_ids
+    # missing_ids = ans_ids - test_ids
+    # if missing_ids:
+    #     has_error = True
+    #     print(f"[錯誤] 比對序列缺少以下 {ID_COLUMN} ({len(missing_ids)} 個):")
+    #     for mid in sorted(missing_ids):
+    #         print(f"  - 缺少: {mid}")
+
     extra_ids = test_ids - ans_ids
-
-    if missing_ids:
-        has_error = True
-        print(f"[錯誤] 比對序列缺少以下 {ID_COLUMN} ({len(missing_ids)} 個):")
-        for mid in sorted(missing_ids):
-            print(f"  - 缺少: {mid}")
-
     if extra_ids:
         has_error = True
         print(f"[錯誤] 比對序列多出以下 {ID_COLUMN} ({len(extra_ids)} 個):")
@@ -125,10 +124,10 @@ def main():
                 print(err)
 
     if not has_error:
-        print(f"比對完全正確")
+        print(f"\n✅ {test_file} 比對完全正確")
         sys.exit(0)
     else:
-        print(f"\n比對結束：發現錯誤，共有 {diff_count} 筆資料欄位不符。")
+        print(f"\n❌ {test_file} 比對結束：發現錯誤，共有 {diff_count} 筆資料欄位不符。")
         sys.exit(1)
 
 

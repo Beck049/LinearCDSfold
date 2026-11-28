@@ -1198,15 +1198,15 @@ void check_ami_solution(std::string ami_seq, std::string rna_solution, int ires_
 }
 
 template<typename T>
-T GetCAIScore(const std::string& rna_solution,bool is_DN){
+T GetCAIScore(const std::string& rna_solution,bool is_DN, int ires_len = 0){
     T score = 0;
     if(is_DN) {
-        for (int i = 0; i <= rna_solution.size() - 3; i += 3){
+        for (int i = ires_len; i <= rna_solution.size() - 3; i += 3){
             std::string codon = rna_solution.substr(i, 3);
             score = score + CalCAIMap_DN[codon];
         }
     } else {
-        for (int i = 0; i <= rna_solution.size() - 3; i += 3){
+        for (int i = ires_len; i <= rna_solution.size() - 3; i += 3){
             std::string codon = rna_solution.substr(i, 3);
             score = score + CalCAIMap[codon];
         }
@@ -1227,9 +1227,9 @@ void PrintCalCAIMap(bool is_DN){
     }
 }
 
-double GetUnweghtedCAIScore(const std::string& rna_solution){
+double GetUnweghtedCAIScore(const std::string& rna_solution, int ires_len = 0){
     double score = 0;
-    for (int i = 0; i <= rna_solution.size() - 3; i += 3) {
+    for (int i = ires_len; i <= rna_solution.size() - 3; i += 3) {
         std::string codon = rna_solution.substr(i, 3);
         score = score + unweighted_CAIMap[codon];
     }

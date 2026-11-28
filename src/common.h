@@ -30,10 +30,8 @@
 using namespace std;
 using namespace oligodesign;
 
-inline bool isLastNuc(int pos){
-    if(pos%3 == 2)
-        return true;
-    return false;
+inline bool isLastNuc(int pos, int ires_len){
+    return (pos >= ires_len) && ((pos-ires_len)%3 == 2);
 }
 
 inline double getCAI(char Amino_label, int nuc, bool is_DN){
@@ -146,7 +144,7 @@ void initialize_Special_HP(AllTables<T>& alltables, string& rna_seq, vector<int>
             unordered_map<int, T> first_CAI;
 
             // 1. 結尾核苷酸判定
-            if (isLastNuc(last_idx)) {
+            if (isLastNuc(last_idx, ires_len)) {
                 string codon_ = h.substr(h.length() - 3, 3);
                 last_nuc.push_back(getLastExtendedNuc(re_Amino_label[codon_][0], codon_));
             } else {
@@ -196,7 +194,7 @@ void initialize_Special_HP(AllTables<T>& alltables, string& rna_seq, vector<int>
                 for (auto nucj : last_nuc) {
                     T newscore = base_score;
                     for (int x = first_idx; x <= last_idx; x++) {
-                        if (isLastNuc(x) && param) {
+                        if (isLastNuc(x, ires_len) && param) {
                             if (x - first_idx == 0) {
                                 newscore += getCAI(ami_seq[x / 3], nuci, is_DN);
                             } else if (x - first_idx == 1) {
@@ -713,8 +711,8 @@ std::vector<pair<T,T>> result_output(AllTables<T> &alltables, string& rna_seq, v
     std::cout << " ===" << std::endl;
 
     T maxscore = BackTrack<T>(rna_solution, structure_solution, rna_seq, alltables, con_seq, is_sparse);
-    T weighted_cai_score = GetCAIScore<T>(rna_solution, is_DN);
-    double cai_value = GetUnweghtedCAIScore(rna_solution);
+    T weighted_cai_score = GetCAIScore<T>(rna_solution, is_DN, ires_len);
+    double cai_value = GetUnweghtedCAIScore(rna_solution, ires_len);
     cai_value = exp(cai_value / double(ami_seq.size()));
 
     // 1. 計算 Crosstalk 數量與懲罰分數
@@ -750,11 +748,11 @@ std::vector<pair<T,T>> result_output(AllTables<T> &alltables, string& rna_seq, v
 
     // 3. 輸出分數組成分解
     if (show_score) {
-        std::cerr << "--- Score Breakdown ---" << std::endl;
-        std::cerr << "Total Score: " << maxscore << std::endl;
-        std::cerr << "  - MFE Score: " << mfe_score_component << std::endl;
-        std::cerr << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
-        std::cerr << "  - Crosspair Penalty Score: -" << cross_penalty_score 
+        std::cout << "--- Score Breakdown ---" << std::endl;
+        std::cout << "Total Score: " << maxscore << std::endl;
+        std::cout << "  - MFE Score: " << mfe_score_component << std::endl;
+        std::cout << "  - CAI Score (weighted): " << weighted_cai_score << std::endl;
+        std::cout << "  - Crosspair Penalty Score: -" << cross_penalty_score 
                   << " (count: " << cross_pair_count << ", penalty: " << crosspair_penalty << ")" << std::endl;
 
         outputfile << "--- Score Breakdown ---" << std::endl;

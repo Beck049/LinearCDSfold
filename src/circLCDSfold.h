@@ -1225,7 +1225,7 @@ std::vector<pair<T,T>> circular_compose_v2_sparse(AllTables<T> &alltables, strin
 
 // 直接環化（用 mfold 環化方式）
 template<typename T>
-std::vector<pair<T,T>> circular_compose_m1_sparse(AllTables<T> &alltables, string& rna_seq, vector<int>& con_seq, string& ami_seq, string& output_txt, string& output_csv, string& PID, int protein_length, double TimeSpend, bool show_score, bool is_beam, bool is_DN) { // return {CAI, MFE}
+std::vector<pair<T,T>> circular_compose_m1_sparse(AllTables<T> &alltables, string& rna_seq, vector<int>& con_seq, string& ami_seq, string& ires_seq, string& output_txt, string& output_csv, string& PID, int protein_length, double TimeSpend, bool show_score, bool is_beam, bool is_DN) { // return {CAI, MFE}
     std::ofstream outputfile(output_txt, std::ios::app);
     std::ofstream outputcsv(output_csv, std::ios::app);
 

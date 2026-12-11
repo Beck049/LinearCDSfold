@@ -440,7 +440,7 @@ int main(int argc, char** argv){
                     if (circ_objective == "vienna"){
                         std::vector<pair<double,double>> result_c = circular_compose_v2_sparse<double>( alltables, rna_seq, con_seq, ami_seq, ires_seq, output_txt, output_csv, PID, protein_len, TimeSpend, show_score, use_beam_pruning, is_DN);
                     } else if(circ_objective == "mfold") {
-                        std::vector<pair<double,double>> result_c = circular_compose_m1_sparse<double>( alltables, rna_seq, con_seq, ami_seq, output_txt, output_csv, PID, protein_len, TimeSpend, show_score, use_beam_pruning, is_DN);
+                        std::vector<pair<double,double>> result_c = circular_compose_m1_sparse<double>( alltables, rna_seq, con_seq, ami_seq, ires_seq, output_txt, output_csv, PID, protein_len, TimeSpend, show_score, use_beam_pruning, is_DN);
                     } else if (circ_objective == "IRES") {
                         std::vector<pair<double,double>> result_c = circular_compose_v2_sparse<double>( alltables, rna_seq, con_seq, ami_seq, ires_seq, output_txt, output_csv, PID, protein_len, TimeSpend, show_score, use_beam_pruning, is_DN);
                     }

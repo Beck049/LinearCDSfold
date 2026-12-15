@@ -801,11 +801,11 @@ std::vector<pair<T,T>> circular_compose_m1(AllTables<T> &alltables,string& rna_s
     double mfe_value;
     double mfe_score_component;
     if (is_DN) {
-        mfe_score_component = double(best_score) - double(weighted_cai_score));
+        mfe_score_component = double(best_score) - double(weighted_cai_score);
         mfe_value = -mfe_value / (100.0 * lambda);
     } else {
         if (lambda) {
-            mfe_score_component = double((best_score) - double(weighted_cai_score);
+            mfe_score_component = double(best_score) - double(weighted_cai_score);
             mfe_value = -mfe_value / 100.0;
         } else {
             mfe_score_component = best_score;
@@ -1379,11 +1379,11 @@ std::vector<pair<T,T>> circular_compose_m1_sparse(AllTables<T> &alltables, strin
     double mfe_value;
     double mfe_score_component;
     if (is_DN) {
-        mfe_score_component = double(best_score) - double(weighted_cai_score));
+        mfe_score_component = double(best_score) - double(weighted_cai_score);
         mfe_value = -mfe_value / (100.0 * lambda);
     } else {
         if (lambda) {
-            mfe_score_component = double((best_score) - double(weighted_cai_score);
+            mfe_score_component = double(best_score) - double(weighted_cai_score);
             mfe_value = -mfe_value / 100.0;
         } else {
             mfe_score_component = best_score;

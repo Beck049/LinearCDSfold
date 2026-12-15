@@ -1,5 +1,7 @@
 #pragma once
 
+#include <climits>
+#include <array>
 #include <sstream>
 #include <fstream>
 template <typename T>

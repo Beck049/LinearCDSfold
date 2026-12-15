@@ -19,8 +19,13 @@
 // Included from LCDSfold.h (needs State, Manner, the energy functions, ...).
 
 #include <pthread.h>
+#ifdef __linux__
 #include <sched.h>
 #include <unistd.h>
+#else
+#include <condition_variable>
+#include <mutex>
+#endif
 #include <time.h>
 #include <atomic>
 #include <memory>
@@ -94,7 +99,9 @@ public:
             diag_wall.assign(n, 0.0);
         }
 
+#ifdef __linux__
         if (nthreads > 1) pthread_barrier_init(&barrier, NULL, nthreads);
+#endif
         std::vector<pthread_t> threads(nthreads);
         std::vector<ThreadArg> args(nthreads);
         for (int t = 1; t < nthreads; ++t) {
@@ -103,7 +110,9 @@ public:
         }
         worker(0); // the calling thread is worker 0
         for (int t = 1; t < nthreads; ++t) pthread_join(threads[t], NULL);
+#ifdef __linux__
         if (nthreads > 1) pthread_barrier_destroy(&barrier);
+#endif
     }
 
     // -pstat: one summary line, and optionally one CSV row per anti-diagonal.
@@ -292,8 +301,33 @@ private:
     std::vector<Cell> bufF;           // F(0, j): cnt[0] x cnt[j] block per j
     std::vector<Cell*> rowF;
 
+#ifdef __linux__
     pthread_barrier_t barrier;
+#else
+    std::mutex barrier_mutex;
+    std::condition_variable barrier_cv;
+    int barrier_remaining = nthreads;
+    int barrier_generation = 0;
+#endif
     std::unique_ptr<std::atomic<int>[]> next; // next[k]: next unclaimed cell of anti-diagonal k
+
+    void wait_at_barrier() {
+#ifdef __linux__
+        pthread_barrier_wait(&barrier);
+#else
+        std::unique_lock<std::mutex> lock(barrier_mutex);
+        const int generation = barrier_generation;
+        if (--barrier_remaining == 0) {
+            barrier_remaining = nthreads;
+            ++barrier_generation;
+            lock.unlock();
+            barrier_cv.notify_all();
+        } else {
+            // A worker may reach the next diagonal before this one wakes up.
+            barrier_cv.wait(lock, [&] { return barrier_generation != generation; });
+        }
+#endif
+    }
 
     void alloc(Table& t) {
         size_t total = 0;
@@ -334,6 +368,7 @@ private:
         return NULL;
     }
 
+#ifdef __linux__
     // -pin 1: one thread per physical core first, -pin 2: fill both SMT siblings of a core first.
     // Assumes the usual Linux numbering: cpu c and cpu c + ncpu/2 share a physical core.
     void pin_thread(int tid) {
@@ -343,11 +378,15 @@ private:
         CPU_ZERO(&set); CPU_SET(cpu, &set);
         pthread_setaffinity_np(pthread_self(), sizeof(set), &set);
     }
+#endif
 
     void worker(int tid) {
+#ifdef __linux__
         if (pt_pin) pin_thread(tid);
+#endif
         ThreadStat& st = stats[tid];
         double t_prev = pt_stat ? now() : 0;
+        int last_progress = -1;
         for (int k = 1; k < n; ++k) {
             const int cells = n - k;
             if (pt_sched == 1) {
@@ -366,14 +405,25 @@ private:
             }
             double t_done = 0;
             if (pt_stat) { t_done = now(); st.compute += t_done - t_prev; st.diag_compute[k] = t_done - t_prev; }
-            if (nthreads > 1) pthread_barrier_wait(&barrier); // anti-diagonal k is complete
+            if (nthreads > 1) wait_at_barrier(); // anti-diagonal k is complete
             if (pt_stat) {
                 double t = now();
                 st.wait += t - t_done;
                 if (tid == 0) diag_wall[k] = t - t_prev;
                 t_prev = t;
             }
-            if (tid == 0 && !pt_stat) Processing(n);
+            if (tid == 0 && !pt_stat) {
+                const int progress = 100LL * k / (n - 1);
+                if (progress != last_progress) {
+                    last_progress = progress;
+                    const int filled = progress / 2;
+                    std::cout << std::fixed << std::left << "\rProcessing: ["
+                              << std::string(filled, '=') << std::string(50 - filled, ' ')
+                              << "]  " << progress << '%';
+                    if (progress == 100) std::cout << '\n';
+                    std::cout << std::flush;
+                }
+            }
         }
     }
 

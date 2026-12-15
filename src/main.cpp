@@ -102,7 +102,7 @@ int main(int argc, char** argv){
                 file = arg_;
                 break;
             }
-            if ((previous_arg_ == "-rna" || previous_arg_ == "-score") && arg_[0] != '-') {
+            if ((previous_arg_ == "-rna" || previous_arg_ == "-score" || previous_arg_ == "-pstat") && arg_[0] != '-') {
                 file = arg_;
                 break;
             }
@@ -282,6 +282,26 @@ int main(int argc, char** argv){
     if (!beamsize_.empty() && use_beam_pruning)
         beamsize = stoi(beamsize_);
 
+
+    /*threads (pthread exact search)*/
+    std::string threads_ = input.getCmdOption("-p");
+    if (!threads_.empty()) {
+        num_threads = stoi(threads_);
+        if (num_threads < 1) {
+            std::cerr << "Error: THREADS must be a positive integer." << std::endl;
+            return 0;
+        }
+        if (use_beam_pruning || is_sparse)
+            std::cerr << "Warning: -p only applies to the exact search; ignored in beam/sparse mode." << std::endl;
+        pthread_full_export = is_circ; // the circular composition scans whole tables
+        // options for the scaling experiments
+        pt_stat = FindOption(argc, argv, "-pstat");
+        pt_diag_file = input.getCmdOption("-pdiag");
+        if (!pt_diag_file.empty()) pt_stat = true;
+        if (input.getCmdOption("-psched") == "static") pt_sched = 1;
+        if (!input.getCmdOption("-pchunk").empty()) pt_chunk = stoi(input.getCmdOption("-pchunk"));
+        if (!input.getCmdOption("-pin").empty()) pt_pin = stoi(input.getCmdOption("-pin"));
+    }
 
     /*lambda*/
     std::string lambda_ = input.getCmdOption("-l");

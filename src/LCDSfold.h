@@ -1009,9 +1009,15 @@ void LCDSfoldCAI_beam(AllTables<T>& alltables, string& rna_seq, vector<int>& con
     } //j end
 }
 
+#include "LCDSfold_pthread.h" // anti-diagonal pthread version of the exact DP
+
 template<typename T>
 void LCDSfoldCAI_exact(AllTables<T>& alltables, string& rna_seq, vector<int>& con_seq, string& ami_seq, int ires_len, bool is_DN){
     //DERNA
+    if(num_threads > 0){
+        LCDSfold_exact_pthread<T>(alltables, rna_seq, con_seq, ami_seq, ires_len, is_DN, num_threads, pthread_full_export);
+        return;
+    }
     int seq_length = rna_seq.size();
     T newscore;
     int index;

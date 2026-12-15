@@ -31,6 +31,13 @@ constexpr T VALUE_MIN() { return std::numeric_limits<T>::lowest(); }
 double LDCONST = 100;
 double lambda;
 double crosspair_penalty;
+int num_threads = 0;              // 0: serial exact DP, >0: pthread exact DP with this many threads
+bool pthread_full_export = false; // pthread exact DP: copy all states back to AllTables (circular modes)
+bool pt_stat = false;             // -pstat: time the phases / threads / anti-diagonals of the pthread DP
+std::string pt_diag_file;         // -pdiag <file>: per-anti-diagonal timings (CSV), implies -pstat
+int pt_sched = 0;                 // -psched dynamic|static
+int pt_chunk = 0;                 // -pchunk <n>: chunk size of the dynamic schedule (0: automatic)
+int pt_pin = 0;                   // -pin 0|1|2: pin threads (1: one per core first, 2: SMT siblings first)
 double MFE_scalar;
 double CAI_scalar;
 int beamsize;
@@ -319,6 +326,8 @@ void PrintHelp() {
           << "                              beam    – Beam search\n"
           << "                              pareto  – Pareto-optimal search using DERNA objective\n"
           << "  -b <BEAM_SIZE>            Beam size for beam search\n"
+          << "  -p <THREADS>              Number of threads for the pthread exact search\n"
+          << "                            (exact and pareto modes; default: serial code)\n"
           << "  -t <TAU1>, --tau1 <TAU1>  Termination threshold for Pareto-optimal search\n"
           << "  -u <TAU2>, --tau2 <TAU2>  Secondary threshold for Pareto-optimal search\n"
           << "  -o <FILE_NAME>            Output file for detailed results\n"

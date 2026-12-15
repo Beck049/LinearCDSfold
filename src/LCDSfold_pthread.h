@@ -455,130 +455,205 @@ private:
             Cell* Mc = cell(tMulti, i, j);
 
             // ---------- C (i pairs with j)
+            // exp03: every target state Cc[a * cj + b] sees its candidates in the same order as before
+            // (hairpin; interior loops in (l1, l2, bq1, bj1, ap, bq, ai1, bp1) order; stacking; left bulge
+            // in (l, ap, bj1, ai1, bp1) order; multiloop), so relax() keeps the same first best. But the
+            // enumeration of the inner pair and all its checks now run once per cell instead of once per
+            // (a, b): for the interior loops and the left bulge the (b, a) loops are innermost.
             const Cell* Nin = cell(tN, i1, j1);
             const Cell* Cin = cell(tC, i1, j1);
             const Cell* Min = cell(tMulti, i1, j1);
-            for (int b = 0; b < cj; ++b) {
-                const int nucj = NL(j, b), ej = EN(j, b);
-                const double caij = CAI(j, b);
-                for (int a = 0; a < ci; ++a) {
-                    const int nuci = NL(i, a), ei = EN(i, a);
-                    if (!_allowed_pairs[nuci][nucj]) continue;
-                    const double caii = CAI(i, a);
-                    Cell& t = Cc[a * cj + b]; // may already hold a special hairpin
+            int e_i[PT_MAXC], e_j[PT_MAXC];
+            double cai_i[PT_MAXC], cai_j[PT_MAXC];
+            bool ab[PT_MAXC][PT_MAXC];   // may (a at i) pair with (b at j)
+            bool any_pair = false;
+            for (int a = 0; a < ci; ++a) { e_i[a] = EN(i, a); cai_i[a] = CAI(i, a); }
+            for (int b = 0; b < cj; ++b) { e_j[b] = EN(j, b); cai_j[b] = CAI(j, b); }
+            for (int a = 0; a < ci; ++a)
+                for (int b = 0; b < cj; ++b) { ab[a][b] = _allowed_pairs[NL(i, a)][NL(j, b)]; any_pair |= ab[a][b]; }
+            // bl[x]: targets b reachable from local nucleotide x at j-1 (L(j1, x, b)), nbl[x] of them
+            int bl[PT_MAXC][PT_MAXC], nbl[PT_MAXC];
+            for (int x = 0; x < cj1; ++x) {
+                nbl[x] = 0;
+                for (int b = 0; b < cj; ++b) if (L(j1, x, b)) bl[x][nbl[x]++] = b;
+            }
 
-                    // N -> C (hairpin)
-                    for (int a1 = 0; a1 < ci1; ++a1) {
-                        if (!L(i, a, a1)) continue;
-                        for (int b1 = 0; b1 < cj1; ++b1) {
-                            const Cell& s = Nin[a1 * cj1 + b1];
-                            if (!has(s) || !L(j1, b1, b)) continue;
-                            T sc = -(es * v_score_hairpin(i, j, ei, EN(i1, a1), EN(j1, b1), ej)) + s.score;
-                            sc += caij; sc += caii; sc -= xpen;
-                            relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_NtoC, -1, s.cross + xd);
+            if (any_pair) {
+                // N -> C (hairpin), per (b, a) as before
+                for (int b = 0; b < cj; ++b) {
+                    const int ej = e_j[b];
+                    const double caij = cai_j[b];
+                    for (int a = 0; a < ci; ++a) {
+                        if (!ab[a][b]) continue;
+                        const int ei = e_i[a];
+                        const double caii = cai_i[a];
+                        Cell& t = Cc[a * cj + b]; // may already hold a special hairpin
+                        for (int a1 = 0; a1 < ci1; ++a1) {
+                            if (!L(i, a, a1)) continue;
+                            for (int b1 = 0; b1 < cj1; ++b1) {
+                                const Cell& s = Nin[a1 * cj1 + b1];
+                                if (!has(s) || !L(j1, b1, b)) continue;
+                                T sc = -(es * v_score_hairpin(i, j, ei, EN(i1, a1), EN(j1, b1), ej)) + s.score;
+                                sc += caij; sc += caii; sc -= xpen;
+                                relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_NtoC, -1, s.cross + xd);
+                            }
                         }
                     }
+                }
 
-                    // C + S -> C (right bulge) and S + C + S -> C (interior loop); inner pair (p, q)
-                    for (int l1 = std::min(SINGLE_MAX_LEN, j - 4); l1 >= 1; --l1) {
-                        const int q = j1 - l1, q1 = q + 1;
-                        if (q - i1 <= HAIRPIN_GAP) continue;
-                        const int cq = cnt[q], cq1 = cnt[q1];
-                        const Cell* Sr = cell(tN, q1, j1);
-                        for (int l2 = 0; l2 <= SINGLE_MAX_LEN - l1; ++l2) {
-                            const int p = i1 + l2;
-                            if (q - p <= HAIRPIN_GAP) break;
-                            const int cp = cnt[p], p1 = p - 1, cp1 = cnt[p1];
-                            const Cell* Cpq = cell(tC, p, q);
-                            const Cell* Sl = l2 ? cell(tN, i1, p1) : NULL;
-                            for (int bq1 = 0; bq1 < cq1; ++bq1)
-                                for (int bj1 = 0; bj1 < cj1; ++bj1) {
-                                    const Cell& sr = Sr[bq1 * cj1 + bj1];
-                                    if (!has(sr) || !L(j1, bj1, b)) continue;
-                                    const int idx_sr = GetIndex(q1, NL(q1, bq1), NL(j1, bj1));
-                                    for (int ap = 0; ap < cp; ++ap)
-                                        for (int bq = 0; bq < cq; ++bq) {
-                                            const Cell& c = Cpq[ap * cq + bq];
-                                            if (!has(c) || !L(q, bq, bq1)) continue;
-                                            const int idx_c = GetIndex(p, NL(p, ap), NL(q, bq));
-                                            if (l2 == 0) {
-                                                if (!L(i, a, ap)) continue;
-                                                T sc = -(es * v_score_single(i, j, p, q, ei, EN(p, ap), EN(j1, bj1), ej,
-                                                                             ei, EN(p, ap), EN(q, bq), EN(q1, bq1)))
-                                                       + sr.score + c.score;
-                                                sc += caij; sc += caii; sc -= xpen;
-                                                relax(t, sc, idx_c, idx_sr, -1, MANNER_C_StoC, -1, sr.cross + c.cross + xd);
-                                            } else {
-                                                for (int ai1 = 0; ai1 < ci1; ++ai1) {
-                                                    if (!L(i, a, ai1)) continue;
-                                                    for (int bp1 = 0; bp1 < cp1; ++bp1) {
-                                                        const Cell& sl = Sl[ai1 * cp1 + bp1];
-                                                        if (!has(sl) || !L(p1, bp1, ap)) continue;
-                                                        T sc = -(es * v_score_single(i, j, p, q, ei, EN(i1, ai1), EN(j1, bj1), ej,
-                                                                                     EN(p1, bp1), EN(p, ap), EN(q, bq), EN(q1, bq1)))
-                                                               + sr.score + c.score + sl.score;
-                                                        sc += caij; sc += caii; sc -= xpen;
-                                                        relax(t, sc, GetIndex(i1, NL(i1, ai1), NL(p1, bp1)), idx_c, idx_sr, MANNER_S_C_StoC, -1, sr.cross + c.cross + sl.cross + xd);
+                // C + S -> C (right bulge) and S + C + S -> C (interior loop); inner pair (p, q)
+                for (int l1 = std::min(SINGLE_MAX_LEN, j - 4); l1 >= 1; --l1) {
+                    const int q = j1 - l1, q1 = q + 1;
+                    if (q - i1 <= HAIRPIN_GAP) continue;
+                    const int cq = cnt[q], cq1 = cnt[q1];
+                    const Cell* Sr = cell(tN, q1, j1);
+                    for (int l2 = 0; l2 <= SINGLE_MAX_LEN - l1; ++l2) {
+                        const int p = i1 + l2;
+                        if (q - p <= HAIRPIN_GAP) break;
+                        const int cp = cnt[p], p1 = p - 1, cp1 = cnt[p1];
+                        const Cell* Cpq = cell(tC, p, q);
+                        const Cell* Sl = l2 ? cell(tN, i1, p1) : NULL;
+                        for (int bq1 = 0; bq1 < cq1; ++bq1)
+                            for (int bj1 = 0; bj1 < cj1; ++bj1) {
+                                const Cell& sr = Sr[bq1 * cj1 + bj1];
+                                const int nb = nbl[bj1];
+                                if (!has(sr) || nb == 0) continue;
+                                const int* bs = bl[bj1];
+                                const int idx_sr = GetIndex(q1, NL(q1, bq1), NL(j1, bj1));
+                                const int ej1 = EN(j1, bj1), eq1 = EN(q1, bq1);
+                                for (int ap = 0; ap < cp; ++ap)
+                                    for (int bq = 0; bq < cq; ++bq) {
+                                        const Cell& c = Cpq[ap * cq + bq];
+                                        if (!has(c) || !L(q, bq, bq1)) continue;
+                                        const int idx_c = GetIndex(p, NL(p, ap), NL(q, bq));
+                                        const int ep = EN(p, ap), eq = EN(q, bq);
+                                        if (l2 == 0) {
+                                            for (int k = 0; k < nb; ++k) {
+                                                const int b = bs[k], ej = e_j[b];
+                                                const double caij = cai_j[b];
+                                                for (int a = 0; a < ci; ++a) {
+                                                    if (!ab[a][b] || !L(i, a, ap)) continue;
+                                                    const int ei = e_i[a];
+                                                    T sc = -(es * v_score_single(i, j, p, q, ei, ep, ej1, ej,
+                                                                                 ei, ep, eq, eq1))
+                                                           + sr.score + c.score;
+                                                    sc += caij; sc += cai_i[a]; sc -= xpen;
+                                                    relax(Cc[a * cj + b], sc, idx_c, idx_sr, -1, MANNER_C_StoC, -1, sr.cross + c.cross + xd);
+                                                }
+                                            }
+                                        } else {
+                                            for (int ai1 = 0; ai1 < ci1; ++ai1) {
+                                                const int ei1 = EN(i1, ai1);
+                                                for (int bp1 = 0; bp1 < cp1; ++bp1) {
+                                                    const Cell& sl = Sl[ai1 * cp1 + bp1];
+                                                    if (!has(sl) || !L(p1, bp1, ap)) continue;
+                                                    const int idx_sl = GetIndex(i1, NL(i1, ai1), NL(p1, bp1));
+                                                    const int ep1 = EN(p1, bp1);
+                                                    for (int k = 0; k < nb; ++k) {
+                                                        const int b = bs[k], ej = e_j[b];
+                                                        const double caij = cai_j[b];
+                                                        for (int a = 0; a < ci; ++a) {
+                                                            if (!ab[a][b] || !L(i, a, ai1)) continue;
+                                                            const int ei = e_i[a];
+                                                            T sc = -(es * v_score_single(i, j, p, q, ei, ei1, ej1, ej,
+                                                                                         ep1, ep, eq, eq1))
+                                                                   + sr.score + c.score + sl.score;
+                                                            sc += caij; sc += cai_i[a]; sc -= xpen;
+                                                            relax(Cc[a * cj + b], sc, idx_sl, idx_c, idx_sr, MANNER_S_C_StoC, -1, sr.cross + c.cross + sl.cross + xd);
+                                                        }
                                                     }
                                                 }
                                             }
                                         }
+                                    }
+                            }
+                    }
+                }
+
+                if (j - i > HAIRPIN_GAP + 2) {
+                    // C -> C (stacking), per (b, a) as before
+                    for (int b = 0; b < cj; ++b) {
+                        const int ej = e_j[b];
+                        const double caij = cai_j[b];
+                        for (int a = 0; a < ci; ++a) {
+                            if (!ab[a][b]) continue;
+                            const int ei = e_i[a];
+                            const double caii = cai_i[a];
+                            Cell& t = Cc[a * cj + b];
+                            for (int a1 = 0; a1 < ci1; ++a1) {
+                                if (!L(i, a, a1)) continue;
+                                for (int b1 = 0; b1 < cj1; ++b1) {
+                                    const Cell& c = Cin[a1 * cj1 + b1];
+                                    if (!has(c) || !L(j1, b1, b)) continue;
+                                    T sc = -(es * v_score_single(i, j, i1, j1, ei, EN(i1, a1), EN(j1, b1), ej,
+                                                                 ei, EN(i1, a1), EN(j1, b1), ej))
+                                           + c.score;
+                                    sc += caij; sc += caii; sc -= xpen;
+                                    relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_CtoC, -1, c.cross + xd);
                                 }
+                            }
                         }
                     }
 
-                    if (j - i > HAIRPIN_GAP + 2) {
-                        // C -> C (stacking)
-                        for (int a1 = 0; a1 < ci1; ++a1) {
-                            if (!L(i, a, a1)) continue;
-                            for (int b1 = 0; b1 < cj1; ++b1) {
-                                const Cell& c = Cin[a1 * cj1 + b1];
-                                if (!has(c) || !L(j1, b1, b)) continue;
-                                T sc = -(es * v_score_single(i, j, i1, j1, ei, EN(i1, a1), EN(j1, b1), ej,
-                                                             ei, EN(i1, a1), EN(j1, b1), ej))
-                                       + c.score;
-                                sc += caij; sc += caii; sc -= xpen;
-                                relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_CtoC, -1, c.cross + xd);
-                            }
-                        }
-
-                        // S + C -> C (left bulge); inner pair (p, j-1)
-                        for (int l = 1; l <= SINGLE_MAX_LEN; ++l) {
-                            const int p = i1 + l;
-                            if (j1 - p <= HAIRPIN_GAP) break;
-                            const int cp = cnt[p], p1 = p - 1, cp1 = cnt[p1];
-                            const Cell* Cpj = cell(tC, p, j1);
-                            const Cell* Sl = cell(tN, i1, p1);
-                            for (int ap = 0; ap < cp; ++ap)
-                                for (int bj1 = 0; bj1 < cj1; ++bj1) {
-                                    const Cell& c = Cpj[ap * cj1 + bj1];
-                                    if (!has(c) || !L(j1, bj1, b)) continue;
-                                    const int idx_c = GetIndex(p, NL(p, ap), NL(j1, bj1));
-                                    for (int ai1 = 0; ai1 < ci1; ++ai1) {
-                                        if (!L(i, a, ai1)) continue;
-                                        for (int bp1 = 0; bp1 < cp1; ++bp1) {
-                                            const Cell& sl = Sl[ai1 * cp1 + bp1];
-                                            if (!has(sl) || !L(p1, bp1, ap)) continue;
-                                            T sc = -(es * v_score_single(i, j, p, j1, ei, EN(i1, ai1), EN(j1, bj1), ej,
-                                                                         EN(p1, bp1), EN(p, ap), EN(j1, bj1), ej))
-                                                   + c.score + sl.score;
-                                            sc += caij; sc += caii; sc -= xpen;
-                                            relax(t, sc, GetIndex(i1, NL(i1, ai1), NL(p1, bp1)), idx_c, -1, MANNER_S_CtoC, -1, c.cross + sl.cross + xd);
+                    // S + C -> C (left bulge); inner pair (p, j-1); (b, a) innermost
+                    for (int l = 1; l <= SINGLE_MAX_LEN; ++l) {
+                        const int p = i1 + l;
+                        if (j1 - p <= HAIRPIN_GAP) break;
+                        const int cp = cnt[p], p1 = p - 1, cp1 = cnt[p1];
+                        const Cell* Cpj = cell(tC, p, j1);
+                        const Cell* Sl = cell(tN, i1, p1);
+                        for (int ap = 0; ap < cp; ++ap)
+                            for (int bj1 = 0; bj1 < cj1; ++bj1) {
+                                const Cell& c = Cpj[ap * cj1 + bj1];
+                                const int nb = nbl[bj1];
+                                if (!has(c) || nb == 0) continue;
+                                const int* bs = bl[bj1];
+                                const int idx_c = GetIndex(p, NL(p, ap), NL(j1, bj1));
+                                const int ej1 = EN(j1, bj1), ep = EN(p, ap);
+                                for (int ai1 = 0; ai1 < ci1; ++ai1) {
+                                    const int ei1 = EN(i1, ai1);
+                                    for (int bp1 = 0; bp1 < cp1; ++bp1) {
+                                        const Cell& sl = Sl[ai1 * cp1 + bp1];
+                                        if (!has(sl) || !L(p1, bp1, ap)) continue;
+                                        const int idx_sl = GetIndex(i1, NL(i1, ai1), NL(p1, bp1));
+                                        const int ep1 = EN(p1, bp1);
+                                        for (int k = 0; k < nb; ++k) {
+                                            const int b = bs[k], ej = e_j[b];
+                                            const double caij = cai_j[b];
+                                            for (int a = 0; a < ci; ++a) {
+                                                if (!ab[a][b] || !L(i, a, ai1)) continue;
+                                                const int ei = e_i[a];
+                                                T sc = -(es * v_score_single(i, j, p, j1, ei, ei1, ej1, ej,
+                                                                             ep1, ep, ej1, ej))
+                                                       + c.score + sl.score;
+                                                sc += caij; sc += cai_i[a]; sc -= xpen;
+                                                relax(Cc[a * cj + b], sc, idx_sl, idx_c, -1, MANNER_S_CtoC, -1, c.cross + sl.cross + xd);
+                                            }
                                         }
                                     }
                                 }
-                        }
+                            }
                     }
+                }
 
-                    // Multi -> C (close a multiloop)
-                    for (int a1 = 0; a1 < ci1; ++a1) {
-                        if (!L(i, a, a1)) continue;
-                        for (int b1 = 0; b1 < cj1; ++b1) {
-                            const Cell& s = Min[a1 * cj1 + b1];
-                            if (!has(s) || !L(j1, b1, b)) continue;
-                            T sc = -(es * v_score_multi(ei, ej)) + s.score;
-                            sc += caij; sc += caii; sc -= xpen;
-                            relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_MultitoC, -1, s.cross + xd);
+                // Multi -> C (close a multiloop), per (b, a) as before
+                for (int b = 0; b < cj; ++b) {
+                    const int ej = e_j[b];
+                    const double caij = cai_j[b];
+                    for (int a = 0; a < ci; ++a) {
+                        if (!ab[a][b]) continue;
+                        const int ei = e_i[a];
+                        const double caii = cai_i[a];
+                        Cell& t = Cc[a * cj + b];
+                        for (int a1 = 0; a1 < ci1; ++a1) {
+                            if (!L(i, a, a1)) continue;
+                            for (int b1 = 0; b1 < cj1; ++b1) {
+                                const Cell& s = Min[a1 * cj1 + b1];
+                                if (!has(s) || !L(j1, b1, b)) continue;
+                                T sc = -(es * v_score_multi(ei, ej)) + s.score;
+                                sc += caij; sc += caii; sc -= xpen;
+                                relax(t, sc, GetIndex(i1, NL(i1, a1), NL(j1, b1)), -1, -1, MANNER_MultitoC, -1, s.cross + xd);
+                            }
                         }
                     }
                 }
